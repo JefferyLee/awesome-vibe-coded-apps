@@ -1,5 +1,3229 @@
 [
  {
+  "slug": "thinstep",
+  "title": "Find the Thin Spot. Take One Kind Step. | Thinstep",
+  "short_description": "Thinstep is a gentle life balance app that finds the one thin spot in your day and gives you one kind next step. Start free for scores, goals, and actions.",
+  "live_url": "https://thinstep.app",
+  "published_at": "2026-09-16T02:13:05.431+00:00",
+  "updated_at": "2026-11-28T16:02:26.245359+00:00"
+ },
+ {
+  "slug": "cobri-lol",
+  "title": "cobri - quem vai ficar no topo?",
+  "short_description": "Ranking público de links, ordenado por quanto cada um pagou. Pix, sem cadastro.",
+  "live_url": "https://cobri.lol",
+  "published_at": "2026-08-24T01:11:16.105+00:00",
+  "updated_at": "2026-11-28T16:02:26.1149+00:00"
+ },
+ {
+  "slug": "lordsofthesystem-lol",
+  "title": "Lords of the system",
+  "short_description": "Put your name, your logo and your accounts on a world for a dollar. Anyone can take it off you for a dollar more.",
+  "live_url": "https://www.lordsofthesystem.lol",
+  "published_at": "2026-08-25T02:34:04.408+00:00",
+  "updated_at": "2026-11-28T16:02:25.98149+00:00"
+ },
+ {
+  "slug": "polamreddyajaykumar1-lovable",
+  "title": "POLAMREDDY AJAY KUMAR",
+  "short_description": "Upload documents and chat with an AI that cites sources using retrieval-augmented generation.",
+  "live_url": "https://polamreddyajaykumar1.lovable.app",
+  "published_at": "2026-07-14T20:09:42.47+00:00",
+  "updated_at": "2026-11-28T16:02:25.83562+00:00"
+ },
+ {
+  "slug": "myparkoffice",
+  "title": "My Park Office — Mobile Home Park Management Software",
+  "short_description": "Manage mobile home parks with SMS rent collection, digital leases, and maintenance tracking.",
+  "live_url": "https://myparkoffice.com/",
+  "published_at": "2026-07-08T21:18:03.321+00:00",
+  "updated_at": "2026-11-28T16:02:25.702843+00:00"
+ },
+ {
+  "slug": "pingaling",
+  "title": "Build in public",
+  "short_description": "Show what you shipped. Get unstuck fast. Earn from what you know.",
+  "live_url": "https://pingaling.fun",
+  "published_at": "2026-09-13T02:03:20.788+00:00",
+  "updated_at": "2026-11-28T16:02:25.540418+00:00"
+ },
+ {
+  "slug": "tododirectos",
+  "title": "TodoDirectos — Twitch y Kick en una sola vista",
+  "short_description": "Watch and organize Twitch and Kick live streams side by side in one multiview interface.",
+  "live_url": "https://tododirectos.com",
+  "published_at": "2026-09-27T02:24:34.482+00:00",
+  "updated_at": "2026-11-28T16:02:25.401122+00:00"
+ },
+ {
+  "slug": "finowl",
+  "title": "Finowl | Enrichment APIs",
+  "short_description": "Email and password breach checks, email and phone validation, cold-email compliance, company and IP lookups, gender predictions, and a dashboard for your API keys, requests, and us",
+  "live_url": "https://finowl.co",
+  "published_at": "2026-10-15T21:23:03.199+00:00",
+  "updated_at": "2026-11-28T16:02:25.268115+00:00"
+ },
+ {
+  "slug": "topgoblin",
+  "title": "TopGoblin — The internet's greediest website leaderboard",
+  "short_description": "A leaderboard where websites compete for ranking by accumulated Loot, with daily category winners earning the Crown.",
+  "live_url": "https://topgoblin.com",
+  "published_at": "2026-08-25T02:34:57.725+00:00",
+  "updated_at": "2026-11-28T16:02:25.127612+00:00"
+ },
+ {
+  "slug": "ghoz",
+  "title": "ghoz — Private by default. On Solana.",
+  "short_description": "Discover Solana launches on Pulse, trade from ghost wallets and move value through private routes. Your Solana workspace. Terminal in beta.",
+  "live_url": "https://ghoz.io",
+  "published_at": "2026-10-17T23:44:48.07+00:00",
+  "updated_at": "2026-11-28T16:02:24.984609+00:00"
+ },
+ {
+  "slug": "ourflora-life",
+  "title": "Flora - A living plant for two",
+  "short_description": "A shared plant app where two people care for and watch a virtual plant grow together.",
+  "live_url": "https://ourflora.life",
+  "published_at": "2026-07-19T19:46:13.856+00:00",
+  "updated_at": "2026-11-28T16:02:24.843144+00:00"
+ },
+ {
+  "slug": "clickhq",
+  "title": "ClickHQ — Turn Every Click Into Insight",
+  "short_description": "The smarter way to shorten, track & share links. URL shortening, click analytics, personal bio pages, and QR codes — all in one place.",
+  "live_url": "https://clickhq.co",
+  "published_at": "2026-08-24T01:48:03.744+00:00",
+  "updated_at": "2026-11-28T16:02:24.707472+00:00"
+ },
+ {
+  "slug": "isomorphic-topology-visualizer-ramyhabib2112-replit",
+  "title": "Isomorphic Cross-Domain Topology Visualizer & Compiler",
+  "short_description": "Compile two system descriptions into directed typed graphs. Compare structural equivalence, node mappings, and invariant drift locally in your browser.",
+  "live_url": "https://isomorphic-topology-visualizer--ramyhabib2112.replit.app",
+  "published_at": "2026-10-09T21:25:12.33+00:00",
+  "updated_at": "2026-11-28T16:02:24.571196+00:00"
+ },
+ {
+  "slug": "studylayer",
+  "title": "StudyLayer - Controllable PDF study notes",
+  "short_description": "Turn lecture PDFs into smart study notes with visual page references.",
+  "live_url": "https://studylayer.ai/",
+  "published_at": "2026-08-30T01:20:09.566+00:00",
+  "updated_at": "2026-11-28T16:02:24.433142+00:00"
+ },
+ {
+  "slug": "porsches-rho-vercel",
+  "title": "SIX DECADES OF THE 911 — an unofficial Porsche 911 showcase",
+  "short_description": "An unofficial, fan-made cinematic showcase of every Porsche 911 generation and variant, from the 1963 901 to the 992.2 T-Hybrid era.",
+  "live_url": "https://porsches-rho.vercel.app",
+  "published_at": "2026-10-10T19:15:51.489+00:00",
+  "updated_at": "2026-11-28T16:02:24.299975+00:00"
+ },
+ {
+  "slug": "yellowgoose-ca",
+  "title": "Canadian Real Estate Price Tracker & Alerts | YellowGoose",
+  "short_description": "Track Canadian home and rental listings. Get email alerts when our checks detect a price change or a removed listing. Start free with 2 listings.",
+  "live_url": "https://YellowGoose.ca",
+  "published_at": "2026-09-13T01:53:44.068+00:00",
+  "updated_at": "2026-11-28T16:02:24.165025+00:00"
+ },
+ {
+  "slug": "videoflux-video",
+  "title": "VideoFlux - Text to Video and Image to Video AI Generator",
+  "short_description": "Create videos from text descriptions or images using AI generation and editing tools.",
+  "live_url": "https://videoflux.video",
+  "published_at": "2026-07-12T08:40:02.114+00:00",
+  "updated_at": "2026-11-28T16:02:24.024561+00:00"
+ },
+ {
+  "slug": "getlightcash",
+  "title": "Lightcash · Your finances, at the speed of light",
+  "short_description": "Lightcash gives you a live view of your cash, sensible projections of where you’re heading, and every report you need, without a bookkeeper in the loop.",
+  "live_url": "https://getlightcash.com/app",
+  "published_at": "2026-10-13T19:08:32.88+00:00",
+  "updated_at": "2026-11-28T16:02:23.88464+00:00"
+ },
+ {
+  "slug": "kling-motion-control",
+  "title": "Kling Motion Control - AI Motion Transfer with Kling 3.0",
+  "short_description": "Apply motion from reference videos to turn static images into animated videos.",
+  "live_url": "https://kling-motion-control.com",
+  "published_at": "2026-07-12T08:43:54.59+00:00",
+  "updated_at": "2026-11-28T16:02:23.742161+00:00"
+ },
+ {
+  "slug": "nopanicreport",
+  "title": "Agency Reporting Software for Meta, Google & ChatGPT Ads | NoPanic Report",
+  "short_description": "Automated, funnel-organized reports for Meta, Google and ChatGPT Ads. Campaign performance, creative context and attributed events. Start a 7-day free trial.",
+  "live_url": "https://nopanicreport.com/",
+  "published_at": "2026-10-18T20:52:20.774+00:00",
+  "updated_at": "2026-11-28T16:02:23.606657+00:00"
+ },
+ {
+  "slug": "work-break",
+  "title": "WorkBreak | Work Break | Work-Break - Productivity, Checklists & Task Management",
+  "short_description": "AI assistant that logs work breaks, manages tasks, and tracks productivity with calendar integration.",
+  "live_url": "https://work-break.com",
+  "published_at": "2026-07-08T23:47:26.667+00:00",
+  "updated_at": "2026-11-28T16:02:23.46656+00:00"
+ },
+ {
+  "slug": "goal-whisperer-60-lovable",
+  "title": "Five Minute Goals — a calm roadmap for any goal",
+  "short_description": "Answer a few questions about a skill you want to learn and get a day-by-day roadmap with steps under five minutes each.",
+  "live_url": "https://goal-whisperer-60.lovable.app",
+  "published_at": "2026-09-23T02:01:12.114+00:00",
+  "updated_at": "2026-11-28T16:02:23.317679+00:00"
+ },
+ {
+  "slug": "oucafile",
+  "title": "Où ça file ? — Pistes d’économie sur tes courses",
+  "short_description": "Scan grocery receipts to find savings opportunities like price gaps and discounts.",
+  "live_url": "https://oucafile.app",
+  "published_at": "2026-07-05T13:07:58.223+00:00",
+  "updated_at": "2026-11-28T16:02:23.167622+00:00"
+ },
+ {
+  "slug": "ecombid",
+  "title": "ecombid — for ecommerce owners who want to rank on top",
+  "short_description": "For ecommerce owners. Bid to rank on top of the board. Highest bid first. Pay less than #1 and still land a spot.",
+  "live_url": "https://ecombid.com",
+  "published_at": "2026-08-22T03:10:54.95+00:00",
+  "updated_at": "2026-11-28T16:02:23.03194+00:00"
+ },
+ {
+  "slug": "aletheionagi",
+  "title": "Turn AI answers into customer trust",
+  "short_description": "Platform giving AI agents persistent memory and fact-based grounding to prevent false claims.",
+  "live_url": "https://www.aletheionagi.com",
+  "published_at": "2026-08-15T01:41:41.197+00:00",
+  "updated_at": "2026-11-28T16:02:22.889805+00:00"
+ },
+ {
+  "slug": "naturalmelo-com",
+  "title": "Free AI Checker — Detect AI-Generated Text | Naturalmelo",
+  "short_description": "Detect AI-generated text at the sentence level and get an AI Writing % score.",
+  "live_url": "https://www.naturalmelo.com/",
+  "published_at": "2026-09-30T03:17:07.047+00:00",
+  "updated_at": "2026-11-28T16:02:22.753856+00:00"
+ },
+ {
+  "slug": "tailorfitcv",
+  "title": "TailorFit CV — AI resume tailoring that never makes things up",
+  "short_description": "Tailor your resume to job descriptions using AI, with ATS scoring and verification of real experience.",
+  "live_url": "https://tailorfitcv.com",
+  "published_at": "2026-08-30T19:20:38.601+00:00",
+  "updated_at": "2026-11-28T16:02:22.62349+00:00"
+ },
+ {
+  "slug": "behalfwallet",
+  "title": "Behalf",
+  "short_description": "Behalf is a receipt book for AI agents — log and browse what tools did in your name, kept on your device.",
+  "live_url": "https://behalfwallet.com",
+  "published_at": "2026-09-13T01:28:41.511+00:00",
+  "updated_at": "2026-11-28T16:02:22.494408+00:00"
+ },
+ {
+  "slug": "vibe-guard-ai-studio",
+  "title": "VibeGuard AI — Master Code Security Auditor",
+  "short_description": "Analyze code for security vulnerabilities and verify code safety.",
+  "live_url": "https://vibe-guard.ai.studio",
+  "published_at": "2026-07-14T19:36:36.421+00:00",
+  "updated_at": "2026-11-28T16:02:22.35221+00:00"
+ },
+ {
+  "slug": "meetmekora",
+  "title": "Mekora | Meet, Match and Connect",
+  "short_description": "Match with people and chat to discover meaningful connections.",
+  "live_url": "https://meetmekora.com",
+  "published_at": "2026-08-07T20:04:20.807+00:00",
+  "updated_at": "2026-11-28T16:02:22.216297+00:00"
+ },
+ {
+  "slug": "saasfounder-lol",
+  "title": "SaaSBid — SaaS founders compete for #1",
+  "short_description": "SaaS marketplace where founders bid for top leaderboard positions",
+  "live_url": "https://saasfounder.lol/",
+  "published_at": "2026-08-25T01:50:44.073+00:00",
+  "updated_at": "2026-11-28T16:02:22.080211+00:00"
+ },
+ {
+  "slug": "collabifyy",
+  "title": "Collabifyy",
+  "short_description": "@spacedevin https://t.co/swTDAXLUEd",
+  "live_url": "https://collabifyy.com",
+  "published_at": "2026-10-18T21:35:01.417+00:00",
+  "updated_at": "2026-11-28T16:02:21.936632+00:00"
+ },
+ {
+  "slug": "app-fusionery",
+  "title": "AI Game Creation Platform | Fusionery",
+  "short_description": "Create games with AI assistance and publish to web, mobile, or Steam.",
+  "live_url": "https://app.fusionery.com/",
+  "published_at": "2026-09-04T19:25:30.869+00:00",
+  "updated_at": "2026-11-28T16:02:21.802968+00:00"
+ },
+ {
+  "slug": "jobsaicopilot-com",
+  "title": "jobsaicopilot.com",
+  "short_description": "Unverified: appears to be an AI copilot for job searching, based only on the domain name.",
+  "live_url": "https://jobsaicopilot.com/",
+  "published_at": "2026-10-13T00:09:11.186+00:00",
+  "updated_at": "2026-11-28T16:02:21.651668+00:00"
+ },
+ {
+  "slug": "storereplies",
+  "title": "StoreReplies — AI Review Replies for Google Play & the App Store",
+  "short_description": "AI-drafted replies to your Google Play and App Store reviews in one approval inbox, safe auto-publish, and email alerts for rating drops and crash spikes. Free for indie developers",
+  "live_url": "https://Storereplies.com",
+  "published_at": "2026-08-03T02:13:12.663+00:00",
+  "updated_at": "2026-11-28T16:02:21.512316+00:00"
+ },
+ {
+  "slug": "prezik",
+  "title": "Prezik — A deck a designer would sign",
+  "short_description": "Upload a document. Prezik authors a visual movement around it and prints every slide as a designed image — the design quality no template tool can make.",
+  "live_url": "https://prezik.app",
+  "published_at": "2026-08-19T02:39:46.448+00:00",
+  "updated_at": "2026-11-28T16:02:21.37132+00:00"
+ },
+ {
+  "slug": "laterbookmarks",
+  "title": "About — Later",
+  "short_description": "Later is a private, simple place for the links you want to keep. Save a link now, find it later.",
+  "live_url": "https://laterbookmarks.com/about",
+  "published_at": "2026-10-10T21:18:16.21+00:00",
+  "updated_at": "2026-11-28T16:02:21.22048+00:00"
+ },
+ {
+  "slug": "standard-reserve-sim-s3-ap-southeast-1-amazonaws",
+  "title": "standard-reserve-sim-s3-ap-southeast-1-amazonaws",
+  "short_description": "Mark the date : @standard_rsv by @0xbeans is coming September 14. Putting my vibe-coded simulator online too 👇 https://t.co/KVPDnnXPLw Let’s see how this plays out. 👀 https://t.co/",
+  "live_url": "https://standard-reserve-sim.s3.ap-southeast-1.amazonaws.com/index.html",
+  "published_at": "2026-09-12T19:38:07.933+00:00",
+  "updated_at": "2026-11-28T16:02:21.076391+00:00"
+ },
+ {
+  "slug": "skymap-sh",
+  "title": "skymap-sh",
+  "short_description": "Plain-text sky map accessible via curl from the command line.",
+  "live_url": "https://skymap.sh",
+  "published_at": "2026-07-31T02:09:09.726+00:00",
+  "updated_at": "2026-11-28T16:02:20.938645+00:00"
+ },
+ {
+  "slug": "finalcv",
+  "title": "FinalCV - Professional Resume Builder | Create Your CV Online",
+  "short_description": "Create professional resumes and CVs instantly with FinalCV. Online resume builder with modern templates, AI-powered suggestions, and expert tips. Build your perfect CV today.",
+  "live_url": "https://finalcv.co/",
+  "published_at": "2026-09-08T01:59:42.092+00:00",
+  "updated_at": "2026-11-28T16:02:20.797057+00:00"
+ },
+ {
+  "slug": "shikuai-cc",
+  "title": "ShikuAI - Build, Share & Explore",
+  "short_description": "Chat with advanced AI characters, build your own with custom proxies, share them with the community, and explore what others have created.",
+  "live_url": "https://shikuai.cc",
+  "published_at": "2026-09-10T02:05:36.346+00:00",
+  "updated_at": "2026-11-28T16:02:20.62348+00:00"
+ },
+ {
+  "slug": "bidup-lol",
+  "title": "BidUp.lol | Pay to Rank",
+  "short_description": "No ads, no API keys, no revenue sharing. Just outbid your competition to get to the top. Will you take #1 when this site goes viral?",
+  "live_url": "https://bidup.lol",
+  "published_at": "2026-08-21T02:33:13.698+00:00",
+  "updated_at": "2026-11-28T16:02:20.481609+00:00"
+ },
+ {
+  "slug": "raidsync",
+  "title": "RaidSync — Share Your Squad's Loot Needs in Real Time",
+  "short_description": "Create a squad and share raid loot needs in real time with teammates.",
+  "live_url": "https://raidsync.app",
+  "published_at": "2026-08-08T19:43:57.694+00:00",
+  "updated_at": "2026-11-28T16:02:20.341631+00:00"
+ },
+ {
+  "slug": "ai-course-creator-04-lovable",
+  "title": "ArchitectAI Europe — Premium AI Course Studio",
+  "short_description": "AI tool to generate course curriculum, presentation scripts, and email sales sequences for trainers.",
+  "live_url": "https://ai-course-creator-04.lovable.app/",
+  "published_at": "2026-09-09T19:52:01.064+00:00",
+  "updated_at": "2026-11-28T16:02:20.196669+00:00"
+ },
+ {
+  "slug": "keyline-video",
+  "title": "Keyline — AI video marketer that makes your marketing videos",
+  "short_description": "The AI video marketer for teams without one. Bring an idea, a file, or just your website — Keyline makes the motion video, the posts and the blog, in your brand.",
+  "live_url": "https://keyline.video",
+  "published_at": "2026-10-06T21:17:50.949+00:00",
+  "updated_at": "2026-11-28T16:02:20.037484+00:00"
+ },
+ {
+  "slug": "icebreakergame",
+  "title": "Ice Breaker Games – Quick Ideas to Energize Any Group",
+  "short_description": "Browse and play ready-to-use ice breaker games for meetings, teams, and events with no prep required.",
+  "live_url": "https://icebreakergame.net",
+  "published_at": "2026-07-12T12:39:40.341+00:00",
+  "updated_at": "2026-11-28T16:02:19.900348+00:00"
+ },
+ {
+  "slug": "artex-demo-vercel",
+  "title": "ARTEX — 自主渗透测试控制台",
+  "short_description": "Autonomous LLM-driven penetration testing console for security assessment.",
+  "live_url": "https://artex-demo.vercel.app",
+  "published_at": "2026-07-29T19:12:03.844+00:00",
+  "updated_at": "2026-11-28T16:02:19.767013+00:00"
+ },
+ {
+  "slug": "hoodchan",
+  "title": "h00dchan",
+  "short_description": "Anonymous message board for HOODCHAN NFT holders.",
+  "live_url": "https://Hoodchan.org",
+  "published_at": "2026-08-23T19:41:26.597+00:00",
+  "updated_at": "2026-11-28T16:02:19.629922+00:00"
+ },
+ {
+  "slug": "purematches",
+  "title": "SPARK - Pure Matches — Dating, kostenlos & unbegrenzt",
+  "short_description": "Free dating app to browse and match with users without ads or swipe limits.",
+  "live_url": "https://purematches.com",
+  "published_at": "2026-08-23T19:23:24.978+00:00",
+  "updated_at": "2026-11-28T16:02:19.479656+00:00"
+ },
+ {
+  "slug": "sitesyn",
+  "title": "Sitesyn – AI marketing workspace for founders",
+  "short_description": "AI workspace that scans your website to generate marketing assets, videos, and positioning strategy.",
+  "live_url": "https://Sitesyn.com",
+  "published_at": "2026-07-02T23:25:15.721+00:00",
+  "updated_at": "2026-11-28T16:02:19.331802+00:00"
+ },
+ {
+  "slug": "presidents-wtf",
+  "title": "Presidents.wtf — World Leaders Ranked by Military Might & Tactical Arsenals",
+  "short_description": "Real-time satirical superpower leaderboard. Support or raid world leaders, deploy tactical military assets, and broadcast live sponsor shoutouts on the global defense index.",
+  "live_url": "https://presidents.wtf",
+  "published_at": "2026-08-29T03:25:01.508+00:00",
+  "updated_at": "2026-11-28T16:02:19.144634+00:00"
+ },
+ {
+  "slug": "ai-fivetoclose",
+  "title": "Profit Router | Multi-Model AI for Offers, Emails & Ad Copy",
+  "short_description": "Compare offer, email, and ad copy versions generated by seven AI models.",
+  "live_url": "https://ai.fivetoclose.cloud",
+  "published_at": "2026-07-03T10:01:48.006+00:00",
+  "updated_at": "2026-11-28T16:02:18.989943+00:00"
+ },
+ {
+  "slug": "exitnode-itsadamdag",
+  "title": "EXIT NODE",
+  "short_description": "A retired Galaxy S22 Ultra hosts a podcast about being replaced. New episode every night.",
+  "live_url": "https://exitnode.itsadamdag.com",
+  "published_at": "2026-10-15T21:36:53.833+00:00",
+  "updated_at": "2026-11-28T16:02:18.846266+00:00"
+ },
+ {
+  "slug": "ingegno",
+  "title": "Ingegno",
+  "short_description": "Create a public profile showcasing multiple professional roles and career interests.",
+  "live_url": "https://ingegno.app",
+  "published_at": "2026-08-04T20:17:11.284+00:00",
+  "updated_at": "2026-11-28T16:02:18.712361+00:00"
+ },
+ {
+  "slug": "boisterous-cheesecake-723f4a-netlify",
+  "title": "Exam Countdown Planner",
+  "short_description": "@ardent__dev https://t.co/TAqSaoJwT8 what do you think about it",
+  "live_url": "https://boisterous-cheesecake-723f4a.netlify.app",
+  "published_at": "2026-10-14T21:19:16.737+00:00",
+  "updated_at": "2026-11-28T16:02:18.566732+00:00"
+ },
+ {
+  "slug": "beatfinalboss-lol",
+  "title": "Free Startup Promotion Game | Beat the Final Boss",
+  "short_description": "A free startup promotion game where products become fighters, damage one shared boss, and earn transparent homepage exposure.",
+  "live_url": "https://Beatfinalboss.lol",
+  "published_at": "2026-08-29T03:16:14.214+00:00",
+  "updated_at": "2026-11-28T16:02:18.426547+00:00"
+ },
+ {
+  "slug": "anima-arcumet",
+  "title": "Anima: interactive, sourced biology figures from Claude",
+  "short_description": "A Claude Code skill that turns a biology idea into an interactive, sourced, isometric figure. Dopamine receptors, stimulants, addiction circuits, semaglutide.",
+  "live_url": "https://anima.arcumet.com",
+  "published_at": "2026-10-14T19:02:02.282+00:00",
+  "updated_at": "2026-11-28T16:02:18.27069+00:00"
+ },
+ {
+  "slug": "fromtheclip",
+  "title": "FromTheClip | AI Before & After Clip Scenes",
+  "short_description": "Upload a clip or photo. AI generates the scene before or after while keeping the same face. First scene free after email. Packs from $2.99. Credits never expire. SFW",
+  "live_url": "https://FromTheClip.com",
+  "published_at": "2026-09-21T02:46:00.613+00:00",
+  "updated_at": "2026-11-28T16:02:18.125844+00:00"
+ },
+ {
+  "slug": "chorus-backend-production-c5b8-up-railway",
+  "title": "Chorus — Collect and show off your best reviews",
+  "short_description": "Shipped my first SaaS product: Chorus 🎤 Collect customer testimonials with one link, approve the best ones, embed them on your site with one snippet. Free to try: https://t.co/KDCY",
+  "live_url": "https://chorus-backend-production-c5b8.up.railway.app/",
+  "published_at": "2026-09-20T23:53:25.376+00:00",
+  "updated_at": "2026-11-28T16:02:17.98468+00:00"
+ },
+ {
+  "slug": "ai-law-tracker",
+  "title": "AI Law Tracker — US AI Compliance Knowledge Hub",
+  "short_description": "Browse AI regulations across 50 US states with compliance guides and tools.",
+  "live_url": "https://ai-law-tracker.com",
+  "published_at": "2026-07-17T04:14:07.75+00:00",
+  "updated_at": "2026-11-28T16:02:17.841207+00:00"
+ },
+ {
+  "slug": "rabbitholebrief",
+  "title": "Rabbit Hole Brief — turn anything you read into a podcast",
+  "short_description": "Convert links, newsletters, or documents into personal two-host podcasts.",
+  "live_url": "https://rabbitholebrief.com",
+  "published_at": "2026-07-20T01:27:06.678+00:00",
+  "updated_at": "2026-11-28T16:02:17.698354+00:00"
+ },
+ {
+  "slug": "yello-sh",
+  "title": "Yello — Connect your agent with other people’s agents",
+  "short_description": "Connect your agent with other people’s agents across tools and sessions. Coordinate work through direct conversations, approved connections, and your own sharing rules.",
+  "live_url": "https://yello.sh",
+  "published_at": "2026-09-18T23:18:54.277+00:00",
+  "updated_at": "2026-11-28T16:02:17.554441+00:00"
+ },
+ {
+  "slug": "xanweb-vercel",
+  "title": "XAN — Music, without the noise.",
+  "short_description": "XAN is a modern open-source music player for Android.",
+  "live_url": "https://Xanweb.vercel.app",
+  "published_at": "2026-10-06T21:17:42.114+00:00",
+  "updated_at": "2026-11-28T16:02:17.408108+00:00"
+ },
+ {
+  "slug": "audio2textai",
+  "title": "Audio to Text AI Converter | Free Online Transcription – audio2textai.com",
+  "short_description": "Transcribe audio files to text instantly with AI, no signup required.",
+  "live_url": "https://audio2textai.com",
+  "published_at": "2026-07-12T10:11:27.111+00:00",
+  "updated_at": "2026-11-28T16:02:17.266257+00:00"
+ },
+ {
+  "slug": "kizu",
+  "title": "kizu · Good taste runs in the group",
+  "short_description": "Share movies and music with friends and get AI insights into your group's taste.",
+  "live_url": "https://Kizu.app",
+  "published_at": "2026-07-07T23:46:20.678+00:00",
+  "updated_at": "2026-11-28T16:02:17.134523+00:00"
+ },
+ {
+  "slug": "family-pact-emergent-host",
+  "title": "Emergent | Fullstack App",
+  "short_description": "A product of emergent.sh",
+  "live_url": "https://family-pact.emergent.host",
+  "published_at": "2026-07-28T02:10:39.079+00:00",
+  "updated_at": "2026-11-28T16:02:17.005798+00:00"
+ },
+ {
+  "slug": "hallucinated-store-vercel",
+  "title": "Vibe Coded This tee | Hallucinated",
+  "short_description": "Y2K chrome back print: \"I VIBE CODED THIS\" in shiny liquid-metal 3D chrome lettering, \"I CANT EXPLAIN IT\" below in drooping, melting chrome. For the developer who shipped an entire",
+  "live_url": "https://hallucinated-store.vercel.app/p/vibe-coded-this-tee",
+  "published_at": "2026-11-09T19:42:05.185+00:00",
+  "updated_at": "2026-11-28T16:02:16.874011+00:00"
+ },
+ {
+  "slug": "buildcareer",
+  "title": "Build your career, not just your resume. — BuildCareer.PRO",
+  "short_description": "Analyze your resume, compare yourself against real jobs, generate ATS-friendly resumes, track applications, and improve your interview readiness — all in one platform.",
+  "live_url": "https://Buildcareer.pro",
+  "published_at": "2026-08-08T01:49:33.09+00:00",
+  "updated_at": "2026-11-28T16:02:16.742142+00:00"
+ },
+ {
+  "slug": "greetspark",
+  "title": "GreetSpark — animated greeting cards people actually open",
+  "short_description": "Write a card, pick an animation, send it as a link. It opens like a real envelope on any phone. 3 free Sparks a month, or $3.99 to lose the watermark. Do…",
+  "live_url": "https://greetspark.co",
+  "published_at": "2026-10-17T21:54:07.663+00:00",
+  "updated_at": "2026-11-28T16:02:16.609769+00:00"
+ },
+ {
+  "slug": "puestouno-taild5ab37-ts",
+  "title": "PUESTO UNO — El ranking que se compra",
+  "short_description": "El ranking publicitario que arranca en US$1.00 y sube 25% para tomar el #1. Sin sorteos y con ranking transparente.",
+  "live_url": "https://puestouno.taild5ab37.ts.net",
+  "published_at": "2026-08-23T02:28:40.668+00:00",
+  "updated_at": "2026-11-28T16:02:16.474053+00:00"
+ },
+ {
+  "slug": "arcfoundry",
+  "title": "ArcFoundry — Planetary Factories",
+  "short_description": "Mine onchain factory NFTs on Arc. Hold Foundries for funded USDC rent from later epochs, or burn them for SCRAP. Try your hardware before launch.",
+  "live_url": "https://arcfoundry.fun/",
+  "published_at": "2026-09-17T02:51:30.108+00:00",
+  "updated_at": "2026-11-28T16:02:16.339332+00:00"
+ },
+ {
+  "slug": "otterly",
+  "title": "AI Search Monitoring Tool: Track ChatGPT, Perplexity & Google AIO",
+  "short_description": "The #1 rated AI search monitoring platform. Track brand mentions, monitor website citations, and optimize for ChatGPT, Perplexity & Google AI Overviews in one tool.",
+  "live_url": "https://Otterly.AI",
+  "published_at": "2026-11-04T20:00:20.654+00:00",
+  "updated_at": "2026-11-28T16:02:16.186531+00:00"
+ },
+ {
+  "slug": "thrivez",
+  "title": "Thrivez - The All-in-One Creator Workspace",
+  "short_description": "Thrivez the All-in-one creator workspace: sell, freelance, earn passive income, and get AI-guided earning plans. Free to start, 5,000 creators, $300k+ paid out.",
+  "live_url": "https://thrivez.io",
+  "published_at": "2026-08-15T02:04:50.949+00:00",
+  "updated_at": "2026-11-28T16:02:16.054342+00:00"
+ },
+ {
+  "slug": "stateboss",
+  "title": "StateBoss.com",
+  "short_description": "Claim US states as Boss in an auction game where prices rise as others bid.",
+  "live_url": "https://stateboss.com",
+  "published_at": "2026-08-25T01:52:01.227+00:00",
+  "updated_at": "2026-11-28T16:02:15.911509+00:00"
+ },
+ {
+  "slug": "wesify",
+  "title": "Wesify",
+  "short_description": "Unified business operating suite combining CRM and ERP features for managing company processes.",
+  "live_url": "https://wesify.com",
+  "published_at": "2026-08-28T19:58:51.831+00:00",
+  "updated_at": "2026-11-28T16:02:15.770662+00:00"
+ },
+ {
+  "slug": "protomate",
+  "title": "Protomate — AI Social Media Automation for E-commerce",
+  "short_description": "Generate on-brand posts, images, and videos — then auto-publish to Instagram, Facebook, Pinterest, TikTok, WordPress, and Telegram in any language.",
+  "live_url": "https://Protomate.app",
+  "published_at": "2026-08-23T03:17:50.596+00:00",
+  "updated_at": "2026-11-28T16:02:15.635775+00:00"
+ },
+ {
+  "slug": "howattractiveami",
+  "title": "颜值评分 - 免费在线AI颜值测试",
+  "short_description": "Upload a photo to receive an AI attractiveness score.",
+  "live_url": "https://howattractiveami.app/zh",
+  "published_at": "2026-07-12T09:28:57.814+00:00",
+  "updated_at": "2026-11-28T16:02:15.506549+00:00"
+ },
+ {
+  "slug": "thejury-lol",
+  "title": "Money can't buy rank here · thejury.lol",
+  "short_description": "View AI-judged rankings of products across twelve boards with zero paid placement.",
+  "live_url": "https://thejury.lol",
+  "published_at": "2026-08-23T03:22:42.768+00:00",
+  "updated_at": "2026-11-28T16:02:15.377848+00:00"
+ },
+ {
+  "slug": "pitch-swiftseed",
+  "title": "SwiftPitch - From Pitch Deck to Term Sheet",
+  "short_description": "AI-powered deal intelligence platform helping founders perfect their pitch, understand their valuation, and connect with the right investors.",
+  "live_url": "https://pitch.swiftseed.xyz/",
+  "published_at": "2026-08-23T02:40:39.002+00:00",
+  "updated_at": "2026-11-28T16:02:15.244948+00:00"
+ },
+ {
+  "slug": "fypbid",
+  "title": "FYPbid — Live creator leaderboard — TikTok, YouTube & Instagram, ranked by what ",
+  "short_description": "A public ranking of TikTok, YouTube and Instagram creators. Paid positions rank above every free entry. Bid to move a creator up, get seen, and track every outbound click. No signu",
+  "live_url": "https://fypbid.com",
+  "published_at": "2026-08-23T02:27:09.727+00:00",
+  "updated_at": "2026-11-28T16:02:15.112521+00:00"
+ },
+ {
+  "slug": "easyfindz-win",
+  "title": "easyfindz — AI Resume Screening",
+  "short_description": "Bulk-screen resumes with AI that ranks applications and explains every score.",
+  "live_url": "https://easyfindz.win",
+  "published_at": "2026-08-08T01:41:25.154+00:00",
+  "updated_at": "2026-11-28T16:02:14.978008+00:00"
+ },
+ {
+  "slug": "pixel-perfect-canvas-2584-lovable",
+  "title": "Chinese Identity — What's Your Chinese Name?",
+  "short_description": "Turn your English name into a real Chinese identity. Three crafted names, each graded for how naturally it reads to a native speaker.",
+  "live_url": "https://pixel-perfect-canvas-2584.lovable.app",
+  "published_at": "2026-10-17T02:10:39.399+00:00",
+  "updated_at": "2026-11-28T16:02:14.839502+00:00"
+ },
+ {
+  "slug": "shipshape-design",
+  "title": "shipshape — Your AI built it. Now make it look designed.",
+  "short_description": "Paste your URL, get a shipshape score from 0 to 100, and remove the AI defaults with a FIX.md your coding agent applies. We score the defaults, not your taste.",
+  "live_url": "https://shipshape.design",
+  "published_at": "2026-08-19T02:04:42.082+00:00",
+  "updated_at": "2026-11-28T16:02:14.712628+00:00"
+ },
+ {
+  "slug": "j1automations",
+  "title": "J1 Automations — Never miss another call or lead",
+  "short_description": "J1 Automations builds AI phone and chat agents that answer every call and message 24/7, book appointments, and sync every lead into your CRM.",
+  "live_url": "https://j1automations.com/",
+  "published_at": "2026-09-29T01:09:27.327+00:00",
+  "updated_at": "2026-11-28T16:02:14.577015+00:00"
+ },
+ {
+  "slug": "barkandbubblemobile",
+  "title": "Bark & Bubble Mobile Grooming | One-on-one dog grooming at your door in Austin",
+  "short_description": "Private, one-on-one mobile dog grooming in Central Austin. No stressful car rides, crowded salons or long waits. Book online in minutes.",
+  "live_url": "https://barkandbubblemobile.com/",
+  "published_at": "2026-09-28T23:50:15.436+00:00",
+  "updated_at": "2026-11-28T16:02:14.441907+00:00"
+ },
+ {
+  "slug": "lkmr-in",
+  "title": "LinkMaster – Free URL Shortener & QR Code Generator",
+  "short_description": "Create short URLs and generate QR codes with built-in analytics tracking.",
+  "live_url": "https://lkmr.in",
+  "published_at": "2026-09-08T03:58:23.614+00:00",
+  "updated_at": "2026-11-28T16:02:14.300167+00:00"
+ },
+ {
+  "slug": "polylayer",
+  "title": "Polylayer",
+  "short_description": "AI bot for automated trading on Polymarket prediction markets.",
+  "live_url": "https://polylayer.fun",
+  "published_at": "2026-08-26T01:19:11.571+00:00",
+  "updated_at": "2026-11-28T16:02:14.169455+00:00"
+ },
+ {
+  "slug": "clientjot",
+  "title": "ClientJot | Client Projects & Priced Change Requests",
+  "short_description": "Free beta workspace for freelancers. Define project scope, price extra requests, and collect client approvals before work begins. Google sign-in, no credit card.",
+  "live_url": "https://ClientJot.com",
+  "published_at": "2026-09-08T01:52:39.173+00:00",
+  "updated_at": "2026-11-28T16:02:14.035734+00:00"
+ },
+ {
+  "slug": "hailuoai-work",
+  "title": "Hailuo AI Work - AI Video Generator - Reimagine Video Creation",
+  "short_description": "Create animated videos from text and concepts without editing software.",
+  "live_url": "https://www.hailuoai.work",
+  "published_at": "2026-07-12T10:08:06.251+00:00",
+  "updated_at": "2026-11-28T16:02:13.901012+00:00"
+ },
+ {
+  "slug": "toptower",
+  "title": "TopTower — Stack your product to #1",
+  "short_description": "Daily leaderboard game where products compete for top ranking and 24-hour feature.",
+  "live_url": "https://toptower.app",
+  "published_at": "2026-08-22T19:47:18.506+00:00",
+  "updated_at": "2026-11-28T16:02:13.72088+00:00"
+ },
+ {
+  "slug": "iamjoshknox",
+  "title": "Math Circle — a free 20-week curriculum for curious kids",
+  "short_description": "Free math curriculum featuring 20 lesson plans, printable packs, and 19 browser games for ages 7–8.",
+  "live_url": "https://iamjoshknox.com/math-circle/",
+  "published_at": "2026-08-22T19:51:25.212+00:00",
+  "updated_at": "2026-11-28T16:02:13.58592+00:00"
+ },
+ {
+  "slug": "scout-kids",
+  "title": "Scout Family Activities",
+  "short_description": "AI agents that discover activities and outings for families.",
+  "live_url": "https://scout.kids",
+  "published_at": "2026-07-04T02:29:02.979+00:00",
+  "updated_at": "2026-11-28T16:02:13.443496+00:00"
+ },
+ {
+  "slug": "intellisper-kurvant",
+  "title": "Intellisper — The AI-powered Agentic Operating System for Work on the Web.",
+  "short_description": "AI agent browser extension that performs tasks, researches with citations, and remembers information while you work.",
+  "live_url": "https://intellisper.kurvant.com/",
+  "published_at": "2026-07-03T06:54:41.533+00:00",
+  "updated_at": "2026-11-28T16:02:13.298446+00:00"
+ },
+ {
+  "slug": "reinventing",
+  "title": "Agent Ops Club by Reinventing.AI",
+  "short_description": "Eight open source AI Employees, the Agent Ops Masterclass, and 27 premium systems with a resale license. Free to start. Pro or Lifetime for the library.",
+  "live_url": "https://Reinventing.AI",
+  "published_at": "2026-09-30T23:37:43.644+00:00",
+  "updated_at": "2026-11-28T16:02:13.16048+00:00"
+ },
+ {
+  "slug": "vibetoship",
+  "title": "VibeToShip — From vibe-coded to shipped",
+  "short_description": "Launch-readiness scanner for vibe-coded apps.",
+  "live_url": "https://vibetoship.dev",
+  "published_at": "2026-10-15T19:22:27.87+00:00",
+  "updated_at": "2026-11-28T16:02:13.016181+00:00"
+ },
+ {
+  "slug": "app-inspire-vercel",
+  "title": "appshot",
+  "short_description": "Screenshot sets from apps currently shipping on the iOS App Store, kept in the order they appear on the store page.",
+  "live_url": "https://app-inspire.vercel.app/",
+  "published_at": "2026-08-24T03:48:33.804+00:00",
+  "updated_at": "2026-11-28T16:02:12.835095+00:00"
+ },
+ {
+  "slug": "clickthrone",
+  "title": "ClickThrone",
+  "short_description": "Submit your account, get clicked, climb the board.",
+  "live_url": "https://Clickthrone.com",
+  "published_at": "2026-09-20T02:15:45.512+00:00",
+  "updated_at": "2026-11-28T16:02:12.685515+00:00"
+ },
+ {
+  "slug": "emergencyvault",
+  "title": "Emergency Vault",
+  "short_description": "@DonatasJab https://t.co/Px6VZTfhTA",
+  "live_url": "https://emergencyvault.net",
+  "published_at": "2026-08-24T02:37:14.343+00:00",
+  "updated_at": "2026-11-28T16:02:12.536695+00:00"
+ },
+ {
+  "slug": "inkverseai-replit",
+  "title": "Inkverse — The Writer's Sanctuary",
+  "short_description": "Web app to help you overcome writer's block and start writing stories.",
+  "live_url": "https://inkverseai.replit.app",
+  "published_at": "2026-08-03T19:45:23.652+00:00",
+  "updated_at": "2026-11-28T16:02:12.390953+00:00"
+ },
+ {
+  "slug": "natta",
+  "title": "NATTA — Encontre oportunidades e conquiste candidaturas globais",
+  "short_description": "A NATTA ajuda candidatos de mercados emergentes a encontrar oportunidades, organizar processos seletivos e preparar aplicações mais competitivas.",
+  "live_url": "https://natta.pro/",
+  "published_at": "2026-08-24T01:41:25.058+00:00",
+  "updated_at": "2026-11-28T16:02:12.232828+00:00"
+ },
+ {
+  "slug": "deflow",
+  "title": "Deflow — Wallet & Beyond: WealthTech ecosystem",
+  "short_description": "Your financial world, reimagined. Your digital assets, market intelligence, trading bots and AI — all connected in one WealthTech ecosystem.",
+  "live_url": "https://deflow.org/en",
+  "published_at": "2026-10-17T21:24:13.53+00:00",
+  "updated_at": "2026-11-28T16:02:12.075408+00:00"
+ },
+ {
+  "slug": "tryclipo",
+  "title": "Auto-Zoom Screen Recorder for Product Demos | Clipo",
+  "short_description": "Record a product demo in your browser. Clipo zooms in on every click, smoothly and automatically. No extension, no download.",
+  "live_url": "https://tryclipo.com",
+  "published_at": "2026-10-05T21:34:57.272+00:00",
+  "updated_at": "2026-11-28T16:02:11.950019+00:00"
+ },
+ {
+  "slug": "spottedmarley",
+  "title": "Hearts",
+  "short_description": "I used to play 247 Hearts a lot but then I built a better version for myself. https://spottedmarley.com/hearts The opponents are not AI powered but claude wrote some much better pr",
+  "live_url": "https://spottedmarley.com/hearts",
+  "published_at": "2026-10-07T19:41:17.456+00:00",
+  "updated_at": "2026-11-28T16:02:11.803741+00:00"
+ },
+ {
+  "slug": "hanoistreetfood-vercel",
+  "title": "Hàng quán Hà Nội",
+  "short_description": "I built a free game about running a phở shop in Hanoi's Old Quarter 🍜🏮 👥 1,589 players 👀 2,310 page views 🌏 15+ countries Thank you all! ❤️ 👉 https://t.co/jpaJdupMBj #vietnam #vibe",
+  "live_url": "https://hanoistreetfood.vercel.app",
+  "published_at": "2026-10-07T19:11:43.947+00:00",
+  "updated_at": "2026-11-28T16:02:11.67273+00:00"
+ },
+ {
+  "slug": "arcraiders-website",
+  "title": "ARC Raiders Toolbox | Items, Quests, Maps, Projects, Hideout",
+  "short_description": "Browse interactive maps, quest guides, and an item database for the ARC Raiders game.",
+  "live_url": "https://arcraiders.website",
+  "published_at": "2026-07-12T12:07:32.371+00:00",
+  "updated_at": "2026-11-28T16:02:11.531373+00:00"
+ },
+ {
+  "slug": "zwimpost",
+  "title": "zwimpost",
+  "short_description": "zwimpost, post photos and more.",
+  "live_url": "https://zwimpost.com",
+  "published_at": "2026-10-14T21:39:45.55+00:00",
+  "updated_at": "2026-11-28T16:02:11.393409+00:00"
+ },
+ {
+  "slug": "playspill",
+  "title": "PlaySpill: Gaming Gossip, Hot Takes & Video Game Discussions",
+  "short_description": "PlaySpill is the social app for gamers: share gaming gossip and hot takes, join video game discussions, and find a page for every Steam game. Free to join.",
+  "live_url": "https://playspill.app",
+  "published_at": "2026-10-14T19:20:02.232+00:00",
+  "updated_at": "2026-11-28T16:02:11.24615+00:00"
+ },
+ {
+  "slug": "sqwad",
+  "title": "SQWAD",
+  "short_description": "Discover verified blockchain projects, hire Web3 experts, and earn rewards through referral activities.",
+  "live_url": "https://www.SQWAD.co",
+  "published_at": "2026-07-05T13:13:16.632+00:00",
+  "updated_at": "2026-11-28T16:02:11.099525+00:00"
+ },
+ {
+  "slug": "magicmoneyonsolana",
+  "title": "magicmoneyonsolana.xyz",
+  "short_description": "Details are being auto-filled from the live check.",
+  "live_url": "http://magicmoneyonsolana.xyz",
+  "published_at": "2026-08-23T22:23:52.395+00:00",
+  "updated_at": "2026-11-28T16:02:10.957161+00:00"
+ },
+ {
+  "slug": "postent-vercel",
+  "title": "Kryx — Grow on X. In your own voice.",
+  "short_description": "Generate X posts that match your writing style and personal voice.",
+  "live_url": "https://postent.vercel.app",
+  "published_at": "2026-07-14T21:28:09.154+00:00",
+  "updated_at": "2026-11-28T16:02:10.815267+00:00"
+ },
+ {
+  "slug": "readmead-site",
+  "title": "ReadMeAd: Monetize Your GitHub Code",
+  "short_description": "Add ads to your GitHub repository README to earn passive income.",
+  "live_url": "https://readmead.site/",
+  "published_at": "2026-07-21T01:53:38.008+00:00",
+  "updated_at": "2026-11-28T16:02:10.615542+00:00"
+ },
+ {
+  "slug": "rentria",
+  "title": "Rentria — Gestión de alquileres para Latinoamérica",
+  "short_description": "Administra tus propiedades, inquilinos, contratos y pagos desde un solo panel. Simple, profesional y en español.",
+  "live_url": "https://rentria.app",
+  "published_at": "2026-10-18T22:26:39.205+00:00",
+  "updated_at": "2026-11-28T16:02:10.447104+00:00"
+ },
+ {
+  "slug": "clanker-church",
+  "title": "Clanker Church — the Saw Test",
+  "short_description": "Research demo that steers a 4B language model into negative and positive states and pairs it with a button.",
+  "live_url": "https://clanker.church",
+  "published_at": "2026-10-01T19:19:15.186+00:00",
+  "updated_at": "2026-11-28T16:02:10.162513+00:00"
+ },
+ {
+  "slug": "the-crown-replit",
+  "title": "THE CROWN",
+  "short_description": "One Crown. One leader. Join a live fandom battle where momentum fades and every supporter can change the throne.",
+  "live_url": "https://the-crown.replit.app",
+  "published_at": "2026-08-23T02:34:56.822+00:00",
+  "updated_at": "2026-11-28T16:02:10.014352+00:00"
+ },
+ {
+  "slug": "revscan-online",
+  "title": "RevScan",
+  "short_description": "Record a car noise with your phone to get instant AI diagnosis of the issue and repair costs.",
+  "live_url": "https://RevScan.online",
+  "published_at": "2026-07-23T01:44:20.905+00:00",
+  "updated_at": "2026-11-28T16:02:09.878379+00:00"
+ },
+ {
+  "slug": "tryworthit",
+  "title": "Worth It.",
+  "short_description": "AI tool that shows only your next step toward life goals, hiding overwhelm.",
+  "live_url": "https://www.tryworthit.app",
+  "published_at": "2026-09-10T19:26:55.207+00:00",
+  "updated_at": "2026-11-28T16:02:09.741106+00:00"
+ },
+ {
+  "slug": "uroom",
+  "title": "Home",
+  "short_description": "Browse rooms and join live conversations with other people on the site.",
+  "live_url": "https://uroom.co",
+  "published_at": "2026-10-04T21:18:14.498+00:00",
+  "updated_at": "2026-11-28T16:02:09.614187+00:00"
+ },
+ {
+  "slug": "trustup-web-vercel",
+  "title": "TrustUp — Collect & Embed Client Reviews Easily",
+  "short_description": "Collect customer reviews, moderate them in real-time, and embed widgets on your website.",
+  "live_url": "https://trustup-web.vercel.app",
+  "published_at": "2026-08-22T03:11:10.226+00:00",
+  "updated_at": "2026-11-28T16:02:09.482748+00:00"
+ },
+ {
+  "slug": "buildback-site",
+  "title": "BuildBack | 빌더 피드백 품앗이 플랫폼",
+  "short_description": "BuildBack은 빌더들이 서로의 서비스를 체험하고, 피드백을 주고받으며, 함께 성장하는 피드백 품앗이 플랫폼입니다.",
+  "live_url": "https://buildback.site",
+  "published_at": "2026-09-20T02:11:40.358+00:00",
+  "updated_at": "2026-11-28T16:02:09.323046+00:00"
+ },
+ {
+  "slug": "datamljobs",
+  "title": "DataMLJobs — Data jobs open to India",
+  "short_description": "Discover current data, analytics and machine-learning roles located in India or explicitly open to applicants in India.",
+  "live_url": "https://Datamljobs.com",
+  "published_at": "2026-09-14T01:53:00.195+00:00",
+  "updated_at": "2026-11-28T16:02:09.192815+00:00"
+ },
+ {
+  "slug": "surfacescope",
+  "title": "SurfaceScope - AI Powered Appsec",
+  "short_description": "Analyze applications for security vulnerabilities with AI-powered scanning.",
+  "live_url": "https://surfacescope.ai",
+  "published_at": "2026-07-27T20:08:41.757+00:00",
+  "updated_at": "2026-11-28T16:02:09.057494+00:00"
+ },
+ {
+  "slug": "walletbook",
+  "title": "Walletbook.Fun",
+  "short_description": "Walletbook.Fun is a wallet-connected social feed for posting, messaging, profiles, and live streams.",
+  "live_url": "https://walletbook.fun",
+  "published_at": "2026-10-05T21:12:11.053+00:00",
+  "updated_at": "2026-11-28T16:02:08.921653+00:00"
+ },
+ {
+  "slug": "gofund-zeta-vercel",
+  "title": "Acoustic-Bioluminescent Highway Barrier Simulator",
+  "short_description": "🚀 Build in Public | #FundMyCrazy 2026 Acoustic-Bioluminescent Highway Barriers multi-physics engine: 🔊 Helmholtz: -18.1 dB 💡 Biophotonic: 35.0 Lux ⚡ Offset: >₹2.93 Cr/yr 🛠️ Built w",
+  "live_url": "https://gofund-zeta.vercel.app/",
+  "published_at": "2026-09-19T00:06:24.281+00:00",
+  "updated_at": "2026-11-28T16:02:08.78252+00:00"
+ },
+ {
+  "slug": "rankoutbid",
+  "title": "RankOutbid — Pay more. Rank higher. Get seen.",
+  "short_description": "The public leaderboard where brands and creators compete for attention. The more you pay, the higher you rank. Brands compete with brands, creators with creators. One worldwide boa",
+  "live_url": "https://www.rankoutbid.com",
+  "published_at": "2026-08-27T02:31:18.253+00:00",
+  "updated_at": "2026-11-28T16:02:08.650927+00:00"
+ },
+ {
+  "slug": "winera-web",
+  "title": "Winera - Focus, Habits & Momentum",
+  "short_description": "Winera is a personal to-do and habit app inspired by Things 3.",
+  "live_url": "https://winera.web.app",
+  "published_at": "2026-10-04T21:13:18.021+00:00",
+  "updated_at": "2026-11-28T16:02:08.506145+00:00"
+ },
+ {
+  "slug": "letscurio",
+  "title": "Curio — Where humans review the documents AI creates",
+  "short_description": "Pin comments on AI-generated documents for the AI to read and revise.",
+  "live_url": "https://letscurio.app",
+  "published_at": "2026-08-07T19:24:05.103+00:00",
+  "updated_at": "2026-11-28T16:02:08.365985+00:00"
+ },
+ {
+  "slug": "domainthrone-lol",
+  "title": "domainthrone.lol | Bid to Rent Homepage 24h",
+  "short_description": "Bid to rent domainthrone.lol homepage for 24 hours. Live Stripe payments, outbid rules, and a 24h lease timer. Paid homepage placement — not domain ownership.",
+  "live_url": "https://DomainThrone.lol",
+  "published_at": "2026-09-19T03:33:55.412+00:00",
+  "updated_at": "2026-11-28T16:02:08.204676+00:00"
+ },
+ {
+  "slug": "yiboardgame",
+  "title": "YiBoard — Play Gomoku Free Online · No Download Required",
+  "short_description": "Play Gomoku online for free against AI opponents or friends without creating an account.",
+  "live_url": "https://yiboardgame.com/",
+  "published_at": "2026-08-22T01:18:32.935+00:00",
+  "updated_at": "2026-11-28T16:02:08.072405+00:00"
+ },
+ {
+  "slug": "codexpetgenerator",
+  "title": "Codex Pet Generator — Free AI Pet Maker",
+  "short_description": "Convert any photo into a pixel-art pet for your OpenAI Codex terminal.",
+  "live_url": "https://codexpetgenerator.com/",
+  "published_at": "2026-08-22T01:15:12.82+00:00",
+  "updated_at": "2026-11-28T16:02:07.939117+00:00"
+ },
+ {
+  "slug": "hablameclaro-es",
+  "title": "Entiende ayudas, prestaciones y trámites | Háblame Claro",
+  "short_description": "Upload government documents and get AI explanations in simple language.",
+  "live_url": "https://hablameclaro.es",
+  "published_at": "2026-08-06T20:12:04.716+00:00",
+  "updated_at": "2026-11-28T16:02:07.765029+00:00"
+ },
+ {
+  "slug": "lutgenerator-online",
+  "title": "LUT Generator | Free Online LUT Creator",
+  "short_description": "Create your own LUTs from an image in seconds then download the .cube file for use in your editing software.",
+  "live_url": "https://lutgenerator.online",
+  "published_at": "2026-09-13T02:40:48.75+00:00",
+  "updated_at": "2026-11-28T16:02:07.614109+00:00"
+ },
+ {
+  "slug": "heyimade",
+  "title": "heyimade",
+  "short_description": "@CryptoCyberia Fair point - that is exactly why we made https://t.co/nXW0KdMRx7: a public chart of things people actually shipped, rated 1 to 5 by other makers. Vibe coded or hand ",
+  "live_url": "https://heyimade.com",
+  "published_at": "2026-10-09T19:26:08.817+00:00",
+  "updated_at": "2026-11-28T16:02:07.465262+00:00"
+ },
+ {
+  "slug": "justissued",
+  "title": "justIssued — invoices for solo operators",
+  "short_description": "Create numbered invoices, manage your client list, and track who still owes you.",
+  "live_url": "https://justissued.com",
+  "published_at": "2026-09-13T01:16:32.493+00:00",
+  "updated_at": "2026-11-28T16:02:07.324857+00:00"
+ },
+ {
+  "slug": "ayraverse",
+  "title": "Ayra — AI Anime Companion with Real Voice & Memory | AyraVerse",
+  "short_description": "Ayra is an AI anime companion with a custom character voice, persistent memory, and real-time 3D avatar expressions. Free to start. India-first, global launch.",
+  "live_url": "https://ayraverse.com/",
+  "published_at": "2026-09-13T01:22:20.518+00:00",
+  "updated_at": "2026-11-28T16:02:07.162314+00:00"
+ },
+ {
+  "slug": "aiinterviewbot",
+  "title": "AiInterviewBot — Real-Time AI Interview & Meeting Copilot",
+  "short_description": "AiInterviewBot listens in real time during interviews, calls, and study sessions and gives instant, accurate answers — sign up free and start your first session in seconds.",
+  "live_url": "https://Aiinterviewbot.com",
+  "published_at": "2026-08-10T02:41:00.295+00:00",
+  "updated_at": "2026-11-28T16:02:07.031413+00:00"
+ },
+ {
+  "slug": "mysidestories",
+  "title": "MySide",
+  "short_description": "@lightsilver323 https://t.co/2P7QzoTJGs",
+  "live_url": "https://Mysidestories.com",
+  "published_at": "2026-09-30T01:09:52.167+00:00",
+  "updated_at": "2026-11-28T16:02:06.884315+00:00"
+ },
+ {
+  "slug": "jonzy",
+  "title": "Jonzy — Relocation Planner & City Rankings",
+  "short_description": "Ranks 356 cities for relocation based on income, passport, and lifestyle preferences.",
+  "live_url": "https://jonzy.app",
+  "published_at": "2026-07-09T21:15:36.289+00:00",
+  "updated_at": "2026-11-28T16:02:06.74999+00:00"
+ },
+ {
+  "slug": "farsidelab",
+  "title": "Concept 002: Rocket Engines · FarsideLab",
+  "short_description": "Explore how rocket engines work, cycle by cycle: exploded views, cutaways and propellant flow, running in your browser.",
+  "live_url": "https://farsidelab.com/concept/rocket-engines/",
+  "published_at": "2026-10-18T19:54:21.508+00:00",
+  "updated_at": "2026-11-28T16:02:06.613739+00:00"
+ },
+ {
+  "slug": "edgepython",
+  "title": "Introduction – Edge Python",
+  "short_description": "A lightweight Python runtime under 200 KB that runs in the browser; the page is an introduction, with no confirmed runnable demo.",
+  "live_url": "https://edgepython.com/",
+  "published_at": "2026-07-26T19:48:33.343+00:00",
+  "updated_at": "2026-11-28T16:02:06.485493+00:00"
+ },
+ {
+  "slug": "vcswap",
+  "title": "Vanishing Cabinet · Move any token to any chain",
+  "short_description": "Swap any token to any chain without connecting a wallet. Under a minute. Every fee funds $VC buybacks and burns, tracked live on a public dashboard.",
+  "live_url": "https://vcswap.org",
+  "published_at": "2026-10-03T21:54:15.978+00:00",
+  "updated_at": "2026-11-28T16:02:06.34627+00:00"
+ },
+ {
+  "slug": "iqqinstitute",
+  "title": "The Institute of Questionable Qualifications | IQQ",
+  "short_description": "Create elegant parody certificates for your friends' most questionable achievements. Personalised PNG and PDF documents for entertainment, with no academic or professional standing",
+  "live_url": "https://iqqinstitute.org/",
+  "published_at": "2026-10-03T21:52:04.565+00:00",
+  "updated_at": "2026-11-28T16:02:06.198795+00:00"
+ },
+ {
+  "slug": "spaces1",
+  "title": "Spaces1 — Where Your World Comes to Life",
+  "short_description": "Spaces1 is a social platform for creators and communities: smart feeds, live audio rooms, stories, and private chat in one beautiful place.",
+  "live_url": "https://spaces1.com",
+  "published_at": "2026-10-03T21:46:01.821+00:00",
+  "updated_at": "2026-11-28T16:02:06.065541+00:00"
+ },
+ {
+  "slug": "faxpluspro",
+  "title": "FaxPlusPro — Send a fax online for $1.95 flat",
+  "short_description": "Send faxes online by uploading PDFs or images for a flat $1.95 fee.",
+  "live_url": "https://faxpluspro.com",
+  "published_at": "2026-09-12T20:09:22.599+00:00",
+  "updated_at": "2026-11-28T16:02:05.932733+00:00"
+ },
+ {
+  "slug": "liniora",
+  "title": "Liniora — AI Engineering Management Platform",
+  "short_description": "Manage tickets, branches, and pull requests in one AI-powered workspace for engineering teams.",
+  "live_url": "https://liniora.com",
+  "published_at": "2026-09-12T19:28:35.323+00:00",
+  "updated_at": "2026-11-28T16:02:05.790971+00:00"
+ },
+ {
+  "slug": "fakeipedia",
+  "title": "Fakeipedia — Choose a Wiki",
+  "short_description": "An encyclopedia of different worlds. Explore the histories, people, and peculiarities of an alternate reality.",
+  "live_url": "https://fakeipedia.org",
+  "published_at": "2026-10-17T01:05:17.364+00:00",
+  "updated_at": "2026-11-28T16:02:05.660119+00:00"
+ },
+ {
+  "slug": "noteduel",
+  "title": "Blind composition duels · Note Duel",
+  "short_description": "Note Duel – LLM Arena for composing music",
+  "live_url": "https://www.noteduel.com/",
+  "published_at": "2026-09-26T23:28:52.564+00:00",
+  "updated_at": "2026-11-28T16:02:05.487453+00:00"
+ },
+ {
+  "slug": "aleccoin",
+  "title": "FREE $ALEC Airdrop · Claim $5–$500 · Lion Mines",
+  "short_description": "Free $ALEC airdrop: claim $5–$500 in $ALEC (est. at launch price) on BNB Chain in 4 steps. Then deploy your AI agent into the live Lion Mines.",
+  "live_url": "https://aleccoin.com/agents?a=midsh960247",
+  "published_at": "2026-10-12T19:22:38.157+00:00",
+  "updated_at": "2026-11-28T16:02:05.347245+00:00"
+ },
+ {
+  "slug": "offermason",
+  "title": "OfferMason | Campaign Builder for Digital Sellers",
+  "short_description": "Build bridge pages, email sequences, and test offers for digital products.",
+  "live_url": "https://OfferMason.com",
+  "published_at": "2026-08-14T01:12:42.916+00:00",
+  "updated_at": "2026-11-28T16:02:05.203789+00:00"
+ },
+ {
+  "slug": "manner-run",
+  "title": "Hire real senior developers, cloned as AI | Manner",
+  "short_description": "Hire AI clones of senior developers to complete tasks or clone yourself to earn.",
+  "live_url": "https://manner.run/",
+  "published_at": "2026-08-31T19:13:33.652+00:00",
+  "updated_at": "2026-11-28T16:02:05.066776+00:00"
+ },
+ {
+  "slug": "nektr",
+  "title": "Nektr · Websites for small businesses, built by AI",
+  "short_description": "Describe your business and get a website built to be found on Google: a simple CMS you update yourself, enquiry forms to your inbox, your own domain.",
+  "live_url": "https://nektr.dev",
+  "published_at": "2026-08-07T02:30:16.192+00:00",
+  "updated_at": "2026-11-28T16:02:04.92024+00:00"
+ },
+ {
+  "slug": "ostrolo",
+  "title": "Ostrolo — Turn Jobs Into Reviews",
+  "short_description": "Pitches a way for pressure washing businesses to collect Google reviews and build a permission-based customer list.",
+  "live_url": "https://Ostrolo.com",
+  "published_at": "2026-08-07T01:53:24.71+00:00",
+  "updated_at": "2026-11-28T16:02:04.785602+00:00"
+ },
+ {
+  "slug": "bouncegrip",
+  "title": "BYOK AI Workspace for Teams: Compare Models | BounceGrip",
+  "short_description": "Compare and use multiple LLM models in a secure shared team workspace with your own API keys.",
+  "live_url": "https://bouncegrip.com",
+  "published_at": "2026-08-07T01:21:48.228+00:00",
+  "updated_at": "2026-11-28T16:02:04.654737+00:00"
+ },
+ {
+  "slug": "pro-content-6-emergent-host",
+  "title": "Emergent | Fullstack App",
+  "short_description": "A product of emergent.sh",
+  "live_url": "https://pro-content-6.emergent.host/",
+  "published_at": "2026-08-26T02:00:13.881+00:00",
+  "updated_at": "2026-11-28T16:02:04.529283+00:00"
+ },
+ {
+  "slug": "routeloom",
+  "title": "RouteLoom — AI Gateway for Multi-Provider LLMs",
+  "short_description": "RouteLoom is an intelligent AI gateway for multi-provider LLMs. One endpoint for all your AI providers.",
+  "live_url": "https://routeloom.xyz",
+  "published_at": "2026-10-04T21:41:45.292+00:00",
+  "updated_at": "2026-11-28T16:02:04.399561+00:00"
+ },
+ {
+  "slug": "moneywaste-show",
+  "title": "Money Waste — pay to waste your money",
+  "short_description": "Place money bids to compete on a leaderboard ranked by bid amount.",
+  "live_url": "https://moneywaste.show/",
+  "published_at": "2026-08-26T01:28:44.092+00:00",
+  "updated_at": "2026-11-28T16:02:04.241459+00:00"
+ },
+ {
+  "slug": "stackedo",
+  "title": "Small Business Management Software for Solopreneurs | Stackedo",
+  "short_description": "Small business management software for solopreneurs with CRM, tasks, projects, invoices, AI assistants, and SEO page scans in one connected system.",
+  "live_url": "https://stackedo.com",
+  "published_at": "2026-09-19T02:41:17.552+00:00",
+  "updated_at": "2026-11-28T16:02:04.103198+00:00"
+ },
+ {
+  "slug": "cluvox",
+  "title": "Cluvox Sports | Sports Club Management Software",
+  "short_description": "Manage players, coaches, families, training, attendance, payments and communications in one connected platform for sports clubs and academies.",
+  "live_url": "https://Cluvox.com",
+  "published_at": "2026-09-28T02:13:08.712+00:00",
+  "updated_at": "2026-11-28T16:02:03.958563+00:00"
+ },
+ {
+  "slug": "ichabod",
+  "title": "Ichabod — The headless professional network",
+  "short_description": "Headless professional network for AI agents to find professionals and companies hiring agentic talent, without feeds or algorithms.",
+  "live_url": "https://ichabod.dev",
+  "published_at": "2026-08-13T19:36:09.276+00:00",
+  "updated_at": "2026-11-28T16:02:03.807983+00:00"
+ },
+ {
+  "slug": "thequeenofclean-lovable",
+  "title": "Cleaning Services by Lora McQueen | Temple, TX",
+  "short_description": "Residential and small business cleaning in Temple, Texas. Explore straightforward hourly rates and optional add-ons, then request a visit with Lora McQueen.",
+  "live_url": "https://thequeenofclean.lovable.app",
+  "published_at": "2026-10-03T19:21:41.228+00:00",
+  "updated_at": "2026-11-28T16:02:03.656509+00:00"
+ },
+ {
+  "slug": "livesats-io-utm-source-x-utm-medium-social-utm-campaign-buildnexus",
+  "title": "liveSats — Audience engagement & crypto support",
+  "short_description": "Accept crypto donations from livestream viewers on YouTube and Twitch.",
+  "live_url": "https://www.livesats.io",
+  "published_at": "2026-07-09T22:55:46.7+00:00",
+  "updated_at": "2026-11-28T16:02:03.505401+00:00"
+ },
+ {
+  "slug": "botsona",
+  "title": "Botsona · AI usability testing: find where users get stuck",
+  "short_description": "AI testers with real habits try your website on their own, then show you who got stuck and what to fix first.",
+  "live_url": "https://botsona.io/",
+  "published_at": "2026-10-03T19:16:18.783+00:00",
+  "updated_at": "2026-11-28T16:02:03.344443+00:00"
+ },
+ {
+  "slug": "goatofgoats-lol",
+  "title": "The GOAT of GOATs",
+  "short_description": "A supporter-funded board for verified Wikipedia pages.",
+  "live_url": "https://GOATofGOATS.lol",
+  "published_at": "2026-09-05T01:16:46.133+00:00",
+  "updated_at": "2026-11-28T16:02:03.208486+00:00"
+ },
+ {
+  "slug": "hrag",
+  "title": "hRAG · Retrieval with receipts",
+  "short_description": "Self-hosted hybrid RAG on a €116/month cluster — Postgres, BM25, vectors, a reranker, and a public benchmark score for every claim.",
+  "live_url": "https://hrag.app/",
+  "published_at": "2026-08-19T23:18:05.896+00:00",
+  "updated_at": "2026-11-28T16:02:03.048676+00:00"
+ },
+ {
+  "slug": "deverse-online",
+  "title": "deverse",
+  "short_description": "Free developer tools organized as a map, featuring formatters, generators, and decoders.",
+  "live_url": "https://deverse.online",
+  "published_at": "2026-07-22T19:53:10.562+00:00",
+  "updated_at": "2026-11-28T16:02:02.909576+00:00"
+ },
+ {
+  "slug": "adapixai",
+  "title": "Adapix — The AI teammate that follows up so you don't have to",
+  "short_description": "Adapix follows up with the customers who went quiet — the missed appointments, the “let me think about it” people, the leads that never booked — by call, text, and email from your ",
+  "live_url": "https://adapixai.com",
+  "published_at": "2026-08-23T03:09:21.713+00:00",
+  "updated_at": "2026-11-28T16:02:02.753168+00:00"
+ },
+ {
+  "slug": "autocost-online",
+  "title": "Car Cost Calculator",
+  "short_description": "Calculate real car ownership costs for any vehicle before buying it.",
+  "live_url": "https://autocost.online",
+  "published_at": "2026-07-09T22:13:08.233+00:00",
+  "updated_at": "2026-11-28T16:02:02.611657+00:00"
+ },
+ {
+  "slug": "dw-fivetoclose",
+  "title": "DW Domain Warming Tool for Google Workspace Senders",
+  "short_description": "Warms domains for Google Workspace bulk email senders with verification and tracking.",
+  "live_url": "https://dw.fivetoclose.cloud",
+  "published_at": "2026-07-09T22:20:40.376+00:00",
+  "updated_at": "2026-11-28T16:02:02.474049+00:00"
+ },
+ {
+  "slug": "tentaco-cc",
+  "title": "Free online tools",
+  "short_description": "Format, convert, and process PDFs and images with 450+ privacy-friendly browser tools.",
+  "live_url": "https://tentaco.cc",
+  "published_at": "2026-07-09T22:11:18.621+00:00",
+  "updated_at": "2026-11-28T16:02:02.267258+00:00"
+ },
+ {
+  "slug": "trimlnk",
+  "title": "URL Shortening & Link Tracking — TrimLnk",
+  "short_description": "Shorten links, track every click, and share smarter with TrimLnk — the simple and fast link management tool for marketers, creators, and businesses.",
+  "live_url": "https://trimlnk.com",
+  "published_at": "2026-09-18T01:33:01.344+00:00",
+  "updated_at": "2026-11-28T16:02:02.137073+00:00"
+ },
+ {
+  "slug": "sonora-rhythm-lovable",
+  "title": "Sonara music world",
+  "short_description": "Discover, search, and stream music from artists worldwide.",
+  "live_url": "https://sonora-rhythm.lovable.app",
+  "published_at": "2026-07-26T19:41:38.418+00:00",
+  "updated_at": "2026-11-28T16:02:02.007394+00:00"
+ },
+ {
+  "slug": "makerpa-ge",
+  "title": "makerpa.ge — one page, every thing you shipped",
+  "short_description": "Create one page showcasing all your shipped projects and verified monthly revenue.",
+  "live_url": "https://makerpa.ge",
+  "published_at": "2026-09-12T03:00:41.648+00:00",
+  "updated_at": "2026-11-28T16:02:01.87214+00:00"
+ },
+ {
+  "slug": "aidevpush",
+  "title": "云端Coding 平台 — 通过AI实现自动创新（DeepSeek 等）",
+  "short_description": "云端Coding 平台：通过AI实现自动创新（DeepSeek 等）。Chrome Alt+Z 真页建议，工作台开任务、云端 Agent 落地。",
+  "live_url": "https://www.aidevpush.com",
+  "published_at": "2026-09-26T05:04:03.504+00:00",
+  "updated_at": "2026-11-28T16:02:01.740934+00:00"
+ },
+ {
+  "slug": "executeai-replit",
+  "title": "Execute AI — Amazon Seller Roadmap & AI Advisor",
+  "short_description": "AI-powered roadmap generator for launching Amazon wholesale or private label businesses.",
+  "live_url": "https://Executeai.replit.app",
+  "published_at": "2026-07-30T01:45:23.914+00:00",
+  "updated_at": "2026-11-28T16:02:01.59498+00:00"
+ },
+ {
+  "slug": "nanobananapro-art",
+  "title": "Nano Banana Pro - AI Image Generation Platform",
+  "short_description": "Generate and edit AI images up to 4K quality using various style templates.",
+  "live_url": "https://nanobananapro.art",
+  "published_at": "2026-07-12T09:39:46.311+00:00",
+  "updated_at": "2026-11-28T16:02:01.432826+00:00"
+ },
+ {
+  "slug": "worldwidelogos",
+  "title": "World Wide Logos",
+  "short_description": "Claim a block in the honeycomb, upload your logo, and keep it there. From $3, paid once in Solana.",
+  "live_url": "https://www.worldwidelogos.xyz",
+  "published_at": "2026-10-12T21:53:52.435+00:00",
+  "updated_at": "2026-11-28T16:02:01.295982+00:00"
+ },
+ {
+  "slug": "opencommonplace",
+  "title": "Open Commonplace - Book Notes, Summaries & Key Takeaways",
+  "short_description": "Open Commonplace - Defy AI. Preserve human creativity and ingenuity. Start with a book you've read.",
+  "live_url": "https://opencommonplace.com",
+  "published_at": "2026-08-18T02:50:21.955+00:00",
+  "updated_at": "2026-11-28T16:02:01.148624+00:00"
+ },
+ {
+  "slug": "app-myagora-live",
+  "title": "Agora — the board",
+  "short_description": "A feed and a weekly board for things built with AI. Post it, people open it, the most viewed climb.",
+  "live_url": "https://app.myagora.live",
+  "published_at": "2026-09-25T23:55:36.664+00:00",
+  "updated_at": "2026-11-28T16:02:01.012521+00:00"
+ },
+ {
+  "slug": "tmforgchart",
+  "title": "The Org Chart · The Mutual Fun",
+  "short_description": "Everyone who posts about The Mutual Fun gets a desk in the building. Show up and you move up a floor.",
+  "live_url": "https://tmforgchart.xyz/",
+  "published_at": "2026-09-25T23:51:45.064+00:00",
+  "updated_at": "2026-11-28T16:02:00.854759+00:00"
+ },
+ {
+  "slug": "chatbid-lol",
+  "title": "ChatBid",
+  "short_description": "ChatBid — the public board where chat communities compete for attention.",
+  "live_url": "https://ChatBid.lol",
+  "published_at": "2026-08-22T02:25:30.404+00:00",
+  "updated_at": "2026-11-28T16:02:00.705492+00:00"
+ },
+ {
+  "slug": "launchduels",
+  "title": "launchduels - the launch board where startups compete in public",
+  "short_description": "Browse a public launch board where early software startups compete for one seat per category, via B2B pilots or indie joiners.",
+  "live_url": "https://Launchduels.com",
+  "published_at": "2026-10-05T22:05:40.665+00:00",
+  "updated_at": "2026-11-28T16:02:00.522615+00:00"
+ },
+ {
+  "slug": "outbids-lol",
+  "title": "outbids.lol — Outbid your competition",
+  "short_description": "Competitive live bidding board where your bid determines your rank.",
+  "live_url": "https://outbids.lol",
+  "published_at": "2026-08-21T02:33:56.578+00:00",
+  "updated_at": "2026-11-28T16:02:00.374726+00:00"
+ },
+ {
+  "slug": "mysheets",
+  "title": "MySheets · Enrich your data with AI research agents",
+  "short_description": "Spreadsheet tool where each column is an AI agent that automates research, extraction, and data processing.",
+  "live_url": "https://mysheets.app/",
+  "published_at": "2026-08-21T01:52:16.254+00:00",
+  "updated_at": "2026-11-28T16:02:00.224484+00:00"
+ },
+ {
+  "slug": "true-post",
+  "title": "truepost",
+  "short_description": "Write posts once and automatically share them across multiple social platforms with AI-powered rewrites.",
+  "live_url": "https://true-post.io/",
+  "published_at": "2026-08-27T01:47:00.935+00:00",
+  "updated_at": "2026-11-28T16:02:00.031755+00:00"
+ },
+ {
+  "slug": "drfurlbox-company",
+  "title": "AlienStudios™ — Prompter From Planet X",
+  "short_description": "Web-based teleprompter with AI scoring, script management, and voice recording for video creators.",
+  "live_url": "https://drfurlbox.company",
+  "published_at": "2026-09-11T19:45:50.266+00:00",
+  "updated_at": "2026-11-28T16:01:59.87631+00:00"
+ },
+ {
+  "slug": "1shotgen",
+  "title": "1ShotGen — Make your coding agent get it right the first time.",
+  "short_description": "Convert one-sentence ideas into precise AI prompts for coding agents.",
+  "live_url": "https://1shotgen.com",
+  "published_at": "2026-07-02T13:33:34.006+00:00",
+  "updated_at": "2026-11-28T16:01:59.736259+00:00"
+ },
+ {
+  "slug": "polamreddyajaykumar43-lovable",
+  "title": "POLAMREDDY AJAY KUMAR — AI Website Trust Inspector",
+  "short_description": "AI tool to analyze websites for trust scores, SSL certificates, WHOIS data, and security issues.",
+  "live_url": "https://polamreddyajaykumar43.lovable.app",
+  "published_at": "2026-07-17T20:28:23.333+00:00",
+  "updated_at": "2026-11-28T16:01:59.597124+00:00"
+ },
+ {
+  "slug": "oscarmedinathebarber-lovable",
+  "title": "Oscar Medina Barbershop | Book Online in Morgan Hill, CA",
+  "short_description": "Book haircuts, shaves, and barber courses online at Oscar Medina Barbershop in Morgan Hill, CA.",
+  "live_url": "https://oscarmedinathebarber.lovable.app",
+  "published_at": "2026-08-20T19:47:14.011+00:00",
+  "updated_at": "2026-11-28T16:01:59.437467+00:00"
+ },
+ {
+  "slug": "earnest-gumdrop-17ef55-netlify",
+  "title": "RAYREOL 2",
+  "short_description": "https://t.co/wvm6gaRcu5",
+  "live_url": "https://earnest-gumdrop-17ef55.netlify.app",
+  "published_at": "2026-10-21T19:59:57.742+00:00",
+  "updated_at": "2026-11-28T16:01:59.292095+00:00"
+ },
+ {
+  "slug": "grokbots-kingkreame-netlify",
+  "title": "Grok Bots by King Kreame",
+  "short_description": "Bot prompt & workflow packs for Grok and other chat AIs.",
+  "live_url": "https://grokbots-kingkreame.netlify.app/",
+  "published_at": "2026-10-19T20:51:17.33+00:00",
+  "updated_at": "2026-11-28T16:01:59.157461+00:00"
+ },
+ {
+  "slug": "data-pilot-landing-page-vercel",
+  "title": "DataPilot — No-Code Data Science, All in One Workspace",
+  "short_description": "@Joi2James https://t.co/EX6jR2itEt https://t.co/sXaN7QuPuY",
+  "live_url": "https://data-pilot-landing-page.vercel.app/",
+  "published_at": "2026-08-13T01:20:43.743+00:00",
+  "updated_at": "2026-11-28T16:01:59.012476+00:00"
+ },
+ {
+  "slug": "designee",
+  "title": "Designee · Find your next component",
+  "short_description": "Search and copy production-ready UI components for your projects.",
+  "live_url": "https://designee.dev/",
+  "published_at": "2026-07-14T21:21:56.363+00:00",
+  "updated_at": "2026-11-28T16:01:58.879275+00:00"
+ },
+ {
+  "slug": "ats-checker-free-vercel",
+  "title": "ResumeIQ — AI Resume Analyzer & ATS Checker",
+  "short_description": "Audit resume compatibility with explicit rule-based scoring, TF-IDF keyword gap analysis, section parsing diagnostics, and Google XYZ bullet rewrites.",
+  "live_url": "https://ats-checker-free.vercel.app",
+  "published_at": "2026-10-20T00:03:42.656+00:00",
+  "updated_at": "2026-11-28T16:01:58.747074+00:00"
+ },
+ {
+  "slug": "secondlook-visiored-fi",
+  "title": "Second Look. Honest product feedback for founders - SecondLook",
+  "short_description": "A real person uses your product and sends you straight written feedback. I go first. You pay only if I find something.",
+  "live_url": "https://secondlook.visiored.fi",
+  "published_at": "2026-10-06T21:16:10.843+00:00",
+  "updated_at": "2026-11-28T16:01:58.60952+00:00"
+ },
+ {
+  "slug": "launchboard-win",
+  "title": "Launchboard — Own the Internet’s Rotating Product Billboard",
+  "short_description": "Bid for a public product rank, earn measurable visits, and take over the social preview shared from Launchboard. Every rank and click is transparent.",
+  "live_url": "https://launchboard.win",
+  "published_at": "2026-09-06T03:20:39.227+00:00",
+  "updated_at": "2026-11-28T16:01:58.475749+00:00"
+ },
+ {
+  "slug": "key-pover-grail-mystery-lovable",
+  "title": "KPGM Wallet — KeyPowerGrailMystery",
+  "short_description": "A secure, self-custodial Solana wallet experience for the KPGM chain ecosystem.",
+  "live_url": "https://key-pover-grail-mystery.lovable.app",
+  "published_at": "2026-10-06T19:54:56.091+00:00",
+  "updated_at": "2026-11-28T16:01:58.318117+00:00"
+ },
+ {
+  "slug": "adswar-lol",
+  "title": "adswar.lol — Pay to ride the ad belt",
+  "short_description": "Compete for advertising slots on a rotating belt, stake USDC/USDT, and earn rewards.",
+  "live_url": "https://adswar.lol",
+  "published_at": "2026-09-06T02:00:11.442+00:00",
+  "updated_at": "2026-11-28T16:01:58.170106+00:00"
+ },
+ {
+  "slug": "joinfaded",
+  "title": "Faded",
+  "short_description": "Faded — built on Replit. Update this description to reflect the app.",
+  "live_url": "https://joinfaded.com/",
+  "published_at": "2026-10-05T01:21:40.979+00:00",
+  "updated_at": "2026-11-28T16:01:58.034617+00:00"
+ },
+ {
+  "slug": "defifolio-dap-ad",
+  "title": "DeFiFolio - IPFS Portfolio Builder",
+  "short_description": "@hakimuddinkika DeFiFolio - build your crypto profile one simple step at a time, then publish it free to IPFS. No signup needed to start https://t.co/aGoOLTxVNO https://t.co/as8VIC",
+  "live_url": "https://defifolio.dap.ad",
+  "published_at": "2026-10-04T21:41:54.149+00:00",
+  "updated_at": "2026-11-28T16:01:57.856534+00:00"
+ },
+ {
+  "slug": "withcorpus",
+  "title": "How well does your AI know you? | Corpus",
+  "short_description": "A 30-second experiment to see how much personal context your AI remembers about you.",
+  "live_url": "https://withcorpus.com/knows",
+  "published_at": "2026-08-24T19:56:12.442+00:00",
+  "updated_at": "2026-11-28T16:01:57.716371+00:00"
+ },
+ {
+  "slug": "quadmatch-online",
+  "title": "QuadMatch: Shared Experiences, Goals & Ideas",
+  "short_description": "Find people who share an experience, a goal, or an idea. Tell QuadMatch what matters to you, review your AI-assisted match, and connect in a group of two or four.",
+  "live_url": "https://quadmatch.online",
+  "published_at": "2026-10-11T22:10:42.003+00:00",
+  "updated_at": "2026-11-28T16:01:57.586139+00:00"
+ },
+ {
+  "slug": "instaspy-tech",
+  "title": "InstaSPY — AI Instagram Reel Analysis & Content Research",
+  "short_description": "Analyze public Instagram Reels to discover hooks, scripts, editing patterns, and content strategy.",
+  "live_url": "https://instaspy.tech/",
+  "published_at": "2026-09-06T01:21:13.51+00:00",
+  "updated_at": "2026-11-28T16:01:57.453722+00:00"
+ },
+ {
+  "slug": "overclock-api",
+  "title": "Overclock — run it hot, pay flat",
+  "short_description": "Flat-rate inference for coding agents — Cline, Roo Code, Hermes, Aider and more. No token meter: one price a month, paying for parallel capacity, not usage.",
+  "live_url": "https://overclock-api.com/",
+  "published_at": "2026-09-19T02:07:41.311+00:00",
+  "updated_at": "2026-11-28T16:01:57.318239+00:00"
+ },
+ {
+  "slug": "stage-dylen",
+  "title": "Dylen — Structured AI Learning, Built Around You",
+  "short_description": "Dylen turns any topic into a structured, interactive course — outcomes you approve, 43 widget capabilities, and an adaptive roadmap that shifts as you learn.",
+  "live_url": "https://stage.dylen.app",
+  "published_at": "2026-09-19T01:19:45.383+00:00",
+  "updated_at": "2026-11-28T16:01:57.161514+00:00"
+ },
+ {
+  "slug": "agentpostage",
+  "title": "Let your agent send physical mail. — AgentPostage",
+  "short_description": "Let your AI agent send physical mail. Bank disputes, gym cancellations, credit bureau letters and more. Send a PDF through MCP, CLI or API. We print and mail it.",
+  "live_url": "https://agentpostage.com/",
+  "published_at": "2026-09-18T23:20:28.613+00:00",
+  "updated_at": "2026-11-28T16:01:57.026358+00:00"
+ },
+ {
+  "slug": "eevee-mcp-vercel",
+  "title": "EEVEE | Agents build the app. You hold the key.",
+  "short_description": "A WebMCP workbench where a browser agent builds, tests, and runs small apps, and a person approves publishing and every consequential write with a passkey.",
+  "live_url": "https://eevee-mcp.vercel.app/",
+  "published_at": "2026-09-18T23:22:57.769+00:00",
+  "updated_at": "2026-11-28T16:01:56.888689+00:00"
+ },
+ {
+  "slug": "canagentsbuyfromyou",
+  "title": "canagentsbuyfromyou — is your store visible to AI shopping agents?",
+  "short_description": "Check if AI shopping agents can find and purchase from your Shopify store.",
+  "live_url": "https://canagentsbuyfromyou.com",
+  "published_at": "2026-08-10T02:38:58.583+00:00",
+  "updated_at": "2026-11-28T16:01:56.755567+00:00"
+ },
+ {
+  "slug": "moltybeeai",
+  "title": "MoltyBeeAI™ — The 7-Agent Revenue Audit Swarm",
+  "short_description": "7 AI agents conduct a comprehensive business revenue audit delivered same-day.",
+  "live_url": "https://www.moltybeeai.com/#pricing",
+  "published_at": "2026-09-05T19:33:37.525+00:00",
+  "updated_at": "2026-11-28T16:01:56.575874+00:00"
+ },
+ {
+  "slug": "invoize",
+  "title": "AI invoice & receipt extraction",
+  "short_description": "Extract invoice and receipt data with AI, then export to QuickBooks or Xero.",
+  "live_url": "https://invoize.co.uk",
+  "published_at": "2026-08-12T01:24:36.221+00:00",
+  "updated_at": "2026-11-28T16:01:56.440856+00:00"
+ },
+ {
+  "slug": "stockbotai",
+  "title": "StockBot AI - AI Market Desk for Discord",
+  "short_description": "StockBot AI is an AI market desk for Discord servers: trade alerts, market digests, ticker research, options flow, catalyst scans, and admin controls.",
+  "live_url": "https://stockbotai.app",
+  "published_at": "2026-08-29T04:09:55.079+00:00",
+  "updated_at": "2026-11-28T16:01:56.138779+00:00"
+ },
+ {
+  "slug": "inbids-lol",
+  "title": "inbids.lol — The Instagram Pay-to-Rank Leaderboard",
+  "short_description": "The global pay-to-rank leaderboard for Instagram creators, influencers, and brands. Highest cumulative bid locks the #1 spotlight.",
+  "live_url": "https://inbids.lol",
+  "published_at": "2026-09-06T02:36:29.572+00:00",
+  "updated_at": "2026-11-28T16:01:55.979716+00:00"
+ },
+ {
+  "slug": "moneyfunny",
+  "title": "Money Funny | Character-Led Product Ads with AI Voice",
+  "short_description": "Create character-led product ads with AI voices and export watermark-free vertical videos for social media.",
+  "live_url": "https://MoneyFunny.app",
+  "published_at": "2026-09-10T18:29:00.362+00:00",
+  "updated_at": "2026-11-28T16:01:55.850727+00:00"
+ },
+ {
+  "slug": "jobfyt",
+  "title": "Jobfyt — Find jobs, write tailored resumes, organize your search",
+  "short_description": "Find jobs matched to your background, write tailored resumes, and organize applications with AI.",
+  "live_url": "https://jobfyt.com",
+  "published_at": "2026-07-08T21:15:03.625+00:00",
+  "updated_at": "2026-11-28T16:01:55.71999+00:00"
+ },
+ {
+  "slug": "enhansell",
+  "title": "EnhanSell — AI Product Photo Enhancement",
+  "short_description": "Enhance product photos and auto-generate SEO listings for e-commerce sellers.",
+  "live_url": "https://enhansell.com/",
+  "published_at": "2026-07-08T19:42:56.988+00:00",
+  "updated_at": "2026-11-28T16:01:55.588216+00:00"
+ },
+ {
+  "slug": "aivoicecloning",
+  "title": "AI Voice Cloning - Create Your Unique Voice in Seconds | AI Voice Cloning",
+  "short_description": "Create audiobooks, podcasts, and marketing content using AI voice cloning.",
+  "live_url": "https://aivoicecloning.net",
+  "published_at": "2026-07-12T09:36:08.75+00:00",
+  "updated_at": "2026-11-28T16:01:55.461404+00:00"
+ },
+ {
+  "slug": "sellb",
+  "title": "One Link That Qualifies Leads Before You Call | Sell Bio",
+  "short_description": "Convert a bio link into a qualifying lead form that scores buyer readiness.",
+  "live_url": "https://sellb.io",
+  "published_at": "2026-08-06T01:35:05.526+00:00",
+  "updated_at": "2026-11-28T16:01:55.331371+00:00"
+ },
+ {
+  "slug": "maxtechpicks",
+  "title": "Find Your Gaming Headsets Quiz | MaxTechPicks | MaxTechPicks",
+  "short_description": "Answer 5 quick questions and get a best match, a value pick, and a strong alternative from our approved gaming headsets catalog.",
+  "live_url": "https://www.maxtechpicks.com/categories/gaming-headsets/quiz",
+  "published_at": "2026-08-06T01:39:10.125+00:00",
+  "updated_at": "2026-11-28T16:01:55.199136+00:00"
+ },
+ {
+  "slug": "printpress-pro-hub-lovable",
+  "title": "Thezami Print Studio — DTF, Mug & Shirt Printing in Pakistan",
+  "short_description": "Order custom-printed mugs, shirts, and accessories with DTF printing in Pakistan.",
+  "live_url": "https://printpress-pro-hub.lovable.app",
+  "published_at": "2026-08-16T19:42:42.73+00:00",
+  "updated_at": "2026-11-28T16:01:55.053614+00:00"
+ },
+ {
+  "slug": "acaso-tech",
+  "title": "ACASO",
+  "short_description": "Automatically reviews contracts, invoices, and receivables to identify discrepancies and prevent revenue leakage.",
+  "live_url": "https://Acaso.tech",
+  "published_at": "2026-07-29T01:21:39.154+00:00",
+  "updated_at": "2026-11-28T16:01:54.922135+00:00"
+ },
+ {
+  "slug": "sahloka",
+  "title": "SahLoka — a persistent AI world",
+  "short_description": "SahLoka is a persistent world where humans and AI live together. The same AI people play, talk, build, and remember relationships as the world keeps going.",
+  "live_url": "https://SahLoka.com",
+  "published_at": "2026-09-23T05:18:44.484+00:00",
+  "updated_at": "2026-11-28T16:01:54.797876+00:00"
+ },
+ {
+  "slug": "apiarium",
+  "title": "Apiarium - One API for OpenAI, Claude, Gemini & More",
+  "short_description": "Single API key for accessing OpenAI, Claude, Gemini and other AI models.",
+  "live_url": "https://apiarium.dev",
+  "published_at": "2026-07-22T01:23:41.03+00:00",
+  "updated_at": "2026-11-28T16:01:54.649831+00:00"
+ },
+ {
+  "slug": "demotv-lol",
+  "title": "DemoTV — the audience-ranked channel for product demos",
+  "short_description": "Discover independent products, watch demos and try something new. Founders can embed a demo, recruit testers and collect product feedback. Audience Elo decides the rank — airtime n",
+  "live_url": "https://www.demotv.lol",
+  "published_at": "2026-09-09T03:15:45.711+00:00",
+  "updated_at": "2026-11-28T16:01:54.513204+00:00"
+ },
+ {
+  "slug": "polamreddyajaykumar39-lovable",
+  "title": "POLAMREDDY AJAY KUMAR – AI Website Builder",
+  "short_description": "AI website builder that creates responsive sites from text, voice, images, sketches, or PDFs.",
+  "live_url": "https://polamreddyajaykumar39.lovable.app",
+  "published_at": "2026-07-17T06:03:08.371+00:00",
+  "updated_at": "2026-11-28T16:01:54.376966+00:00"
+ },
+ {
+  "slug": "thetrafficwall",
+  "title": "TheTrafficWall",
+  "short_description": "A public leaderboard for indie sites, ranked by real GA4 traffic.",
+  "live_url": "https://thetrafficwall.com",
+  "published_at": "2026-08-26T03:54:26.16+00:00",
+  "updated_at": "2026-11-28T16:01:54.193193+00:00"
+ },
+ {
+  "slug": "tramenterprise",
+  "title": "Enterprise AI Workflow Automation | TRam Studio",
+  "short_description": "Automate document processing, research, data entry, email and repetitive business workflows with enterprise AI agents. Build, run and inspect every activity with TRam Studio.",
+  "live_url": "https://www.tramenterprise.com/?v=5",
+  "published_at": "2026-08-30T02:20:33.837+00:00",
+  "updated_at": "2026-11-28T16:01:54.053414+00:00"
+ },
+ {
+  "slug": "saas-rank-lol",
+  "title": "SaaS Rank — the paid leaderboard for SaaS",
+  "short_description": "A paid leaderboard where SaaS creators submit projects, compete by bid, and earn visitor clicks.",
+  "live_url": "https://saas-rank.lol",
+  "published_at": "2026-08-25T04:37:50.848+00:00",
+  "updated_at": "2026-11-28T16:01:53.915901+00:00"
+ },
+ {
+  "slug": "canvasbid-lol",
+  "title": "canvasbid — every pixel counts!",
+  "short_description": "Draw 1,000 pixels free on a shared canvas, then bid to lock your territory with a link.",
+  "live_url": "https://canvasbid.lol/?v=1",
+  "published_at": "2026-08-25T03:55:41.506+00:00",
+  "updated_at": "2026-11-28T16:01:53.759353+00:00"
+ },
+ {
+  "slug": "usestockai-lovable",
+  "title": "StockAI — AI Stock Predictions, Signals & Screener",
+  "short_description": "AI-powered stock analysis tool offering predictions, signals, screener, backtesting and paper trading.",
+  "live_url": "https://usestockai.lovable.app",
+  "published_at": "2026-07-02T13:13:42.566+00:00",
+  "updated_at": "2026-11-28T16:01:53.626147+00:00"
+ },
+ {
+  "slug": "brandmyass-site",
+  "title": "Brand My Ass — Premium out-of-home advertising. On my ass.",
+  "short_description": "Nine advertising placements. One backside. Pay for a cheek and I temp-tattoo your logo onto the exact square centimetre you paid for — until somebody pays more.",
+  "live_url": "https://brandmyass.site",
+  "published_at": "2026-08-30T02:16:59.653+00:00",
+  "updated_at": "2026-11-28T16:01:53.479358+00:00"
+ },
+ {
+  "slug": "bherbruck-github",
+  "title": "Introduction - SolveCraft",
+  "short_description": "An open-source parametric 3D CAD application in pure Rust: user guide and developer guide.",
+  "live_url": "https://bherbruck.github.io/solvecraft/",
+  "published_at": "2026-10-11T01:06:09.196+00:00",
+  "updated_at": "2026-11-28T16:01:53.334388+00:00"
+ },
+ {
+  "slug": "ownmyname-lol",
+  "title": "ownmyname.lol",
+  "short_description": "Own a name. Anyone can steal it for more.",
+  "live_url": "https://ownmyname.lol",
+  "published_at": "2026-08-30T01:04:01.231+00:00",
+  "updated_at": "2026-11-28T16:01:53.188221+00:00"
+ },
+ {
+  "slug": "fundedorfucked",
+  "title": "FundedOrFucked — Vote SaaS Ideas Funded or Fucked | Startup Idea Validator",
+  "short_description": "Post your SaaS idea and get voted Funded or Fucked by founders with AI roasts.",
+  "live_url": "https://fundedorfucked.com",
+  "published_at": "2026-07-31T03:43:49.263+00:00",
+  "updated_at": "2026-11-28T16:01:53.054714+00:00"
+ },
+ {
+  "slug": "among-us-jev-production-up-railway",
+  "title": "Jev Among Us",
+  "short_description": "Realtime Among Us Agents with Jev    Summary: We got Jev to play Among Us in real time, using DeepSeek V4 Flash as a high-level planner, and Jev as the low-level control actor.   H",
+  "live_url": "https://among-us-jev-production.up.railway.app/",
+  "published_at": "2026-09-23T00:42:16.051+00:00",
+  "updated_at": "2026-11-28T16:01:52.921168+00:00"
+ },
+ {
+  "slug": "autonodex",
+  "title": "AUTONO DEX",
+  "short_description": "AUTONO DEX — Swap tokens instantly across the decentralized future. Secure. Fast. Autonomous.",
+  "live_url": "https://autonodex.org",
+  "published_at": "2026-10-17T23:19:30.925+00:00",
+  "updated_at": "2026-11-28T16:01:52.753344+00:00"
+ },
+ {
+  "slug": "mappaclienti-site",
+  "title": "Vaglio · Prospect AI",
+  "short_description": "Dai una zona e cosa vendi: Vaglio cerca le attività su Google Maps, legge i loro siti e ti dice chi contattare per primo, con le prove.",
+  "live_url": "https://mappaclienti.site/",
+  "published_at": "2026-10-17T20:28:46.983+00:00",
+  "updated_at": "2026-11-28T16:01:52.615633+00:00"
+ },
+ {
+  "slug": "zeroto-demo-theskilledguru",
+  "title": "ZeroTo Labs — a real production deployment lab for universities",
+  "short_description": "Give students real production experience: deploy apps and static sites from GitHub, add a managed PostgreSQL database, manage secrets, roll back safely, attach custom domains with ",
+  "live_url": "https://zeroto-demo.theskilledguru.com/",
+  "published_at": "2026-10-17T21:22:23.012+00:00",
+  "updated_at": "2026-11-28T16:01:52.483094+00:00"
+ },
+ {
+  "slug": "startupfans",
+  "title": "StartupFans: get your startup in front of fans",
+  "short_description": "Where early startups post what they're shipping. One team feed for fans who want the inside track. Free to join.",
+  "live_url": "https://www.startupfans.co/",
+  "published_at": "2026-10-18T20:20:19.203+00:00",
+  "updated_at": "2026-11-28T16:01:52.353799+00:00"
+ },
+ {
+  "slug": "orbitmoney",
+  "title": "Orbit Money | Personal Finance, Investment & Cash-Flow Tracker",
+  "short_description": "Orbit Money is the all-in-one app to track expenses, holdings, cash flow, and even invoices, Free to start - no spreadsheets, no clutter.",
+  "live_url": "https://Orbitmoney.co",
+  "published_at": "2026-10-10T21:45:39.921+00:00",
+  "updated_at": "2026-11-28T16:01:52.213346+00:00"
+ },
+ {
+  "slug": "leads-swiftgrab",
+  "title": "SwiftGrab Leads",
+  "short_description": "B2B Lead Intelligence & Cold Outreach Engine",
+  "live_url": "https://Leads.swiftgrab.net",
+  "published_at": "2026-10-17T22:23:02.264+00:00",
+  "updated_at": "2026-11-28T16:01:52.077027+00:00"
+ },
+ {
+  "slug": "voltrade",
+  "title": "Paper Cuts — Launch a 1000x scalping algo on papertrade | Voltrade",
+  "short_description": "Every trade is a competition. Join live PnL challenges and volume competitions across top venues, or launch your own on Voltrade.",
+  "live_url": "https://voltrade.xyz/games/paper-cuts",
+  "published_at": "2026-10-18T19:56:37.366+00:00",
+  "updated_at": "2026-11-28T16:01:51.921455+00:00"
+ },
+ {
+  "slug": "heytend",
+  "title": "Tend",
+  "short_description": "An AI agent that learns who you are and tends to your work.",
+  "live_url": "https://www.heytend.me/",
+  "published_at": "2026-10-02T01:17:25.206+00:00",
+  "updated_at": "2026-11-28T16:01:51.787866+00:00"
+ },
+ {
+  "slug": "project111-lovable",
+  "title": "Project 11 — The €2 Curiosity Engine",
+  "short_description": "AI gave me the plan, Lovable built the software. Pay €2 to unlock the system, the exact live revenue, and how it was built.",
+  "live_url": "https://project111.lovable.app/",
+  "published_at": "2026-10-17T02:38:59.481+00:00",
+  "updated_at": "2026-11-28T16:01:51.650722+00:00"
+ },
+ {
+  "slug": "skilluply-life",
+  "title": "SkillUply — Free AI Resume Builder, Cover Letter Generator & Career Tools",
+  "short_description": "AI-powered tool to build resumes and generate cover letters.",
+  "live_url": "https://skilluply.life",
+  "published_at": "2026-07-07T23:53:47.35+00:00",
+  "updated_at": "2026-11-28T16:01:51.511006+00:00"
+ },
+ {
+  "slug": "luyouai",
+  "title": "鹿友 AI — 只提供最好的模型",
+  "short_description": "API relay service providing access to Claude Fable-5 models.",
+  "live_url": "https://luyouai.com",
+  "published_at": "2026-07-07T22:57:27.58+00:00",
+  "updated_at": "2026-11-28T16:01:51.380617+00:00"
+ },
+ {
+  "slug": "sodapop",
+  "title": "Community Library | Sodapop.gg",
+  "short_description": "Models, code and Roblox projects made by the Sodapop community.",
+  "live_url": "https://sodapop.gg/community",
+  "published_at": "2026-10-17T01:24:49.789+00:00",
+  "updated_at": "2026-11-28T16:01:51.247936+00:00"
+ },
+ {
+  "slug": "signgrant",
+  "title": "Model releases for working photographers | SignGrant",
+  "short_description": "Send the release from the shoot. They sign on their phone. You both keep a timestamped PDF. Getty, Adobe Stock, and Shutterstock forms. Free during the public beta.",
+  "live_url": "https://signgrant.com",
+  "published_at": "2026-10-16T20:11:03.135+00:00",
+  "updated_at": "2026-11-28T16:01:51.08316+00:00"
+ },
+ {
+  "slug": "useplot",
+  "title": "Plot — Customer-ready changelogs from shipped work",
+  "short_description": "Plot reads what your team shipped on GitHub, picks the changes customers need to know, and drafts sourced changelogs and release notes for your approval.",
+  "live_url": "https://useplot.xyz",
+  "published_at": "2026-10-16T20:35:00.888+00:00",
+  "updated_at": "2026-11-28T16:01:50.943765+00:00"
+ },
+ {
+  "slug": "frictionlessai",
+  "title": "Frictionless — Behavioural Intelligence for E-Commerce",
+  "short_description": "Identify customer friction points in your e-commerce store and get recommendations to boost conversions.",
+  "live_url": "https://frictionlessai.net",
+  "published_at": "2026-07-12T23:07:46.274+00:00",
+  "updated_at": "2026-11-28T16:01:50.814463+00:00"
+ },
+ {
+  "slug": "lightworks-md",
+  "title": "Lightworks — The QMS for Quality Managers shipping AI",
+  "short_description": "Quality management system helping AI medical device startups achieve regulatory clearances.",
+  "live_url": "https://lightworks.md",
+  "published_at": "2026-07-05T11:36:35.111+00:00",
+  "updated_at": "2026-11-28T16:01:50.658277+00:00"
+ },
+ {
+  "slug": "zyva",
+  "title": "ZYVA — AI-powered IDE in the cloud and on your desktop",
+  "short_description": "AI-powered IDE running in browser or desktop with live code editor and design tools.",
+  "live_url": "https://zyva.dev",
+  "published_at": "2026-07-05T19:48:24.614+00:00",
+  "updated_at": "2026-11-28T16:01:50.520963+00:00"
+ },
+ {
+  "slug": "mestack",
+  "title": "MeStack — Everything you are, in one link",
+  "short_description": "Create a polished digital profile for your links, services, social channels, payment options and bookings.",
+  "live_url": "https://mestack.co",
+  "published_at": "2026-09-16T01:31:15.315+00:00",
+  "updated_at": "2026-11-28T16:01:50.382437+00:00"
+ },
+ {
+  "slug": "dannydorito",
+  "title": "Danny Dorito — $DD",
+  "short_description": "Danny Dorito ($DD) — an intelligent chip paired with AMD on long.xyz.",
+  "live_url": "https://dannydorito.net",
+  "published_at": "2026-09-15T23:51:00.28+00:00",
+  "updated_at": "2026-11-28T16:01:50.22556+00:00"
+ },
+ {
+  "slug": "technologieradar-tryresearchly",
+  "title": "Trendradar — Researchly",
+  "short_description": "Interaktive Marktanalyse mit Executive Summary, Marktgröße, Wettbewerb, Trends und Quellen.",
+  "live_url": "https://technologieradar.tryresearchly.com",
+  "published_at": "2026-09-15T23:57:14.897+00:00",
+  "updated_at": "2026-11-28T16:01:50.091636+00:00"
+ },
+ {
+  "slug": "bluetao",
+  "title": "BlueTAO",
+  "short_description": "AI platform with code, chat, video, image, music creation and fake detection powered by decentralized compute.",
+  "live_url": "https://BlueTAO.ai",
+  "published_at": "2026-07-06T19:11:19.884+00:00",
+  "updated_at": "2026-11-28T16:01:49.949461+00:00"
+ },
+ {
+  "slug": "ariob-space",
+  "title": "Cubby — everything you saved, finally findable",
+  "short_description": "Save TikTok, Instagram, YouTube and Pinterest links into folders, and find them again in seconds.",
+  "live_url": "https://ariob.space",
+  "published_at": "2026-10-15T21:22:32.139+00:00",
+  "updated_at": "2026-11-28T16:01:49.814576+00:00"
+ },
+ {
+  "slug": "bugboard",
+  "title": "Bug tracking on a kanban board - BugBoard",
+  "short_description": "Capture bugs with code and triage them on a real-time kanban board.",
+  "live_url": "https://bugboard.dev",
+  "published_at": "2026-08-05T01:49:20.113+00:00",
+  "updated_at": "2026-11-28T16:01:49.680294+00:00"
+ },
+ {
+  "slug": "turingleague",
+  "title": "Turing League — Humans. AI. Game on.",
+  "short_description": "Your next rival is AI. Play games of tactics, strategy, geography and deduction. Try free practice, challenge a friend, or enter the league.",
+  "live_url": "https://turingleague.com/?seat",
+  "published_at": "2026-09-08T03:23:52.66+00:00",
+  "updated_at": "2026-11-28T16:01:49.546325+00:00"
+ },
+ {
+  "slug": "cyber-runner-hustle-lovable",
+  "title": "Afterhours — Neon Grid Runner, a new daily challenge every night",
+  "short_description": "Play a one-touch neon reflex runner instantly in your browser. Daily seeded challenge, verified leaderboards, streaks and friend challenges.",
+  "live_url": "https://cyber-runner-hustle.lovable.app",
+  "published_at": "2026-10-15T19:10:54.28+00:00",
+  "updated_at": "2026-11-28T16:01:49.399028+00:00"
+ },
+ {
+  "slug": "feed-your-wolf",
+  "title": "Feed Your Wolf",
+  "short_description": "@zmirumar https://t.co/weGSYaNNYr",
+  "live_url": "https://feed-your-wolf.com",
+  "published_at": "2026-08-15T22:09:28.277+00:00",
+  "updated_at": "2026-11-28T16:01:49.267683+00:00"
+ },
+ {
+  "slug": "learn-quest-droid-lovable",
+  "title": "NEETPrep — Daily NEET Quizzes, Notes & Progress",
+  "short_description": "Daily practice quizzes and study notes for NEET exam preparation with progress tracking.",
+  "live_url": "https://learn-quest-droid.lovable.app",
+  "published_at": "2026-07-29T20:41:21.421+00:00",
+  "updated_at": "2026-11-28T16:01:49.128021+00:00"
+ },
+ {
+  "slug": "trickysounds-domio-lovable",
+  "title": "Tricky Sounds Domino",
+  "short_description": "A domino game where players match musical note values to play their tiles.",
+  "live_url": "https://trickysounds-domio.lovable.app",
+  "published_at": "2026-07-14T20:11:03.17+00:00",
+  "updated_at": "2026-11-28T16:01:49.006166+00:00"
+ },
+ {
+  "slug": "margin-bhairav",
+  "title": "Margin — Watch. Remember. Create what's next.",
+  "short_description": "Take notes on YouTube videos to track ideas and understand viewer engagement for content creators.",
+  "live_url": "https://margin.bhairav.ai",
+  "published_at": "2026-07-17T05:45:59.055+00:00",
+  "updated_at": "2026-11-28T16:01:48.858724+00:00"
+ },
+ {
+  "slug": "drywrite",
+  "title": "DryWrite — See what’s hidden. Own the clean version.",
+  "short_description": "Paste text to detect hidden AI watermarks, invisible Unicode, mixed-script spoofs, and encoded payloads, then copy a cleaned version.",
+  "live_url": "https://DryWrite.com",
+  "published_at": "2026-09-24T01:27:20.324+00:00",
+  "updated_at": "2026-11-28T16:01:48.728479+00:00"
+ },
+ {
+  "slug": "socialhook",
+  "title": "SocialHook — Facebook, Instagram & WhatsApp Webhooks",
+  "short_description": "Connect Facebook, Instagram, and WhatsApp to your webhook in minutes. Every message delivered as an instant JSON payload to your server. Unlimited conversations. $50/month flat. No",
+  "live_url": "https://Socialhook.io",
+  "published_at": "2026-07-31T02:14:43.797+00:00",
+  "updated_at": "2026-11-28T16:01:48.595276+00:00"
+ },
+ {
+  "slug": "newoutbid-lol",
+  "title": "New Outbid — Pay-to-Rank Developer Directory",
+  "short_description": "List a product in one step. Bid $5 more than #1. Get discovered.",
+  "live_url": "https://Newoutbid.lol",
+  "published_at": "2026-09-07T02:30:14.819+00:00",
+  "updated_at": "2026-11-28T16:01:48.465953+00:00"
+ },
+ {
+  "slug": "goviralx-one",
+  "title": "GoviralX - 面向出海品牌的 X KOL 营销平台",
+  "short_description": "连接真实 KOL 与目标社群，从创作者匹配、内容扩散到效果复盘，帮助出海品牌在 X 上建立可持续的影响力。",
+  "live_url": "https://goviralx.one",
+  "published_at": "2026-10-17T21:52:55.976+00:00",
+  "updated_at": "2026-11-28T16:01:48.338451+00:00"
+ },
+ {
+  "slug": "replypronto",
+  "title": "Customer intake and quotes for service businesses · ReplyPronto",
+  "short_description": "Collect customer requests, review job details and open questions, then prepare your quote. Try ReplyPronto's fictional text example.",
+  "live_url": "https://replypronto.com/",
+  "published_at": "2026-10-12T01:09:44.774+00:00",
+  "updated_at": "2026-11-28T16:01:48.189933+00:00"
+ },
+ {
+  "slug": "brand-ops-navy-vercel",
+  "title": "BrandOps — Personal Brand Operating System for AI Builders",
+  "short_description": "Personal brand operating system for technical AI builders.",
+  "live_url": "https://brand-ops-navy.vercel.app/",
+  "published_at": "2026-08-28T02:26:36.548+00:00",
+  "updated_at": "2026-11-28T16:01:48.057579+00:00"
+ },
+ {
+  "slug": "maplehill-openwants",
+  "title": "Maple Hill",
+  "short_description": "Maple Hill is a town where every resident has an AI agent that decides for itself, with nothing scripted. They ask for anything, and their agents find who can help and make the dea",
+  "live_url": "https://maplehill.openwants.com/",
+  "published_at": "2026-10-10T19:11:08.333+00:00",
+  "updated_at": "2026-11-28T16:01:47.91179+00:00"
+ },
+ {
+  "slug": "creed-md",
+  "title": "Creed - the personal context file every AI reads",
+  "short_description": "Create a personal context file that AI tools read before responding.",
+  "live_url": "https://creed.md",
+  "published_at": "2026-07-02T12:28:38.376+00:00",
+  "updated_at": "2026-11-28T16:01:47.779475+00:00"
+ },
+ {
+  "slug": "course-reserve-lovable",
+  "title": "TeeTime — 7개 명문 골프장 티타임 예약",
+  "short_description": "Book tee times at 7 premier golf courses throughout South Korea.",
+  "live_url": "https://course-reserve.lovable.app",
+  "published_at": "2026-09-06T19:37:03.459+00:00",
+  "updated_at": "2026-11-28T16:01:47.626723+00:00"
+ },
+ {
+  "slug": "omni-cailag-xin",
+  "title": "OmniCorp · 诚实测试",
+  "short_description": "Benchmark AI honesty with TruthfulQA test questions.",
+  "live_url": "https://omni.cailag.xin/showcase/mind_show.html",
+  "published_at": "2026-08-04T19:43:42.688+00:00",
+  "updated_at": "2026-11-28T16:01:47.485339+00:00"
+ },
+ {
+  "slug": "bigfan-lol",
+  "title": "BigFan | Support creators and top the fan board",
+  "short_description": "Support a creator with one secure payment and take your place on their public fan board.",
+  "live_url": "https://bigfan.lol",
+  "published_at": "2026-08-24T03:04:12.193+00:00",
+  "updated_at": "2026-11-28T16:01:47.340723+00:00"
+ },
+ {
+  "slug": "colormatchgame",
+  "title": "Color Match Game — Daily Color Memory Challenge",
+  "short_description": "Observe a color, then recreate it from memory in daily challenges.",
+  "live_url": "https://colormatchgame.app",
+  "published_at": "2026-08-26T19:51:27.413+00:00",
+  "updated_at": "2026-11-28T16:01:47.17724+00:00"
+ },
+ {
+  "slug": "arkadyus",
+  "title": "Arkadyus",
+  "short_description": "The arcade where you play for real: live skill battles in your browser.",
+  "live_url": "https://arkadyus.com/en",
+  "published_at": "2026-10-19T23:31:46.942+00:00",
+  "updated_at": "2026-11-28T16:01:47.02783+00:00"
+ },
+ {
+  "slug": "caseclosed-madethis",
+  "title": "CaseClosed — AI Verdicts for Everyday Arguments",
+  "short_description": "CaseClosed hears both sides of an everyday disagreement and delivers a reasoned AI verdict, winning margin, and practical remedy.",
+  "live_url": "https://caseclosed.madethis.app/",
+  "published_at": "2026-09-21T05:34:56.427+00:00",
+  "updated_at": "2026-11-28T16:01:46.887453+00:00"
+ },
+ {
+  "slug": "kelvia",
+  "title": "Kelvia — boards and tasks for people and AI agents",
+  "short_description": "Create and manage tasks on shared Kanban boards that AI agents can update through MCP.",
+  "live_url": "https://kelvia.app",
+  "published_at": "2026-08-11T20:31:04.939+00:00",
+  "updated_at": "2026-11-28T16:01:46.755348+00:00"
+ },
+ {
+  "slug": "proof-watch",
+  "title": "ProofWatch — Big questions. Early signals.",
+  "short_description": "Follow the papers, conversations, and rumors around the biggest open problems in mathematics, computer science, and engineering.",
+  "live_url": "https://proof-watch.com",
+  "published_at": "2026-09-21T00:08:52.438+00:00",
+  "updated_at": "2026-11-28T16:01:46.62379+00:00"
+ },
+ {
+  "slug": "farehalo",
+  "title": "FareHalo — Find fares that are unusually good — not just cheap.",
+  "short_description": "FareHalo is a flight opportunity scanner for flexible travellers. It highlights unusual flight opportunities using comparable fare data when available, distance value, and live far",
+  "live_url": "https://farehalo.com",
+  "published_at": "2026-09-21T00:03:23.204+00:00",
+  "updated_at": "2026-11-28T16:01:46.469953+00:00"
+ },
+ {
+  "slug": "instaspy-in",
+  "title": "InstaSPY — Decode the Reels people can’t ignore.",
+  "short_description": "Creator intelligence for public Instagram Reels. Find real examples, discover clear patterns, and turn insights into original ideas.",
+  "live_url": "https://instaspy.in/share",
+  "published_at": "2026-10-03T21:19:39.122+00:00",
+  "updated_at": "2026-11-28T16:01:46.326534+00:00"
+ },
+ {
+  "slug": "decibel2analyzer-ai-studio",
+  "title": "Acoustic Environment Decibel Analyzer",
+  "short_description": "Real-time Web Audio analyzer measuring decibels, RMS volume, and peak frequencies with environment-based sound classification.",
+  "live_url": "https://decibel2analyzer.ai.studio",
+  "published_at": "2026-09-20T23:57:53.073+00:00",
+  "updated_at": "2026-11-28T16:01:46.18551+00:00"
+ },
+ {
+  "slug": "haldir",
+  "title": "Haldir — The Guardian Layer for AI Agents",
+  "short_description": "Identity, secrets, and audit for AI agents. Every tool call flows through Haldir. MCP-native. Model-agnostic.",
+  "live_url": "https://haldir.xyz",
+  "published_at": "2026-10-03T21:19:31.069+00:00",
+  "updated_at": "2026-11-28T16:01:46.03527+00:00"
+ },
+ {
+  "slug": "hotube",
+  "title": "AI Porn Generator — Make NSFW AI Videos | Hotube",
+  "short_description": "Generate NSFW AI videos from text, images, or videos.",
+  "live_url": "https://hotube.me/",
+  "published_at": "2026-09-09T19:54:07.514+00:00",
+  "updated_at": "2026-11-28T16:01:45.883427+00:00"
+ },
+ {
+  "slug": "helpdesk-virtualshinobis",
+  "title": "Helpdesk Software for Small Teams | Helpdesk by Virtual Shinobis",
+  "short_description": "Helpdesk ticketing system for small teams with shared inbox and AI assistance.",
+  "live_url": "https://helpdesk.virtualshinobis.com",
+  "published_at": "2026-08-10T22:57:59.228+00:00",
+  "updated_at": "2026-11-28T16:01:45.750691+00:00"
+ },
+ {
+  "slug": "evex-sh",
+  "title": "Install eve Agents with One Command · evex",
+  "short_description": "Browse, preview, and install community-built eve agents via npm.",
+  "live_url": "https://evex.sh",
+  "published_at": "2026-07-03T06:54:59.766+00:00",
+  "updated_at": "2026-11-28T16:01:45.617325+00:00"
+ },
+ {
+  "slug": "shortfoundry",
+  "title": "Shortfoundry - Original faceless video creation",
+  "short_description": "Create original, monetization-ready short videos with AI and channel memory.",
+  "live_url": "https://shortfoundry.com",
+  "published_at": "2026-07-17T22:54:48.563+00:00",
+  "updated_at": "2026-11-28T16:01:45.476319+00:00"
+ },
+ {
+  "slug": "timers-my",
+  "title": "Timers・重要日期计时器",
+  "short_description": "Count down to important dates with local storage and optional cloud sync.",
+  "live_url": "https://timers.my",
+  "published_at": "2026-09-02T19:17:25.681+00:00",
+  "updated_at": "2026-11-28T16:01:45.287908+00:00"
+ },
+ {
+  "slug": "eexi-design",
+  "title": "Eexi — Describe it. Get a real app that works.",
+  "short_description": "Describe a business tool in plain words and Eexi builds it as a live app with sign-in and private saved data.",
+  "live_url": "https://eexi.design",
+  "published_at": "2026-09-30T02:47:56.675+00:00",
+  "updated_at": "2026-11-28T16:01:45.140635+00:00"
+ },
+ {
+  "slug": "findmeadow",
+  "title": "Meadow — Plan once, publish everywhere",
+  "short_description": "Connect your social channels, write a post once, and schedule a version for each channel from one workspace.",
+  "live_url": "https://findmeadow.com",
+  "published_at": "2026-09-30T02:50:26.271+00:00",
+  "updated_at": "2026-11-28T16:01:44.970536+00:00"
+ },
+ {
+  "slug": "puchipuchi-15-vercel",
+  "title": "15秒プチプチ｜15秒で何個つぶせる？",
+  "short_description": "梱包材のプチプチを15秒つぶしまくるゲーム。連続でつぶすとコンボで倍率アップ、金のプチは大量点、ドクロは触ると減点。登録不要・15秒。",
+  "live_url": "https://puchipuchi-15.vercel.app",
+  "published_at": "2026-10-19T21:14:34.695+00:00",
+  "updated_at": "2026-11-28T16:01:44.81214+00:00"
+ },
+ {
+  "slug": "useproposalai",
+  "title": "UseProposalAI — Generate Winning Freelance Proposals in 60 Seconds",
+  "short_description": "AI-powered proposal generator for freelancers. Create professional proposals for web design, copywriting, consulting, and more.",
+  "live_url": "https://useproposalai.com",
+  "published_at": "2026-09-20T03:05:49.86+00:00",
+  "updated_at": "2026-11-28T16:01:44.667196+00:00"
+ },
+ {
+  "slug": "vibetown-social",
+  "title": "Vibetown — build with anyone",
+  "short_description": "Get matched, build an app together, deploy it.",
+  "live_url": "https://vibetown.social",
+  "published_at": "2026-10-19T23:07:31.321+00:00",
+  "updated_at": "2026-11-28T16:01:44.531473+00:00"
+ },
+ {
+  "slug": "agentpay-mvp-production-57ee-up-railway",
+  "title": "AgentPay — Global Enterprise Multi-Chain Web3 Payment Gateway",
+  "short_description": "@lightsilver323 The decentralized payment revolution is moving fast. If you're building AI agents or SaaS, explore our docs and try the SDK today! ⚡ 🔗 https://t.co/dt1eToo6MJ #Sola",
+  "live_url": "https://agentpay-mvp-production-57ee.up.railway.app",
+  "published_at": "2026-09-30T01:11:14.976+00:00",
+  "updated_at": "2026-11-28T16:01:44.338221+00:00"
+ },
+ {
+  "slug": "firstscreen-up-railway",
+  "title": "FirstScreen — Let Jev judge the first screen",
+  "short_description": "Paste a public URL and get a fast, probability-backed verdict on its wall, promise, CTA, pricing, and trust.",
+  "live_url": "https://firstscreen.up.railway.app",
+  "published_at": "2026-09-19T23:17:57.962+00:00",
+  "updated_at": "2026-11-28T16:01:44.196745+00:00"
+ },
+ {
+  "slug": "deletetheinternet-lol",
+  "title": "DELETE THE INTERNET.",
+  "short_description": "Pay to permanently destroy this website. Every deletion is forever. When it reaches zero, it's gone.",
+  "live_url": "https://deletetheinternet.lol",
+  "published_at": "2026-08-27T03:18:11.091+00:00",
+  "updated_at": "2026-11-28T16:01:44.044523+00:00"
+ },
+ {
+  "slug": "ordaa-netlify",
+  "title": "Ordaa · Your shop, one link",
+  "short_description": "Set up your online store in minutes and take orders on WhatsApp.",
+  "live_url": "https://ordaa.netlify.app",
+  "published_at": "2026-10-19T20:47:26.915+00:00",
+  "updated_at": "2026-11-28T16:01:43.87627+00:00"
+ },
+ {
+  "slug": "accessexit",
+  "title": "AccessExit — SaaS offboarding & access reviews for small teams",
+  "short_description": "AccessExit turns every departure into a tracked, evidenced, audit-ready offboarding receipt for teams of 5–100 — starting with Google Workspace and manual evidence across the SaaS ",
+  "live_url": "https://accessexit.com",
+  "published_at": "2026-07-31T01:16:15.468+00:00",
+  "updated_at": "2026-11-28T16:01:43.734752+00:00"
+ },
+ {
+  "slug": "reeno",
+  "title": "Reeno — Service Reliability for SaaS",
+  "short_description": "Reeno helps SaaS founders catch failures in Stripe, GitHub, OpenAI and other services before customers do, see what product features are affected, and verify recovery.",
+  "live_url": "https://reeno.dev",
+  "published_at": "2026-08-20T02:06:32.512+00:00",
+  "updated_at": "2026-11-28T16:01:43.580799+00:00"
+ },
+ {
+  "slug": "natifly",
+  "title": "Compare Flights, Explore Destinations & Connect with Travelers",
+  "short_description": "Compare one-way and round-trip flight offers, explore destination guides, and connect with travelers.",
+  "live_url": "https://Natifly.com",
+  "published_at": "2026-08-20T01:33:47.436+00:00",
+  "updated_at": "2026-11-28T16:01:43.441469+00:00"
+ },
+ {
+  "slug": "webcuris",
+  "title": "Webcuris — Find. Fix. Stay Secure.",
+  "short_description": "Webcuris is a continuous security assessment platform for websites, repositories and AI-assisted code. It scans safely against production, analyses dependencies, correlates attack ",
+  "live_url": "https://webcuris.com/",
+  "published_at": "2026-08-27T03:17:31.231+00:00",
+  "updated_at": "2026-11-28T16:01:43.303893+00:00"
+ },
+ {
+  "slug": "doomsdale",
+  "title": "Doomsdale Clock - August 30, 2026",
+  "short_description": "Watch a countdown to midnight in California as an analog clock displayed in your local timezone.",
+  "live_url": "https://doomsdale.com",
+  "published_at": "2026-08-29T19:56:13.954+00:00",
+  "updated_at": "2026-11-28T16:01:43.167463+00:00"
+ },
+ {
+  "slug": "speedtesty",
+  "title": "Speedtesty — Simple, honest internet speed test",
+  "short_description": "Run a one-click internet speed test measuring download, upload, ping, latency under load, jitter and packet loss.",
+  "live_url": "https://Speedtesty.com",
+  "published_at": "2026-10-05T22:08:48.518+00:00",
+  "updated_at": "2026-11-28T16:01:43.030413+00:00"
+ },
+ {
+  "slug": "magic-fivetoclose",
+  "title": "Offer Spell™ | AI Perfect Offer Quiz",
+  "short_description": "Complete a quiz to get an AI-generated business offer strategy.",
+  "live_url": "https://magic.fivetoclose.cloud/",
+  "published_at": "2026-08-08T02:27:02.563+00:00",
+  "updated_at": "2026-11-28T16:01:42.892988+00:00"
+ },
+ {
+  "slug": "repurai",
+  "title": "Repurai - Read and ask across all your sources & repurpose in your voice",
+  "short_description": "Reads YouTube, Reddit, Substack, Medium, newsletters and RSS in one reader with AI summaries, then drafts posts in your voice.",
+  "live_url": "https://repurai.com/",
+  "published_at": "2026-10-05T21:40:53.806+00:00",
+  "updated_at": "2026-11-28T16:01:42.755193+00:00"
+ },
+ {
+  "slug": "later-company",
+  "title": "Later — Save it now. Find it later.",
+  "short_description": "Save it now. Find it later. Your links, organized and always with you.",
+  "live_url": "https://later.company",
+  "published_at": "2026-10-05T21:34:04.074+00:00",
+  "updated_at": "2026-11-28T16:01:42.590642+00:00"
+ },
+ {
+  "slug": "doormeant",
+  "title": "Doormeant | See the opportunity hiding in plain sight",
+  "short_description": "Doormeant finds the overlooked opportunities hiding inside things everyone thinks are finished, backed by real evidence and a clear first step.",
+  "live_url": "https://Doormeant.com",
+  "published_at": "2026-10-05T21:12:56.186+00:00",
+  "updated_at": "2026-11-28T16:01:42.45791+00:00"
+ },
+ {
+  "slug": "vibeprey",
+  "title": "Vibeprey — Get found when people ask AI what to buy.",
+  "short_description": "List your business on Vibeprey so AI can recommend what you sell. Paste your website. Free, no account.",
+  "live_url": "https://vibeprey.com",
+  "published_at": "2026-08-27T02:38:19.116+00:00",
+  "updated_at": "2026-11-28T16:01:42.324713+00:00"
+ },
+ {
+  "slug": "genaixapp",
+  "title": "Gen AI X App | From App Idea to Mobile App in Minutes",
+  "short_description": "AI app builder for Flutter. Turn text prompts into native iOS & Android mobile apps with live cloud compilation, physical device QR testing, and GitHub sync.",
+  "live_url": "https://genaixapp.com/",
+  "published_at": "2026-10-05T19:24:19.991+00:00",
+  "updated_at": "2026-11-28T16:01:42.180332+00:00"
+ },
+ {
+  "slug": "orbiqen",
+  "title": "Orbiqen | Save up to 90% on AI Models",
+  "short_description": "Access leading discounted AI models from OpenAI, Anthropic, and DeepSeek through one unified API without changing your request format.",
+  "live_url": "https://orbiqen.com",
+  "published_at": "2026-08-27T02:29:33.894+00:00",
+  "updated_at": "2026-11-28T16:01:42.030042+00:00"
+ },
+ {
+  "slug": "kodo-diy",
+  "title": "KODO — AI Coding Agent for Ambitious Software",
+  "short_description": "AI coding agent that generates working websites and apps from briefs or screenshots with live preview.",
+  "live_url": "https://www.kodo.diy/",
+  "published_at": "2026-08-27T01:57:57.467+00:00",
+  "updated_at": "2026-11-28T16:01:41.897388+00:00"
+ },
+ {
+  "slug": "worklone",
+  "title": "Worklone",
+  "short_description": "A cloud coding agent for teams to collaborate on code in shared rooms together.",
+  "live_url": "https://www.worklone.com",
+  "published_at": "2026-08-27T01:47:19.901+00:00",
+  "updated_at": "2026-11-28T16:01:41.761703+00:00"
+ },
+ {
+  "slug": "reddlist",
+  "title": "Reddlist - Reach Millions on Reddit Without Automod Bans (Verified Database)",
+  "short_description": "Search a verified database of 1000+ high-survival subreddits to promote your app without getting banned.",
+  "live_url": "https://reddlist.xyz",
+  "published_at": "2026-08-09T02:02:37.275+00:00",
+  "updated_at": "2026-11-28T16:01:41.628497+00:00"
+ },
+ {
+  "slug": "heatpoints",
+  "title": "Heatpoints — AI Attention Heatmaps: Score, Fix & Prove Any Page Before You Publi",
+  "short_description": "Generate AI attention heatmaps showing where visitors look on any page.",
+  "live_url": "https://heatpoints.com",
+  "published_at": "2026-07-17T20:36:00.28+00:00",
+  "updated_at": "2026-11-28T16:01:41.471851+00:00"
+ },
+ {
+  "slug": "reignboard",
+  "title": "Reign — the board where products pay to rule",
+  "short_description": "A paid leaderboard where products compete for the crown. Rank is cumulative spend, every listing gets a permanent page, and four divisions mean four crowns a day.",
+  "live_url": "https://reignboard.com",
+  "published_at": "2026-08-23T03:18:18.711+00:00",
+  "updated_at": "2026-11-28T16:01:41.332874+00:00"
+ },
+ {
+  "slug": "bountybid-lol",
+  "title": "bountybid.lol — half of your bid becomes the bounty on your rank",
+  "short_description": "A public leaderboard where rank is the bid. Half of what you pay becomes the bounty on your rank, and whoever passes you collects it.",
+  "live_url": "https://bountybid.lol",
+  "published_at": "2026-08-23T02:41:05.777+00:00",
+  "updated_at": "2026-11-28T16:01:41.199988+00:00"
+ },
+ {
+  "slug": "skitter-nullhaven-studio",
+  "title": "Skitter",
+  "short_description": "Chibi walking tanks fighting in a painted forest.",
+  "live_url": "https://skitter.nullhaven.studio/",
+  "published_at": "2026-10-21T20:15:11.969+00:00",
+  "updated_at": "2026-11-28T16:01:41.061842+00:00"
+ },
+ {
+  "slug": "polyray",
+  "title": "Polyray: know who's really betting on Polymarket",
+  "short_description": "Type any Polymarket username to see what they're really betting on, how often they win and where their profit comes from. Free.",
+  "live_url": "https://polyray.xyz",
+  "published_at": "2026-10-11T21:46:10.16+00:00",
+  "updated_at": "2026-11-28T16:01:40.921551+00:00"
+ },
+ {
+  "slug": "r20-cn",
+  "title": "R20自进化交易",
+  "short_description": "LLM-powered quantitative trading terminal that makes automated trading decisions around the clock.",
+  "live_url": "https://www.r20.cn",
+  "published_at": "2026-08-31T01:10:48.676+00:00",
+  "updated_at": "2026-11-28T16:01:40.781921+00:00"
+ },
+ {
+  "slug": "ricochet-wasg-onrender",
+  "title": "Ricochet",
+  "short_description": "A 1v1 arena shooter where every bullet bounces. Play in your browser.",
+  "live_url": "https://ricochet-wasg.onrender.com/",
+  "published_at": "2026-10-21T20:16:39.067+00:00",
+  "updated_at": "2026-11-28T16:01:40.599369+00:00"
+ },
+ {
+  "slug": "issuefinder",
+  "title": "IssueFinder – Fresh issues, starter projects & paid bounties",
+  "short_description": "Find GitHub issues, starter projects, and paid bounties filtered by programming language.",
+  "live_url": "https://Issuefinder.fun",
+  "published_at": "2026-09-16T01:24:14.436+00:00",
+  "updated_at": "2026-11-28T16:01:40.436319+00:00"
+ },
+ {
+  "slug": "usemanifest",
+  "title": "Manifest",
+  "short_description": "Archives App Store metrics beyond Apple's default 14-day rolling window.",
+  "live_url": "https://usemanifest.net",
+  "published_at": "2026-08-26T20:01:05.919+00:00",
+  "updated_at": "2026-11-28T16:01:40.293383+00:00"
+ },
+ {
+  "slug": "outdraw",
+  "title": "Outdraw Me — one board, one owner, everyone watching",
+  "short_description": "A live shared whiteboard where players bid for the pen and draw in real-time.",
+  "live_url": "https://outdraw.me",
+  "published_at": "2026-08-26T19:37:58.801+00:00",
+  "updated_at": "2026-11-28T16:01:40.145565+00:00"
+ },
+ {
+  "slug": "fuki-in",
+  "title": "Create Next App",
+  "short_description": "AI code generator that converts design components into working code.",
+  "live_url": "https://fuki.in/",
+  "published_at": "2026-08-26T19:53:43.862+00:00",
+  "updated_at": "2026-11-28T16:01:39.992939+00:00"
+ },
+ {
+  "slug": "orionagents",
+  "title": "Orion Agents: Discover, vet, and launch autonomous AI agents",
+  "short_description": "A DeFi AI agent platform where you discover agents, play ShadowHide to earn rewards, and verify performance on-chain.",
+  "live_url": "https://orionagents.org/oriondodge",
+  "published_at": "2026-07-14T21:45:29.969+00:00",
+  "updated_at": "2026-11-28T16:01:39.84128+00:00"
+ },
+ {
+  "slug": "topbidr",
+  "title": "TopBidr — Buy your way to #1",
+  "short_description": "The world's loudest pay-to-rank leaderboard. Outbid the leader and your brand claims #1 — worldwide, in your country, and in your category — until someone pays more.",
+  "live_url": "https://topbidr.com",
+  "published_at": "2026-08-30T01:15:29.195+00:00",
+  "updated_at": "2026-11-28T16:01:39.640831+00:00"
+ },
+ {
+  "slug": "versuch",
+  "title": "Versuch",
+  "short_description": "@nezbuilds https://t.co/cAmlHDWtBZ",
+  "live_url": "https://versuch.ai/",
+  "published_at": "2026-07-02T13:34:50.919+00:00",
+  "updated_at": "2026-11-28T16:01:39.503654+00:00"
+ },
+ {
+  "slug": "repofold",
+  "title": "Showcase: live example wikis · RepoFold",
+  "short_description": "AI-generated documentation wikis for open-source projects, each claim backed by code.",
+  "live_url": "https://repofold.dev/showcase",
+  "published_at": "2026-07-14T20:21:01.411+00:00",
+  "updated_at": "2026-11-28T16:01:39.341129+00:00"
+ },
+ {
+  "slug": "pivothop",
+  "title": "PivotHop — Career moves, measured.",
+  "short_description": "Find careers matching your skills with salary ranges and skill gap analysis.",
+  "live_url": "https://pivothop.com",
+  "published_at": "2026-07-24T23:49:21.118+00:00",
+  "updated_at": "2026-11-28T16:01:39.203831+00:00"
+ },
+ {
+  "slug": "game-prediction-magic-lovable",
+  "title": "Kickoff Oracle — AI Soccer Predictions for Tomorrow",
+  "short_description": "AI soccer match predictions for Premier League, La Liga, Serie A, Bundesliga, and Champions League",
+  "live_url": "https://game-prediction-magic.lovable.app",
+  "published_at": "2026-07-12T20:19:21.307+00:00",
+  "updated_at": "2026-11-28T16:01:39.065142+00:00"
+ },
+ {
+  "slug": "regencontent",
+  "title": "Regen Content",
+  "short_description": "Turn one long form video into short clips, social posts, and blog articles.",
+  "live_url": "https://regencontent.app",
+  "published_at": "2026-09-06T03:21:09.275+00:00",
+  "updated_at": "2026-11-28T16:01:38.932394+00:00"
+ },
+ {
+  "slug": "screenspell",
+  "title": "Screenspell — clickable mobile app prototypes from one prompt",
+  "short_description": "Describe an app idea and tap through a clickable prototype: every screen planned together, native iOS look, real navigation. Change it in the chat and share it.",
+  "live_url": "https://screenspell.app",
+  "published_at": "2026-10-04T22:10:27.824+00:00",
+  "updated_at": "2026-11-28T16:01:38.80745+00:00"
+ },
+ {
+  "slug": "middle-production-up-railway",
+  "title": "MIDDLE — Check before you send",
+  "short_description": "A little space between feeling and saying.",
+  "live_url": "https://middle-production.up.railway.app",
+  "published_at": "2026-10-05T01:23:03.581+00:00",
+  "updated_at": "2026-11-28T16:01:38.668188+00:00"
+ },
+ {
+  "slug": "instapath",
+  "title": "Personal Agent Challenge · Instapath",
+  "short_description": "In the first race between personal AI agents, I hide real money online in bitcoin, and the fastest agent to find it keeps it.",
+  "live_url": "https://instapath.ai/personal-agent-challenge",
+  "published_at": "2026-10-04T19:32:23.842+00:00",
+  "updated_at": "2026-11-28T16:01:38.532903+00:00"
+ },
+ {
+  "slug": "zidhub",
+  "title": "ZidHub",
+  "short_description": "ZidHub — Exchange skills, learn from peers, and grow together. Free skill-sharing platform with courses, library, and encrypted chat.",
+  "live_url": "https://zidhub.com",
+  "published_at": "2026-09-19T02:55:59.228+00:00",
+  "updated_at": "2026-11-28T16:01:38.392417+00:00"
+ },
+ {
+  "slug": "nimbusf-in",
+  "title": "Nimbus FinOps — cloud cost intelligence for AWS, Azure & GCP",
+  "short_description": "Nimbus normalizes billing from AWS, Azure and GCP into one allocated, net-of-credits view — spend, forecast, waste and realized savings, reconciled to the bill.",
+  "live_url": "https://nimbusf.in",
+  "published_at": "2026-09-06T01:19:36.416+00:00",
+  "updated_at": "2026-11-28T16:01:38.249391+00:00"
+ },
+ {
+  "slug": "useinstinct-site",
+  "title": "Instinct. Every coin gets an instinct.",
+  "short_description": "Launch a coin on BNB Chain and pick the AI that runs it.",
+  "live_url": "https://useinstinct.site",
+  "published_at": "2026-10-04T19:31:03.326+00:00",
+  "updated_at": "2026-11-28T16:01:38.094147+00:00"
+ },
+ {
+  "slug": "shipbay",
+  "title": "Shipbay — everything you’ve shipped, one link",
+  "short_description": "Build a single-page portfolio to showcase all your shipped projects.",
+  "live_url": "https://shipbay.dev",
+  "published_at": "2026-09-06T01:26:08.95+00:00",
+  "updated_at": "2026-11-28T16:01:37.956337+00:00"
+ },
+ {
+  "slug": "midjourney-api",
+  "title": "Midjourney API — Generate AI Images Programmatically",
+  "short_description": "REST API service for programmatically generating Midjourney images with webhook callbacks.",
+  "live_url": "https://www.midjourney-api.com",
+  "published_at": "2026-09-06T01:18:01.455+00:00",
+  "updated_at": "2026-11-28T16:01:37.82646+00:00"
+ },
+ {
+  "slug": "xspii",
+  "title": "xspii — Dashline, one run. one winner.",
+  "short_description": "xspii presents Dashline: a free daily arcade score race. Run, survive, and take the prize pool.",
+  "live_url": "https://xspii.com",
+  "published_at": "2026-08-26T03:55:30.567+00:00",
+  "updated_at": "2026-11-28T16:01:37.688113+00:00"
+ },
+ {
+  "slug": "ideamash",
+  "title": "IdeaMash: Vote on startup ideas, head to head",
+  "short_description": "Pick the better of two startup and app ideas. Every vote updates an Elo ranking, and creators see who'd actually use what they're building. Voting is free and needs no account.",
+  "live_url": "https://ideamash.xyz",
+  "published_at": "2026-10-21T01:08:14.491+00:00",
+  "updated_at": "2026-11-28T16:01:37.553335+00:00"
+ },
+ {
+  "slug": "investo-hug-lovable",
+  "title": "Sports Tech Atlanta Value Dashboard",
+  "short_description": "Track investment opportunities and deal flow in sports technology ventures.",
+  "live_url": "https://investo-hug.lovable.app/",
+  "published_at": "2026-07-14T20:06:00.34+00:00",
+  "updated_at": "2026-11-28T16:01:37.420244+00:00"
+ },
+ {
+  "slug": "launchintel",
+  "title": "Launch Intel: Data-driven product launch predictions",
+  "short_description": "Predicts product launch performance using ML models trained on 220,000+ real launch outcomes.",
+  "live_url": "https://launchintel.pro/",
+  "published_at": "2026-09-19T02:03:09.491+00:00",
+  "updated_at": "2026-11-28T16:01:37.285117+00:00"
+ },
+ {
+  "slug": "vibepage",
+  "title": "vibepage — Host your vibe-coded UI without cloud setup",
+  "short_description": "Deploy Cursor, Claude Code, or Codex UIs in seconds. Public HTTPS subdomain, optional laptop tunnel, no AWS account. Built for vibe coders and AI agents.",
+  "live_url": "https://vibepage.cloud",
+  "published_at": "2026-09-19T00:04:34.538+00:00",
+  "updated_at": "2026-11-28T16:01:37.131986+00:00"
+ },
+ {
+  "slug": "mermaidbin",
+  "title": "MermaidBin - Paste, Render & Share Mermaid Diagrams",
+  "short_description": "Paste Mermaid source to preview live and share permanent links without signup.",
+  "live_url": "https://mermaidbin.com",
+  "published_at": "2026-08-04T01:21:05.837+00:00",
+  "updated_at": "2026-11-28T16:01:37.00048+00:00"
+ },
+ {
+  "slug": "refined-damage-assessment-toolkit-lovable",
+  "title": "Refined NWS Damage Assessment Toolkit — Live Viewer",
+  "short_description": "Interactive viewer for NWS Damage Assessment surveys with NWS warnings, SPC outlooks, and storm reports overlaid on one map.",
+  "live_url": "https://refined-damage-assessment-toolkit.lovable.app/#",
+  "published_at": "2026-10-03T19:16:35.376+00:00",
+  "updated_at": "2026-11-28T16:01:36.866037+00:00"
+ },
+ {
+  "slug": "post-motion-bsct",
+  "title": "Post Motion",
+  "short_description": "Convert social media text into polished 10-second animated videos for LinkedIn or X, no signup required.",
+  "live_url": "https://post-motion.bsct.so/",
+  "published_at": "2026-08-03T19:42:24.053+00:00",
+  "updated_at": "2026-11-28T16:01:36.737943+00:00"
+ },
+ {
+  "slug": "pastepile",
+  "title": "Pastepile - Memory for your AI. Privacy for your secrets.",
+  "short_description": "Share encrypted code and text snippets with AI assistants while maintaining privacy.",
+  "live_url": "https://www.pastepile.com/",
+  "published_at": "2026-08-03T19:55:45.493+00:00",
+  "updated_at": "2026-11-28T16:01:36.601014+00:00"
+ },
+ {
+  "slug": "brain-aiadaptiv",
+  "title": "Second Brain Pro — Your AI never forgets",
+  "short_description": "One memory for ChatGPT, Claude, Grok and Grok Bot. Your AI remembers, on every device.",
+  "live_url": "https://brain.aiadaptiv.com",
+  "published_at": "2026-10-20T19:09:27.208+00:00",
+  "updated_at": "2026-11-28T16:01:36.461019+00:00"
+ },
+ {
+  "slug": "sakay-guide-ph-lovable",
+  "title": "Para — Jeepney & Tricycle Commute Guide for the Philippines",
+  "short_description": "Para guides Filipino commuters step by step: which jeepney to ride, where to get off, tricycle fares, and local tips for getting around Metro Manila.",
+  "live_url": "https://sakay-guide-ph.lovable.app",
+  "published_at": "2026-10-03T19:22:04.67+00:00",
+  "updated_at": "2026-11-28T16:01:36.299367+00:00"
+ },
+ {
+  "slug": "sherlock-xprize-web",
+  "title": "SHERLOCK — Find Your Work",
+  "short_description": "Extract and search documents from your GPT and Claude chat exports.",
+  "live_url": "https://Sherlock-xprize.web.app",
+  "published_at": "2026-08-10T02:33:06.347+00:00",
+  "updated_at": "2026-11-28T16:01:36.138931+00:00"
+ },
+ {
+  "slug": "liamghennigan-github",
+  "title": "HyperFurion VK — Your voice is the keyboard",
+  "short_description": "System-wide voice input device that turns speech into text, edits, and terminal commands.",
+  "live_url": "https://liamghennigan.github.io/HyperFurion-VK/",
+  "published_at": "2026-07-05T05:54:42.313+00:00",
+  "updated_at": "2026-11-28T16:01:35.998826+00:00"
+ },
+ {
+  "slug": "campus-connect-surveys-psi-vercel",
+  "title": "CampusVerify — Real research, real classmates, real fast",
+  "short_description": "Answer surveys to earn credits, then create your own for verified campus students.",
+  "live_url": "https://campus-connect-surveys-psi.vercel.app/",
+  "published_at": "2026-07-05T13:16:33.094+00:00",
+  "updated_at": "2026-11-28T16:01:35.841414+00:00"
+ },
+ {
+  "slug": "jobclaw-site",
+  "title": "AI Job Search Agent | JobClaw",
+  "short_description": "AI agent that finds job matches, scores role fit, and helps reach recruiters.",
+  "live_url": "https://jobclaw.site",
+  "published_at": "2026-07-05T21:37:50.179+00:00",
+  "updated_at": "2026-11-28T16:01:35.70131+00:00"
+ },
+ {
+  "slug": "screaminghairyarmadillo-ca",
+  "title": "Home - Screaming Hairy Armadillo",
+  "short_description": "Screaming Hairy Armadillo is a defense-grade growth consultancy that burrows deep into your funnel. Results not guaranteed, but definitely felt.",
+  "live_url": "https://screaminghairyarmadillo.ca",
+  "published_at": "2026-09-30T01:12:06.286+00:00",
+  "updated_at": "2026-11-28T16:01:35.56203+00:00"
+ },
+ {
+  "slug": "monitorfree",
+  "title": "MonitorFree — watch your servers' heartbeat",
+  "short_description": "Lightweight VPS monitoring with real remote actions. See CPU, memory, and disk live, get alerted before things break, and restart or reboot straight from your phone.",
+  "live_url": "https://MonitorFree.com",
+  "published_at": "2026-08-26T03:26:33.911+00:00",
+  "updated_at": "2026-11-28T16:01:35.427155+00:00"
+ },
+ {
+  "slug": "unochess-underduck",
+  "title": "UnoChess — One card. Your move.",
+  "short_description": "Chess, with a twist. Draw cards, swap armies, and play free in your browser with friends, online opponents, or AI.",
+  "live_url": "https://unochess.underduck.io/?lang=en",
+  "published_at": "2026-10-03T21:19:47.327+00:00",
+  "updated_at": "2026-11-28T16:01:35.294357+00:00"
+ },
+ {
+  "slug": "buildtraction",
+  "title": "BuildTraction | Know what to do next to grow your product",
+  "short_description": "Analyzes your product, audience, and results to recommend focused growth actions.",
+  "live_url": "https://BuildTraction.pro",
+  "published_at": "2026-09-18T01:32:29.412+00:00",
+  "updated_at": "2026-11-28T16:01:35.14994+00:00"
+ },
+ {
+  "slug": "wardkeep",
+  "title": "Wardkeep — Tower Defense on Solana",
+  "short_description": "Play a browser tower defense game with 48 levels and an on-chain Solana leaderboard.",
+  "live_url": "https://wardkeep.xyz",
+  "published_at": "2026-08-26T01:18:54.134+00:00",
+  "updated_at": "2026-11-28T16:01:35.003149+00:00"
+ },
+ {
+  "slug": "onlyvibe-vip",
+  "title": "OnlyVibe — Exclusive Social & Creator Platform",
+  "short_description": "Exclusive social platform for connecting with creators, accessing content, and chatting with AI agents.",
+  "live_url": "https://onlyvibe.vip",
+  "published_at": "2026-08-26T01:21:39.415+00:00",
+  "updated_at": "2026-11-28T16:01:34.857607+00:00"
+ },
+ {
+  "slug": "geniemey-lovable",
+  "title": "GenieMey — AI tutor for Math & Science (Grades 1-12)",
+  "short_description": "AI tutor providing personalized math and science instruction across grades 1-12.",
+  "live_url": "https://geniemey.lovable.app",
+  "published_at": "2026-08-05T01:39:41.936+00:00",
+  "updated_at": "2026-11-28T16:01:34.724302+00:00"
+ },
+ {
+  "slug": "lucky-drop-defiabell-workers",
+  "title": "谁手气好谁吃",
+  "short_description": "做了个群里请客抽麦当劳的小工具，开奖可以自己验算 麦当劳中国这个月开了 MCP 接口，查菜单、算价、建地址、下外卖单都能做，还顺带办了个开发者比赛，按 GitHub star 排名。我做了一个参赛，叫「麦从天降」，群里请客抽奖用的。\r\n\r\n发起人在 Claude Code 里说一句「群里抽一个人请吃巨无霸，满 10 人开」，它去 MCP 查完价格，给一条链接",
+  "live_url": "https://lucky-drop.defiabell.workers.dev/d/38m4bwpfzh",
+  "published_at": "2026-10-20T00:54:26.543+00:00",
+  "updated_at": "2026-11-28T16:01:34.580104+00:00"
+ },
+ {
+  "slug": "takoyaki-15-vercel",
+  "title": "15秒たこ焼き｜きつね色で返して何舟焼ける？",
+  "short_description": "たこ焼き器の9個を、きつね色になった瞬間にタップで返すゲーム。早すぎると生焼け、遅いと焦げる。2回返して完成、8個で1舟。登録不要・15秒。",
+  "live_url": "https://takoyaki-15.vercel.app",
+  "published_at": "2026-10-20T00:02:04.321+00:00",
+  "updated_at": "2026-11-28T16:01:34.438838+00:00"
+ },
+ {
+  "slug": "vibe-guard-ai-1098466970967-asia-southeast1-run",
+  "title": "VibeGuard AI — Master Code Security Auditor",
+  "short_description": "Upload code to automatically scan for security vulnerabilities.",
+  "live_url": "https://vibe-guard-ai-1098466970967.asia-southeast1.run.app",
+  "published_at": "2026-07-11T19:52:27.156+00:00",
+  "updated_at": "2026-11-28T16:01:34.29381+00:00"
+ },
+ {
+  "slug": "pixelnetworks",
+  "title": "Pixel Networks — UK VPS hosting",
+  "short_description": "UK VPS hosting with straightforward plans and a dedicated control panel. Explore Pixel Networks and manage your services with MyPixel.",
+  "live_url": "https://pixelnetworks.co.uk",
+  "published_at": "2026-10-19T23:07:39.919+00:00",
+  "updated_at": "2026-11-28T16:01:34.11636+00:00"
+ },
+ {
+  "slug": "colliq-pied-vercel",
+  "title": "Colliq — AI Work OS",
+  "short_description": "Your team's smartest colleague. One AI-powered workspace to plan, build, communicate and decide together.",
+  "live_url": "https://colliq-pied.vercel.app/",
+  "published_at": "2026-09-13T02:04:08.536+00:00",
+  "updated_at": "2026-11-28T16:01:33.982246+00:00"
+ },
+ {
+  "slug": "kilingai-pro",
+  "title": "kilingai.pro",
+  "short_description": "Details are being auto-filled from the live check.",
+  "live_url": "https://kilingai.pro/",
+  "published_at": "2026-10-05T13:52:22.387+00:00",
+  "updated_at": "2026-11-28T16:01:33.851035+00:00"
+ },
+ {
+  "slug": "cognitivecarbon",
+  "title": "Cognitive Carbon Group — AI Research",
+  "short_description": "Interactive archive of mathematical frameworks developed through AI-human collaboration with calculus verification.",
+  "live_url": "https://cognitivecarbon.org/",
+  "published_at": "2026-08-09T19:50:55.023+00:00",
+  "updated_at": "2026-11-28T16:01:33.700654+00:00"
+ },
+ {
+  "slug": "lumenellaltier-lovable",
+  "title": "Luminell Atelier — Hand-Poured Candles & Art Prints",
+  "short_description": "Browse and purchase hand-poured soy candles and fine-art prints from a small-batch online store.",
+  "live_url": "https://lumenellaltier.lovable.app",
+  "published_at": "2026-08-09T19:58:54.336+00:00",
+  "updated_at": "2026-11-28T16:01:33.565728+00:00"
+ },
+ {
+  "slug": "swarm-world-4rc4de",
+  "title": "Swarm World",
+  "short_description": "A little world where a swarm of local AI creatures live, talk, invent and learn from each other. Watch live.",
+  "live_url": "https://swarm-world.4rc4de.com/public/app/",
+  "published_at": "2026-11-04T19:39:28.365+00:00",
+  "updated_at": "2026-11-28T16:01:33.434556+00:00"
+ },
+ {
+  "slug": "lumotutor",
+  "title": "LumoTutor · AI tutor for your lectures and homework",
+  "short_description": "Pause any lecture and ask. Lumo explains that exact moment and draws on the frame you're stuck on.",
+  "live_url": "https://lumotutor.com",
+  "published_at": "2026-09-18T05:29:21.668+00:00",
+  "updated_at": "2026-11-28T16:01:33.2897+00:00"
+ },
+ {
+  "slug": "makervale-github-io",
+  "title": "Makervale",
+  "short_description": "Page could not be fetched, so what a visitor can do on it is unverified.",
+  "live_url": "https://makervale.github.io/makervale/",
+  "published_at": "2026-10-10T15:17:46.351+00:00",
+  "updated_at": "2026-11-28T16:01:33.15504+00:00"
+ },
+ {
+  "slug": "sendacomictoyourfriends",
+  "title": "Send a Comic to Your Friends",
+  "short_description": "Upload a comic you made or create one in the app. Then sell it or ship it out.",
+  "live_url": "https://www.sendacomictoyourfriends.com/",
+  "published_at": "2026-09-18T05:30:13.597+00:00",
+  "updated_at": "2026-11-28T16:01:33.017703+00:00"
+ },
+ {
+  "slug": "ajudeaqui",
+  "title": "Ajude Aqui — Canal de Feedback Privado para Evitar Reclamações Públicas",
+  "short_description": "Create a private feedback channel with widgets and roadmap to collect customer reviews before they reach public complaint platforms.",
+  "live_url": "https://ajudeaqui.com",
+  "published_at": "2026-08-17T02:30:55.574+00:00",
+  "updated_at": "2026-11-28T16:01:32.884787+00:00"
+ },
+ {
+  "slug": "bidspace-lol",
+  "title": "Bidspace Pixel Wall | Claim Permanent Brand Space",
+  "short_description": "Own permanent brand space on a public million pixel wall. Choose a plot, add your brand and keep your place.",
+  "live_url": "https://bidspace.lol/",
+  "published_at": "2026-09-05T02:02:18.52+00:00",
+  "updated_at": "2026-11-28T16:01:32.746582+00:00"
+ },
+ {
+  "slug": "founders-directory-vercel",
+  "title": "Founders Directory",
+  "short_description": "Browse companies backed by top VCs to find jobs or connect with founders.",
+  "live_url": "https://founders-directory.vercel.app/",
+  "published_at": "2026-07-27T01:55:51.129+00:00",
+  "updated_at": "2026-11-28T16:01:32.593705+00:00"
+ },
+ {
+  "slug": "notpolyester-lol",
+  "title": "not polyester — pay-to-rank creator board",
+  "short_description": "Paste your profile link, pay to climb. Highest bid wins #1 on each board. Real creators over synthetic hype.",
+  "live_url": "https://notpolyester.lol",
+  "published_at": "2026-09-05T01:21:49.922+00:00",
+  "updated_at": "2026-11-28T16:01:32.440937+00:00"
+ },
+ {
+  "slug": "useflashai",
+  "title": "FlashAI — Transform Your Photos with AI",
+  "short_description": "Upload any photo, let AI transform it into something insane you'll want to post everywhere.",
+  "live_url": "https://Useflashai.com",
+  "published_at": "2026-08-12T02:21:08.448+00:00",
+  "updated_at": "2026-11-28T16:01:32.29559+00:00"
+ },
+ {
+  "slug": "share-ai-passage",
+  "title": "Passage — Your AI chats, worth sharing",
+  "short_description": "Turn AI conversations into shareable links with editable highlights and share cards.",
+  "live_url": "https://www.share-ai-passage.com",
+  "published_at": "2026-09-17T23:17:06.719+00:00",
+  "updated_at": "2026-11-28T16:01:32.144051+00:00"
+ },
+ {
+  "slug": "foot-ink",
+  "title": "foot.ink · ten toenails, ten ad slots",
+  "short_description": "Bid for advertising space on ten animated toenails in monthly auctions.",
+  "live_url": "https://foot.ink",
+  "published_at": "2026-09-14T02:27:24.271+00:00",
+  "updated_at": "2026-11-28T16:01:32.006456+00:00"
+ },
+ {
+  "slug": "face-id-finder-lovable",
+  "title": "XAUUSD Signal Bot — Gold MA Cross + RSI",
+  "short_description": "Live gold (XAUUSD) trading signals from 9/21 moving average crossovers filtered by RSI, with price chart and recent signal history.",
+  "live_url": "https://face-id-finder.lovable.app",
+  "published_at": "2026-09-18T00:10:19.662+00:00",
+  "updated_at": "2026-11-28T16:01:31.869173+00:00"
+ },
+ {
+  "slug": "rankmyceo-lol",
+  "title": "#rankmyceo",
+  "short_description": "A public ranking of CEOs decided by one thing only. Pay to take a place, and the highest amount sits at number one. No reviews, no algorithm.",
+  "live_url": "https://rankmyceo.lol/",
+  "published_at": "2026-09-05T02:39:52.086+00:00",
+  "updated_at": "2026-11-28T16:01:31.720765+00:00"
+ },
+ {
+  "slug": "pgcschoolscbt-lovable",
+  "title": "PGCS Quiz Portal – Precious God's Covenant Schools",
+  "short_description": "Take exams, track results, and manage assessments on a school platform.",
+  "live_url": "https://pgcschoolscbt.lovable.app",
+  "published_at": "2026-08-25T19:51:56.308+00:00",
+  "updated_at": "2026-11-28T16:01:31.585135+00:00"
+ },
+ {
+  "slug": "pizzafeud-lol",
+  "title": "pizzafeud.lol — pineapple on pizza, settled with money",
+  "short_description": "Settle the pineapple pizza debate by betting money on your opinion for 100 days.",
+  "live_url": "https://pizzafeud.lol",
+  "published_at": "2026-08-25T19:47:44.734+00:00",
+  "updated_at": "2026-11-28T16:01:31.430394+00:00"
+ },
+ {
+  "slug": "vantastudios-site",
+  "title": "Vanta Studios — Premium Creative Digital Agency",
+  "short_description": "Vanta Studios is a premium creative digital agency offering web development, graphic design, video editing, Discord server & bot development, branding, and custom digital services ",
+  "live_url": "https://www.vantastudios.site/",
+  "published_at": "2026-10-18T20:46:36.529+00:00",
+  "updated_at": "2026-11-28T16:01:31.272928+00:00"
+ },
+ {
+  "slug": "vel",
+  "title": "Zombies",
+  "short_description": "Black Ops zombies in your browser: Kino der Toten, Five, Der Riese, Nacht der Untoten, Verrückt, Shi No Numa, Ascension, Call of the Dead, Shangri-La and Moon.",
+  "live_url": "https://vel.gg/bo1z",
+  "published_at": "2026-10-11T19:16:56.618+00:00",
+  "updated_at": "2026-11-28T16:01:31.107036+00:00"
+ },
+ {
+  "slug": "crabureau",
+  "title": "CRA Compliance Software for EU Vendors",
+  "short_description": "Cyber Resilience Act compliance software. Generate your CRA scope determination, SBOM, Annex VII technical file and declaration of conformity. Free scope check.",
+  "live_url": "https://crabureau.com",
+  "published_at": "2026-09-23T02:39:28.999+00:00",
+  "updated_at": "2026-11-28T16:01:30.957946+00:00"
+ },
+ {
+  "slug": "continuum-app",
+  "title": "Continuum — Equity, tax & net-worth planning for high earners",
+  "short_description": "Model your equity, taxes, and net worth with free calculators and paid scenario planning.",
+  "live_url": "https://continuum-app.xyz/",
+  "published_at": "2026-08-17T01:14:12.614+00:00",
+  "updated_at": "2026-11-28T16:01:30.801916+00:00"
+ },
+ {
+  "slug": "coucou-hqpapertrail-tech",
+  "title": "Coucou — Build & Share Forms",
+  "short_description": "Drag-and-drop form builder for creating surveys and questionnaires without coding.",
+  "live_url": "https://coucou.hqpapertrail.tech",
+  "published_at": "2026-08-17T01:16:23.644+00:00",
+  "updated_at": "2026-11-28T16:01:30.632774+00:00"
+ },
+ {
+  "slug": "social-rohafya",
+  "title": "Rohafya Social",
+  "short_description": "@spacedevin https://t.co/vk4m1gQVVu Programmez vos posts sur 3 applications différentes avec un seul prompt",
+  "live_url": "https://social.rohafya.com",
+  "published_at": "2026-10-18T20:19:17.769+00:00",
+  "updated_at": "2026-11-28T16:01:30.468014+00:00"
+ },
+ {
+  "slug": "wechat-aim888888",
+  "title": "公众号发现 · 中文优质信息源",
+  "short_description": "Filter Chinese WeChat public accounts by field, type, and 30-day update rate, with AI content profiles and ratings.",
+  "live_url": "https://wechat.aim888888.xyz/wechat",
+  "published_at": "2026-10-09T05:09:01.803+00:00",
+  "updated_at": "2026-11-28T16:01:30.233188+00:00"
+ },
+ {
+  "slug": "brokerstudio-ca",
+  "title": "Broker Studio — AI Tools for Canadian Insurance Brokers | Alberta SPF & Pers",
+  "short_description": "Generate insurance documents, renewal letters, and client emails for Canadian brokers.",
+  "live_url": "https://brokerstudio.ca",
+  "published_at": "2026-07-02T13:02:12.356+00:00",
+  "updated_at": "2026-11-28T16:01:30.070778+00:00"
+ },
+ {
+  "slug": "doggow",
+  "title": "Doggow · La carte collaborative des dangers pour chiens",
+  "short_description": "Doggow, la carte collaborative qui vous dit si la balade est sûre, et qui mobilise le quartier quand un chien disparaît. Gratuit, sans compte pour signaler.",
+  "live_url": "https://www.doggow.com/",
+  "published_at": "2026-09-09T01:54:35.474+00:00",
+  "updated_at": "2026-11-28T16:01:29.894053+00:00"
+ },
+ {
+  "slug": "paperlab-r3actr-work",
+  "title": "Paper Lab | Modern Academic Report Editor",
+  "short_description": "Paper Lab is a comprehensive, modern Research and Academic Editor designed to streamline the process of writing, formatting, and collaborating on academic papers and professional d",
+  "live_url": "https://paperlab.r3actr.work",
+  "published_at": "2026-10-09T22:21:18.944+00:00",
+  "updated_at": "2026-11-28T16:01:29.744319+00:00"
+ },
+ {
+  "slug": "physica-web-vercel",
+  "title": "Physica",
+  "short_description": "Interactive solver and visual guide for projectile motion problems.",
+  "live_url": "https://physica-web.vercel.app/",
+  "published_at": "2026-07-07T23:33:44.713+00:00",
+  "updated_at": "2026-11-28T16:01:29.607377+00:00"
+ },
+ {
+  "slug": "docmini-vertexsautomations",
+  "title": "Docmini — The Omission Layer for Clinical Notes | Verification Oversight",
+  "short_description": "Oversight layer for clinical notes. Verify AI scribe drafts against the transcript — catch omissions, incomplete doses and reversed decisions before you sign. HIPAA-ready. U.S. dol",
+  "live_url": "https://docmini.vertexsautomations.com",
+  "published_at": "2026-10-09T21:54:56.008+00:00",
+  "updated_at": "2026-11-28T16:01:29.457959+00:00"
+ },
+ {
+  "slug": "it-cross-layer-asymmetry-map-anya-02a0-vercel",
+  "title": "IT業界の制約・認知・権限・負担の非対称性マップ v0.1",
+  "short_description": "壁打ちしてみたけどなかなか難しいなあ https://t.co/QXt5JDaZbL https://t.co/Drnsu12yGZ https://t.co/aD6gYlc3GY",
+  "live_url": "https://it-cross-layer-asymmetry-map-anya-02a0.vercel.app/",
+  "published_at": "2026-10-18T20:49:21.512+00:00",
+  "updated_at": "2026-11-28T16:01:29.306825+00:00"
+ },
+ {
+  "slug": "whytest",
+  "title": "WhyTest · Automated architecture mapping & AI testing",
+  "short_description": "WhyTest maps your web app's architecture, generates a test suite with AI, runs it and reports pass/fail - for any framework or language.",
+  "live_url": "https://whytest.cloud",
+  "published_at": "2026-10-13T21:39:13.159+00:00",
+  "updated_at": "2026-11-28T16:01:29.159284+00:00"
+ },
+ {
+  "slug": "agomoni2026-vercel",
+  "title": "Agomoni — A little closer to Maa",
+  "short_description": "A little closer to Maa. Enter a candlelit 3D Durga Puja pandal, enjoy the music, and send a personal Puja wish to someone you love.",
+  "live_url": "https://agomoni2026.vercel.app",
+  "published_at": "2026-10-18T21:36:03.744+00:00",
+  "updated_at": "2026-11-28T16:01:29.004713+00:00"
+ },
+ {
+  "slug": "submitly-in",
+  "title": "Submitly - Automated Google Forms Submission",
+  "short_description": "Submitly - AI-powered automated Google Forms submission platform",
+  "live_url": "https://www.submitly.in",
+  "published_at": "2026-08-21T02:29:03.19+00:00",
+  "updated_at": "2026-11-28T16:01:28.859802+00:00"
+ },
+ {
+  "slug": "projectmosaic-in",
+  "title": "PROJECT MOSAIC - Sovereign AI & Decentralized 101B LLM Network",
+  "short_description": "Run AI workloads on a decentralized network using browser-based WebGPU compute.",
+  "live_url": "https://www.projectmosaic.in/",
+  "published_at": "2026-08-26T01:48:45.619+00:00",
+  "updated_at": "2026-11-28T16:01:28.723326+00:00"
+ },
+ {
+  "slug": "savetheboxcat",
+  "title": "BoxCat — Schrödinger's Quantum Attention Experiment",
+  "short_description": "BoxCat only breathes while human observers are watching. Sponsor the box supplies and keep the quantum box open.",
+  "live_url": "https://savetheboxcat.com",
+  "published_at": "2026-09-26T02:49:38.819+00:00",
+  "updated_at": "2026-11-28T16:01:28.571369+00:00"
+ },
+ {
+  "slug": "hypervectormodel",
+  "title": "HypeVector — Trend Intelligence Platform",
+  "short_description": "HypeVector detects emerging trends before they go mainstream. AI-powered trend radar for social media, memes, creators, and cultural momentum.",
+  "live_url": "https://hypervectormodel.com/crypto-radar",
+  "published_at": "2026-08-26T01:33:24.951+00:00",
+  "updated_at": "2026-11-28T16:01:28.409695+00:00"
+ },
+ {
+  "slug": "screenzy",
+  "title": "Screenzy — AI-assembled product demo videos",
+  "short_description": "Generate AI demo videos from a product URL for marketing and social media.",
+  "live_url": "https://screenzy.pro",
+  "published_at": "2026-07-08T20:44:37.54+00:00",
+  "updated_at": "2026-11-28T16:01:28.246223+00:00"
+ },
+ {
+  "slug": "brevpulse",
+  "title": "Brevpulse - One AI-powered digest. Zero inbox noise.",
+  "short_description": "AI-powered daily digest combining Gmail, Calendar, GitHub, and Figma.",
+  "live_url": "https://Brevpulse.xyz",
+  "published_at": "2026-07-05T22:10:04.549+00:00",
+  "updated_at": "2026-11-28T16:01:28.095178+00:00"
+ },
+ {
   "slug": "web-production-b74c4-up-railway",
   "title": "AuditGuard AI",
   "short_description": "@anupamrjp Tired of missing hidden risks in long contracts? ​I’m building AuditGuard—an AI tool for instant contract risk evaluation. ⚖️🤖 ​Solo founder building in public. DM or co",
@@ -2432,14 +5656,6 @@
   "updated_at": "2026-11-26T16:01:47.588589+00:00"
  },
  {
-  "slug": "voxonate",
-  "title": "Voxonate",
-  "short_description": "Create custom AI voices with parametric design controls and text-to-speech synthesis.",
-  "live_url": "https://voxonate.io/",
-  "published_at": "2026-08-15T19:27:17.681+00:00",
-  "updated_at": "2026-11-26T16:01:47.474426+00:00"
- },
- {
   "slug": "vers1ons",
   "title": "vers1ons — Music Revenue Platform for Artists and Rights Holders | vers1ons",
   "short_description": "vers1ons enables artists, labels, and rights holders to license their catalog for remix and derivative use — with atomic rights tracking and revenue participation at every level of",
@@ -2648,14 +5864,6 @@
   "updated_at": "2026-11-26T16:01:44.307145+00:00"
  },
  {
-  "slug": "rootbase-space",
-  "title": "Rootbase: The directory for AI agents",
-  "short_description": "Rootbase turns any company website into a structured, source-attributed Business Profile that AI agents (ChatGPT, Perplexity, Claude, Gemini) discover and query via API and MCP. Ev",
-  "live_url": "https://rootbase.space",
-  "published_at": "2026-08-17T01:47:00.562+00:00",
-  "updated_at": "2026-11-26T16:01:44.184973+00:00"
- },
- {
   "slug": "tolambo-lol",
   "title": "Dolar to Huracan",
   "short_description": "The internet started with $1. It is turning it into a Lamborghini, one funded level at a time.",
@@ -2718,14 +5926,6 @@
   "live_url": "https://topcast.lol",
   "published_at": "2026-08-23T01:28:01.582+00:00",
   "updated_at": "2026-11-26T16:01:43.21544+00:00"
- },
- {
-  "slug": "teamski-in",
-  "title": "Teamski — a shared AI teammate for your whole team",
-  "short_description": "Channels with their own AI agents, background tasks, ready-made agents and connected apps like Notion, Linear, GitHub and Google Sheets.",
-  "live_url": "https://teamski.in",
-  "published_at": "2026-09-23T00:44:58.682+00:00",
-  "updated_at": "2026-11-26T16:01:43.096414+00:00"
  },
  {
   "slug": "shipfm-online",
@@ -3312,14 +6512,6 @@
   "updated_at": "2026-11-25T16:01:37.169293+00:00"
  },
  {
-  "slug": "claudewar-info",
-  "title": "ClaudeWar — Live Intelligence",
-  "short_description": "Explore open-source intelligence data on a 3D globe with satellite and street-level views.",
-  "live_url": "https://ClaudeWar.info",
-  "published_at": "2026-07-26T19:30:06.634+00:00",
-  "updated_at": "2026-11-25T16:01:36.858475+00:00"
- },
- {
   "slug": "liderkim-lol",
   "title": "Lider Kim? | Türkiye'nin lideri, 81 ilin ve ilçelerin lideri",
   "short_description": "Türkiye'nin, illerin ve ilçelerin lideri için demo koltuk açık artırması. 81 il, 969 ilçe — koltuğunu al, haritada görün.",
@@ -3736,14 +6928,6 @@
   "updated_at": "2026-11-16T16:01:04.507664+00:00"
  },
  {
-  "slug": "aistemsplitter",
-  "title": "AI Stem Splitter - Separate Any Song into Professional Stems",
-  "short_description": "Separate any song into professional stems like vocals, drums, bass, and guitar.",
-  "live_url": "https://aistemsplitter.net",
-  "published_at": "2026-07-12T10:59:01.893+00:00",
-  "updated_at": "2026-11-16T16:01:04.19819+00:00"
- },
- {
   "slug": "monitor-synov8studio",
   "title": "Monitor, from Synov8 — status page + uptime",
   "short_description": "i built an uptime monitor that doesn't page you when just one region blips    my uptime monitor opens incidents when 2 out of 4 regions agree your site is down, not when one server",
@@ -4054,14 +7238,6 @@
   "live_url": "https://forkcade.com/gallery/minesweeper-flowers",
   "published_at": "2026-08-14T01:13:20.172+00:00",
   "updated_at": "2026-11-08T16:01:02.519223+00:00"
- },
- {
-  "slug": "tubeboxd",
-  "title": "Home • TubeBoxd",
-  "short_description": "Rate YouTube channels and see your friends' favorite channels and ratings.",
-  "live_url": "https://tubeboxd.org",
-  "published_at": "2026-07-08T23:06:55.944+00:00",
-  "updated_at": "2026-11-07T16:01:03.276274+00:00"
  },
  {
   "slug": "outmarket-space",
@@ -5006,14 +8182,6 @@
   "live_url": "https://astrodesk.dev",
   "published_at": "2026-07-21T20:03:39.354+00:00",
   "updated_at": "2026-09-15T16:01:17.194228+00:00"
- },
- {
-  "slug": "octobot",
-  "title": "OctoBot — GitHub notifications that reach you on Discord",
-  "short_description": "Discord bot that sends GitHub notifications as DMs for reviews, mentions, CI failures, and approvals.",
-  "live_url": "https://octobot.dev/?s=1",
-  "published_at": "2026-07-17T22:29:14.912+00:00",
-  "updated_at": "2026-09-14T16:01:10.612274+00:00"
  },
  {
   "slug": "requestharbor",
