@@ -1,5 +1,61 @@
 [
  {
+  "slug": "saasmall",
+  "title": "SaaSMall · The mall where SaaS products catch fire 🔥",
+  "short_description": "Browse SaaS products across floors, upvote your favourites, and open a storefront for your own product.",
+  "live_url": "https://saasmall.fun",
+  "published_at": "2026-10-03T21:46:25.43+00:00",
+  "updated_at": "2026-12-01T16:02:11.669842+00:00"
+ },
+ {
+  "slug": "gorz",
+  "title": "GORZ · Live Solana memecoin radar & rug checker",
+  "short_description": "Live Solana memecoin radar: every new coin safety-checked minutes after launch, whale buys and sells on the chart, rug farms exposed, free paper trading and games, and a no-fee lau",
+  "live_url": "https://gorz.app",
+  "published_at": "2026-11-10T19:56:39.912+00:00",
+  "updated_at": "2026-12-01T16:02:11.253117+00:00"
+ },
+ {
+  "slug": "outpaid-live",
+  "title": "Outpaid — Pay to Rank Leaderboard | Climb as high as you can pay",
+  "short_description": "A pay-to-rank leaderboard. Submit your product, tool or website — $1 gets you on the board, the highest amount takes #1 and the traffic.",
+  "live_url": "https://Outpaid.live",
+  "published_at": "2026-08-27T03:23:12.39+00:00",
+  "updated_at": "2026-12-01T16:02:10.880687+00:00"
+ },
+ {
+  "slug": "balon-oro-2027-pages",
+  "title": "Balón de Oro 2027 | Race Centre",
+  "short_description": "Seguimiento estadístico de la carrera al Balón de Oro 2027, con ranking, partidos, competiciones y evolución histórica.",
+  "live_url": "https://balon-oro-2027.pages.dev/",
+  "published_at": "2026-11-13T19:48:49.217+00:00",
+  "updated_at": "2026-12-01T16:02:10.507275+00:00"
+ },
+ {
+  "slug": "newsbeat",
+  "title": "Rarebird — Know what’s worth watching",
+  "short_description": "Rarebird monitors selected crypto and tokenized stocks for developments worth investigating. Get the market evidence, source links, and a clear next check.",
+  "live_url": "https://www.newsbeat.dev",
+  "published_at": "2026-11-13T19:48:25.207+00:00",
+  "updated_at": "2026-12-01T16:02:09.905176+00:00"
+ },
+ {
+  "slug": "success-guide-f0b2a3e4-base44",
+  "title": "SuccessGuide",
+  "short_description": "Votre guide personnalisé pour exceller dans l'e-commerce et le dropshipping, tout en adoptant un mode de vie sain et sportif.",
+  "live_url": "https://success-guide-f0b2a3e4.base44.app",
+  "published_at": "2026-11-13T19:38:21.659+00:00",
+  "updated_at": "2026-12-01T16:02:09.532045+00:00"
+ },
+ {
+  "slug": "magnetic-shades-v2-vercel",
+  "title": "MagShades LLC — Universal Magnetic Vehicle Shades",
+  "short_description": "All-season magnetic vehicle protection, custom magnetic signs and fleet-ready solutions.",
+  "live_url": "https://magnetic-shades-v2.vercel.app/",
+  "published_at": "2026-11-13T19:22:05.796+00:00",
+  "updated_at": "2026-12-01T16:02:09.132932+00:00"
+ },
+ {
   "slug": "snaketron",
   "title": "Snaketron",
   "short_description": "Play the classic Snake game in competitive multiplayer mode against other players.",
