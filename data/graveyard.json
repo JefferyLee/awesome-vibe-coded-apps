@@ -1,5 +1,29 @@
 [
  {
+  "slug": "tiltshield",
+  "title": "TiltShield — Know What Could Break Before It Does",
+  "short_description": "Assess your personal exposure to financial, digital, household, and infrastructure disruptions.",
+  "live_url": "https://tiltshield.xyz",
+  "published_at": "2026-09-10T02:47:34.057+00:00",
+  "updated_at": "2026-12-02T16:02:14.551275+00:00"
+ },
+ {
+  "slug": "hexum",
+  "title": "Hexum — your agent keeps the editor",
+  "short_description": "Manage code editors, billing, and multi-product architecture through an AI agent interface.",
+  "live_url": "https://hexum.dev",
+  "published_at": "2026-09-19T00:01:56.693+00:00",
+  "updated_at": "2026-12-02T16:02:13.766708+00:00"
+ },
+ {
+  "slug": "fightmy",
+  "title": "fightmy.app — Which one would you actually pay for?",
+  "short_description": "A competitive arena where visitors vote on which SaaS products win head-to-head battles.",
+  "live_url": "https://fightmy.app",
+  "published_at": "2026-09-08T02:44:14.313+00:00",
+  "updated_at": "2026-12-02T16:02:12.997313+00:00"
+ },
+ {
   "slug": "saasmall",
   "title": "SaaSMall · The mall where SaaS products catch fire 🔥",
   "short_description": "Browse SaaS products across floors, upvote your favourites, and open a storefront for your own product.",
