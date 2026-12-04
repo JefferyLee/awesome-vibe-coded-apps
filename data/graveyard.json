@@ -1,5 +1,45 @@
 [
  {
+  "slug": "sambid",
+  "title": "Sambid — Federal Contract Opportunity Alerts & SAM.gov Notifications",
+  "short_description": "Discover AI-matched federal contract opportunities with daily alerts and AI proposal scoring.",
+  "live_url": "https://sambid.co",
+  "published_at": "2026-07-21T02:14:29.874+00:00",
+  "updated_at": "2026-12-03T16:01:52.239507+00:00"
+ },
+ {
+  "slug": "bargle",
+  "title": "Bargle: the daily haggling game",
+  "short_description": "Can you talk the shopkeeper down? One made-up shop a day, the same for everyone. Type or speak, get a score, and learn one real haggling move in two minutes. Free.",
+  "live_url": "https://bargle.app/",
+  "published_at": "2026-11-12T01:06:12.511+00:00",
+  "updated_at": "2026-12-03T16:01:51.916423+00:00"
+ },
+ {
+  "slug": "toughcrowd",
+  "title": "ToughCrowd — try it on a tough crowd first",
+  "short_description": "Get honest AI feedback on your presentations, articles, decks, and papers before going live.",
+  "live_url": "https://toughcrowd.pro",
+  "published_at": "2026-08-27T20:00:29.556+00:00",
+  "updated_at": "2026-12-03T16:01:51.599143+00:00"
+ },
+ {
+  "slug": "pbb-v2-pages",
+  "title": "PBB3.0 — Multi-Camera Live Stream",
+  "short_description": "Watch PBB3.0 multi-camera live stream with Main Stream, Dining Area, External Den, and 2x2 All Cameras grid view.",
+  "live_url": "https://pbb-v2.pages.dev/",
+  "published_at": "2026-11-14T19:44:40.668+00:00",
+  "updated_at": "2026-12-03T16:01:51.275523+00:00"
+ },
+ {
+  "slug": "swiftener",
+  "title": "Swiftener — Free online tools",
+  "short_description": "Convert and edit audio, images, PDFs, and videos in the browser without signing up.",
+  "live_url": "https://swiftener.com/",
+  "published_at": "2026-07-21T01:47:42.839+00:00",
+  "updated_at": "2026-12-03T16:01:50.963306+00:00"
+ },
+ {
   "slug": "tiltshield",
   "title": "TiltShield — Know What Could Break Before It Does",
   "short_description": "Assess your personal exposure to financial, digital, household, and infrastructure disruptions.",
