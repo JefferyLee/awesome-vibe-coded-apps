@@ -1,5 +1,85 @@
 [
  {
+  "slug": "zyva",
+  "title": "ZYVA — AI-powered IDE in the cloud and on your desktop",
+  "short_description": "AI-powered IDE running in browser or desktop with live code editor and design tools.",
+  "live_url": "https://zyva.dev",
+  "published_at": "2026-07-05T19:48:24.614+00:00",
+  "updated_at": "2026-12-04T16:01:20.269128+00:00"
+ },
+ {
+  "slug": "liamghennigan-github",
+  "title": "HyperFurion VK — Your voice is the keyboard",
+  "short_description": "System-wide voice input device that turns speech into text, edits, and terminal commands.",
+  "live_url": "https://liamghennigan.github.io/HyperFurion-VK/",
+  "published_at": "2026-07-05T05:54:42.313+00:00",
+  "updated_at": "2026-12-04T16:01:18.484459+00:00"
+ },
+ {
+  "slug": "evex-sh",
+  "title": "Install eve Agents with One Command · evex",
+  "short_description": "Browse, preview, and install community-built eve agents via npm.",
+  "live_url": "https://evex.sh",
+  "published_at": "2026-07-03T06:54:59.766+00:00",
+  "updated_at": "2026-12-04T16:01:17.941929+00:00"
+ },
+ {
+  "slug": "agegap-info",
+  "title": "The Generational Gap: Leaders vs Population",
+  "short_description": "Explore the generational distance between national leaders and their populations. A public, data-led experience.",
+  "live_url": "https://agegap.info",
+  "published_at": "2026-10-05T22:11:27.548+00:00",
+  "updated_at": "2026-12-04T16:01:12.313918+00:00"
+ },
+ {
+  "slug": "extender-lol",
+  "title": "Extender.lol — How long is your website?",
+  "short_description": "Enter a domain to measure its website length in miles and share results.",
+  "live_url": "https://extender.lol",
+  "published_at": "2026-08-26T19:31:15.591+00:00",
+  "updated_at": "2026-12-04T16:01:12.135187+00:00"
+ },
+ {
+  "slug": "bilibili",
+  "title": "bilibili",
+  "short_description": "Interactive toy: tap buttons to trigger humorous sounds.",
+  "live_url": "https://www.bilibili.com/toy/Dagou-Tap/index.html",
+  "published_at": "2026-07-22T19:46:53.98+00:00",
+  "updated_at": "2026-12-04T16:01:11.942062+00:00"
+ },
+ {
+  "slug": "devglobe",
+  "title": "DevGlobe: Developer Discovery for Humans & AI Agents",
+  "short_description": "Search 26,000+ open-source developers by expertise, location, and verified contributions.",
+  "live_url": "https://devglobe.dev",
+  "published_at": "2026-08-14T02:33:55.741+00:00",
+  "updated_at": "2026-12-04T16:01:11.78273+00:00"
+ },
+ {
+  "slug": "whoseween",
+  "title": "Whoseween: who wins Halloween in your city, your country and the world",
+  "short_description": "Vote on Halloween costumes and decorated houses, guess what people came as, and see who’s winning Halloween in your city.",
+  "live_url": "https://whoseween.com",
+  "published_at": "2026-10-09T22:23:24.227+00:00",
+  "updated_at": "2026-12-04T16:01:11.576991+00:00"
+ },
+ {
+  "slug": "adintel",
+  "title": "AdIntel",
+  "short_description": "Automated competitor ad creative archive and intelligence for DTC brands.",
+  "live_url": "https://www.adintel.dev/",
+  "published_at": "2026-09-11T03:16:52.332+00:00",
+  "updated_at": "2026-12-04T16:01:11.393735+00:00"
+ },
+ {
+  "slug": "taupe-pegasus-79cb74-netlify",
+  "title": "RivetBell | 24/7 AI Receptionist for HVAC & Plumbing",
+  "short_description": "Eva, RivetBell's 24/7 AI receptionist, answers every call for HVAC and plumbing contractors, books jobs and routes emergencies. Call her live: (407) 557-9722.",
+  "live_url": "https://taupe-pegasus-79cb74.netlify.app",
+  "published_at": "2026-10-21T20:41:20.169+00:00",
+  "updated_at": "2026-12-04T16:01:11.204967+00:00"
+ },
+ {
   "slug": "sambid",
   "title": "Sambid — Federal Contract Opportunity Alerts & SAM.gov Notifications",
   "short_description": "Discover AI-matched federal contract opportunities with daily alerts and AI proposal scoring.",
@@ -4880,14 +4960,6 @@
   "updated_at": "2026-11-28T16:01:50.658277+00:00"
  },
  {
-  "slug": "zyva",
-  "title": "ZYVA — AI-powered IDE in the cloud and on your desktop",
-  "short_description": "AI-powered IDE running in browser or desktop with live code editor and design tools.",
-  "live_url": "https://zyva.dev",
-  "published_at": "2026-07-05T19:48:24.614+00:00",
-  "updated_at": "2026-11-28T16:01:50.520963+00:00"
- },
- {
   "slug": "mestack",
   "title": "MeStack — Everything you are, in one link",
   "short_description": "Create a polished digital profile for your links, services, social channels, payment options and bookings.",
@@ -5158,14 +5230,6 @@
   "live_url": "https://helpdesk.virtualshinobis.com",
   "published_at": "2026-08-10T22:57:59.228+00:00",
   "updated_at": "2026-11-28T16:01:45.750691+00:00"
- },
- {
-  "slug": "evex-sh",
-  "title": "Install eve Agents with One Command · evex",
-  "short_description": "Browse, preview, and install community-built eve agents via npm.",
-  "live_url": "https://evex.sh",
-  "published_at": "2026-07-03T06:54:59.766+00:00",
-  "updated_at": "2026-11-28T16:01:45.617325+00:00"
  },
  {
   "slug": "shortfoundry",
@@ -5686,14 +5750,6 @@
   "live_url": "https://Sherlock-xprize.web.app",
   "published_at": "2026-08-10T02:33:06.347+00:00",
   "updated_at": "2026-11-28T16:01:36.138931+00:00"
- },
- {
-  "slug": "liamghennigan-github",
-  "title": "HyperFurion VK — Your voice is the keyboard",
-  "short_description": "System-wide voice input device that turns speech into text, edits, and terminal commands.",
-  "live_url": "https://liamghennigan.github.io/HyperFurion-VK/",
-  "published_at": "2026-07-05T05:54:42.313+00:00",
-  "updated_at": "2026-11-28T16:01:35.998826+00:00"
  },
  {
   "slug": "campus-connect-surveys-psi-vercel",
