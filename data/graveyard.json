@@ -1,5 +1,69 @@
 [
  {
+  "slug": "flipkall",
+  "title": "Flipkall",
+  "short_description": "A studying tool build for the digital age",
+  "live_url": "https://flipkall.com/",
+  "published_at": "2026-09-20T00:19:41.491+00:00",
+  "updated_at": "2026-12-05T16:01:17.072647+00:00"
+ },
+ {
+  "slug": "vitafin",
+  "title": "Vitafin: a daily vitamin for your money",
+  "short_description": "Track accounts, cards, loans, investments, budgets and bills in one unified dashboard.",
+  "live_url": "https://vitafin.io",
+  "published_at": "2026-09-20T01:36:17.847+00:00",
+  "updated_at": "2026-12-05T16:01:16.670239+00:00"
+ },
+ {
+  "slug": "heatdesk-duckdns",
+  "title": "HeatDesk — Out of Hours Call Agent",
+  "short_description": "AI-powered out of hours call agent for heating and plumbing trades.",
+  "live_url": "https://heatdesk.duckdns.org",
+  "published_at": "2026-08-05T01:22:20.2+00:00",
+  "updated_at": "2026-12-05T16:01:16.274598+00:00"
+ },
+ {
+  "slug": "clarix",
+  "title": "Clarix – AI for Legal Clarity",
+  "short_description": "Analyze legal documents with AI to identify risks and get actionable insights.",
+  "live_url": "https://Clarix.co.in",
+  "published_at": "2026-07-05T12:38:52.659+00:00",
+  "updated_at": "2026-12-05T16:01:15.853689+00:00"
+ },
+ {
+  "slug": "finxacademy",
+  "title": "Financial Modeling Courses & Excel Practice | FinX Academy",
+  "short_description": "Financial modeling lessons and hands-on Excel exercises with automated checks, plus a 10-minute modeling test.",
+  "live_url": "https://www.finxacademy.org",
+  "published_at": "2026-09-16T03:09:25.286+00:00",
+  "updated_at": "2026-12-05T16:01:15.425509+00:00"
+ },
+ {
+  "slug": "mixtura-monster",
+  "title": "AI music creation: lyrics, Suno audio and WAV | Mixtura",
+  "short_description": "Create AI lyrics and a Style prompt, generate Suno audio, and download original WAV or MP3 files.",
+  "live_url": "https://mixtura.monster/en",
+  "published_at": "2026-10-22T20:20:14.217+00:00",
+  "updated_at": "2026-12-05T16:01:15.009764+00:00"
+ },
+ {
+  "slug": "poseberry",
+  "title": "poseberry",
+  "short_description": "Create AI influencers and UGC-style photos and videos for ads, social, and brand campaigns.",
+  "live_url": "https://poseberry.com",
+  "published_at": "2026-07-14T19:37:56.8+00:00",
+  "updated_at": "2026-12-05T16:01:14.600636+00:00"
+ },
+ {
+  "slug": "calledit2-lovable",
+  "title": "CalledIt — call the score, win the league",
+  "short_description": "Predict the scores in any sport and settle it with your friends in private leagues.",
+  "live_url": "https://calledit2.lovable.app/",
+  "published_at": "2026-10-22T19:20:37.09+00:00",
+  "updated_at": "2026-12-05T16:01:14.185583+00:00"
+ },
+ {
   "slug": "zyva",
   "title": "ZYVA — AI-powered IDE in the cloud and on your desktop",
   "short_description": "AI-powered IDE running in browser or desktop with live code editor and design tools.",

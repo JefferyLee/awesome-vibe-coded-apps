@@ -1,5 +1,154 @@
 [
  {
+  "slug": "calculatinggrades-com",
+  "title": "Grade Calculator – Calculate Your Grade & Final Score",
+  "short_description": "Calculates a class grade, letter grade, and what you need on a final from percents, points, or letters, with or without weights.",
+  "short_description_zh": "根据百分比、分数或字母等级计算课程成绩、字母等级及期末所需分数，可选是否加权。",
+  "live_url": "https://calculatinggrades.com/",
+  "primary_category": "education",
+  "tag_slugs": [
+   "education",
+   "calculator",
+   "productivity"
+  ],
+  "detected_stack": [
+   "Cloudflare"
+  ],
+  "is_featured": false,
+  "github_stars": null,
+  "recent_try_count": 0,
+  "published_at": "2026-12-05T15:55:58.96+00:00",
+  "live_check_status": "live"
+ },
+ {
+  "slug": "stillsafe-galgrodetzki-workers-dev",
+  "title": "StillSafe",
+  "short_description": "Scans the public page of a site you own for security headers, source maps, and strings that look like secret keys.",
+  "short_description_zh": "扫描你自有网站公开页面的安全响应头、source map 和疑似密钥字符串。",
+  "live_url": "https://stillsafe.galgrodetzki.workers.dev/",
+  "primary_category": "developer_tools",
+  "tag_slugs": [
+   "developer-tool",
+   "security",
+   "data"
+  ],
+  "detected_stack": [
+   "Cloudflare"
+  ],
+  "is_featured": false,
+  "github_stars": null,
+  "recent_try_count": 0,
+  "published_at": "2026-12-05T15:39:06.817+00:00",
+  "live_check_status": "live"
+ },
+ {
+  "slug": "apexdrawn-net",
+  "title": "Apex Drawn — Draw Your Own Track & Race in 3D",
+  "short_description": "Draw a race track, test its corners, then race six AI drivers or invite friends to a private room.",
+  "short_description_zh": "绘制赛道、测试每个弯道，并与六名AI车手或好友私人房间比赛。",
+  "live_url": "https://apexdrawn.net/",
+  "primary_category": "games_play",
+  "tag_slugs": [
+   "fun",
+   "3d",
+   "game",
+   "social",
+   "arcade"
+  ],
+  "detected_stack": [
+   "Cloudflare"
+  ],
+  "is_featured": false,
+  "github_stars": null,
+  "recent_try_count": 0,
+  "published_at": "2026-12-05T14:47:34.748+00:00",
+  "live_check_status": "live"
+ },
+ {
+  "slug": "translateimages-net",
+  "title": "AI Image Translator – Translate Images Online | TranslateImages",
+  "short_description": "Translate text inside photos, screenshots, menus and product images into 132 languages while keeping the original layout.",
+  "short_description_zh": "在照片、截图、菜单和商品图中翻译文字，支持132种语言并保留原有排版。",
+  "live_url": "https://translateimages.net/",
+  "primary_category": "creative_tools",
+  "tag_slugs": [
+   "translation",
+   "photo",
+   "productivity"
+  ],
+  "detected_stack": [
+   "Cloudflare"
+  ],
+  "is_featured": false,
+  "github_stars": null,
+  "recent_try_count": 0,
+  "published_at": "2026-12-05T13:59:03.328+00:00",
+  "live_check_status": "live"
+ },
+ {
+  "slug": "imagetexteraser-com",
+  "title": "Remove Text from Image Online | Image Text Eraser",
+  "short_description": "Remove text from images, photos and screenshots with AI, keeping chosen labels, in batches of up to 10.",
+  "short_description_zh": "使用 AI 去除图片、照片和截图中的文字，可保留指定标签，一次最多批量处理 10 张。",
+  "live_url": "https://imagetexteraser.com/",
+  "primary_category": "creative_tools",
+  "tag_slugs": [
+   "photo",
+   "text-removal",
+   "design"
+  ],
+  "detected_stack": [
+   "Cloudflare"
+  ],
+  "is_featured": false,
+  "github_stars": null,
+  "recent_try_count": 0,
+  "published_at": "2026-12-05T13:58:56.261+00:00",
+  "live_check_status": "live"
+ },
+ {
+  "slug": "mazelingo-co",
+  "title": "日本語と英語を混ぜて読む無料英語学習ツール｜Mazelingo",
+  "short_description": "Paste Japanese text and read it with some sentences converted to English, adjusting the English ratio as you go.",
+  "short_description_zh": "粘贴日文文章，部分句子会转为英文，可边读边调整英文比例。",
+  "live_url": "https://mazelingo.co/",
+  "primary_category": "education",
+  "tag_slugs": [
+   "language-learning",
+   "education",
+   "japanese"
+  ],
+  "detected_stack": [
+   "Cloudflare"
+  ],
+  "is_featured": false,
+  "github_stars": null,
+  "recent_try_count": 0,
+  "published_at": "2026-12-05T13:41:08.431+00:00",
+  "live_check_status": "live"
+ },
+ {
+  "slug": "voicegenio-com",
+  "title": "AI Voice Generator for Hindi & Indian Languages | VoiceGenio",
+  "short_description": "Converts text to speech in Hindi, English, Tamil, Marathi and 6 more languages, with 465 voices.",
+  "short_description_zh": "将文本转换为印地语、英语、泰米尔语、马拉地语等10种语言的语音，共465种声音。",
+  "live_url": "https://voicegenio.com/",
+  "primary_category": "creative_tools",
+  "tag_slugs": [
+   "voice",
+   "marketing",
+   "video"
+  ],
+  "detected_stack": [
+   "Cloudflare"
+  ],
+  "is_featured": false,
+  "github_stars": null,
+  "recent_try_count": 0,
+  "published_at": "2026-12-05T12:52:12.152+00:00",
+  "live_check_status": "live"
+ },
+ {
   "slug": "webtoappkit-com",
   "title": "Website to App Converter for Mobile & Desktop | WebToApp",
   "short_description": "Converts a website, HTML or ZIP into an Android APK, iOS Web Clip or desktop app with a custom icon.",
@@ -560,7 +709,7 @@
   ],
   "is_featured": false,
   "github_stars": 33,
-  "recent_try_count": 0,
+  "recent_try_count": 1,
   "published_at": "2026-12-04T23:52:31.715+00:00",
   "live_check_status": "live"
  },
@@ -3423,7 +3572,7 @@
   ],
   "is_featured": false,
   "github_stars": null,
-  "recent_try_count": 4,
+  "recent_try_count": 7,
   "published_at": "2026-12-04T21:52:47.433+00:00",
   "live_check_status": "live"
  },
@@ -4175,7 +4324,7 @@
   ],
   "is_featured": false,
   "github_stars": null,
-  "recent_try_count": 0,
+  "recent_try_count": 1,
   "published_at": "2026-12-04T21:18:44.51+00:00",
   "live_check_status": "live"
  },
@@ -4454,7 +4603,7 @@
   ],
   "is_featured": false,
   "github_stars": null,
-  "recent_try_count": 0,
+  "recent_try_count": 1,
   "published_at": "2026-12-04T21:15:22.299+00:00",
   "live_check_status": "live"
  },
@@ -12935,7 +13084,7 @@
    "GitHub Pages"
   ],
   "is_featured": false,
-  "github_stars": null,
+  "github_stars": 1,
   "recent_try_count": 0,
   "published_at": "2026-12-01T19:34:10.548+00:00",
   "live_check_status": "live"
@@ -12952,7 +13101,7 @@
    "GitHub Pages"
   ],
   "is_featured": false,
-  "github_stars": null,
+  "github_stars": 0,
   "recent_try_count": 0,
   "published_at": "2026-12-01T19:34:01.367+00:00",
   "live_check_status": "live"
@@ -14019,7 +14168,7 @@
    "GitHub Pages"
   ],
   "is_featured": false,
-  "github_stars": null,
+  "github_stars": 670,
   "recent_try_count": 0,
   "published_at": "2026-12-01T19:13:02.646+00:00",
   "live_check_status": "live"
@@ -14437,7 +14586,7 @@
    "GitHub Pages"
   ],
   "is_featured": false,
-  "github_stars": null,
+  "github_stars": 0,
   "recent_try_count": 0,
   "published_at": "2026-12-01T01:05:14.364+00:00",
   "live_check_status": "live"
@@ -14971,7 +15120,7 @@
   "github_stars": null,
   "recent_try_count": 0,
   "published_at": "2026-11-30T20:46:59.453+00:00",
-  "live_check_status": "at_risk"
+  "live_check_status": "unavailable"
  },
  {
   "slug": "eazyutils",
@@ -15820,7 +15969,7 @@
   "github_stars": null,
   "recent_try_count": 0,
   "published_at": "2026-11-30T20:15:38.793+00:00",
-  "live_check_status": "live"
+  "live_check_status": "at_risk"
  },
  {
   "slug": "winterforecast2027-netlify",
@@ -17049,7 +17198,7 @@
   ],
   "is_featured": false,
   "github_stars": null,
-  "recent_try_count": 0,
+  "recent_try_count": 1,
   "published_at": "2026-11-30T19:18:25.188+00:00",
   "live_check_status": "live"
  },
@@ -17891,7 +18040,7 @@
    "GitHub Pages"
   ],
   "is_featured": false,
-  "github_stars": null,
+  "github_stars": 0,
   "recent_try_count": 0,
   "published_at": "2026-11-30T01:02:48.228+00:00",
   "live_check_status": "live"
@@ -17918,11 +18067,12 @@
   "slug": "lettersmash",
   "title": "Letter Smash: free word game. Spell, steal and smash words",
   "short_description": "Play a free word game against the computer or a friend, or take on today's Daily Challenge.",
-  "short_description_zh": "免费文字游戏：与电脑或朋友对战，或挑战每日挑战。",
+  "short_description_zh": "免费单词游戏，可与电脑或好友对战，也可挑战今日每日挑战。",
   "live_url": "https://lettersmash.app",
   "primary_category": "games_play",
   "tag_slugs": [
    "puzzle",
+   "fun",
    "word-game",
    "game",
    "social"
@@ -18284,7 +18434,7 @@
    "GitHub Pages"
   ],
   "is_featured": false,
-  "github_stars": null,
+  "github_stars": 13,
   "recent_try_count": 0,
   "published_at": "2026-11-29T22:13:43+00:00",
   "live_check_status": "live"
@@ -21223,7 +21373,7 @@
    "GitHub Pages"
   ],
   "is_featured": false,
-  "github_stars": null,
+  "github_stars": 2,
   "recent_try_count": 0,
   "published_at": "2026-11-29T20:05:11.681+00:00",
   "live_check_status": "live"
@@ -22088,7 +22238,7 @@
    "C"
   ],
   "is_featured": false,
-  "github_stars": 14,
+  "github_stars": 1,
   "recent_try_count": 0,
   "published_at": "2026-11-29T19:16:56.098+00:00",
   "live_check_status": "live"
@@ -23999,7 +24149,7 @@
    "GitHub Pages"
   ],
   "is_featured": false,
-  "github_stars": null,
+  "github_stars": 0,
   "recent_try_count": 0,
   "published_at": "2026-11-27T20:39:06.028+00:00",
   "live_check_status": "live"
@@ -25151,8 +25301,8 @@
  {
   "slug": "agentreel",
   "title": "AgentReel: AI coding agent governance and runtime defense",
-  "short_description": "Tracks, flags and reviews what Claude Code and Cursor agents do across a team, plus an early-access SDK against agent abuse.",
-  "short_description_zh": "追踪、标记并审查团队中 Claude Code 和 Cursor 智能体的操作，另有针对智能体滥用的早期访问 SDK。",
+  "short_description": "Tracks, flags and reviews what Claude Code and Cursor agents do across a team.",
+  "short_description_zh": "追踪、标记并审查团队中 Claude Code 和 Cursor 智能体的操作。",
   "live_url": "https://agentreel.dev",
   "primary_category": "ai_agents",
   "tag_slugs": [
@@ -27663,7 +27813,7 @@
   ],
   "is_featured": false,
   "github_stars": null,
-  "recent_try_count": 0,
+  "recent_try_count": 1,
   "published_at": "2026-11-26T19:47:13.737+00:00",
   "live_check_status": "live"
  },
@@ -31876,7 +32026,7 @@
   "github_stars": null,
   "recent_try_count": 0,
   "published_at": "2026-11-25T20:25:01.247+00:00",
-  "live_check_status": "at_risk"
+  "live_check_status": "unavailable"
  },
  {
   "slug": "varta-hrok-bot",
@@ -32036,7 +32186,7 @@
   ],
   "is_featured": false,
   "github_stars": null,
-  "recent_try_count": 0,
+  "recent_try_count": 1,
   "published_at": "2026-11-25T20:22:38.949+00:00",
   "live_check_status": "live"
  },
@@ -32702,7 +32852,7 @@
   ],
   "is_featured": false,
   "github_stars": null,
-  "recent_try_count": 1,
+  "recent_try_count": 2,
   "published_at": "2026-11-25T19:57:43.066+00:00",
   "live_check_status": "live"
  },
@@ -35138,7 +35288,7 @@
   "github_stars": null,
   "recent_try_count": 0,
   "published_at": "2026-11-25T01:59:15.797+00:00",
-  "live_check_status": "live"
+  "live_check_status": "at_risk"
  },
  {
   "slug": "thewebtools-vercel",
@@ -36146,7 +36296,7 @@
   "github_stars": null,
   "recent_try_count": 0,
   "published_at": "2026-11-25T01:12:44.417+00:00",
-  "live_check_status": "at_risk"
+  "live_check_status": "unavailable"
  },
  {
   "slug": "capleak-vercel",
@@ -36856,7 +37006,7 @@
   "github_stars": null,
   "recent_try_count": 0,
   "published_at": "2026-11-25T00:50:39.464+00:00",
-  "live_check_status": "at_risk"
+  "live_check_status": "unavailable"
  },
  {
   "slug": "tapforher",
@@ -36873,7 +37023,7 @@
   "github_stars": null,
   "recent_try_count": 0,
   "published_at": "2026-11-25T00:50:17.6+00:00",
-  "live_check_status": "at_risk"
+  "live_check_status": "unavailable"
  },
  {
   "slug": "underheard",
@@ -37661,7 +37811,7 @@
   ],
   "is_featured": false,
   "github_stars": null,
-  "recent_try_count": 0,
+  "recent_try_count": 1,
   "published_at": "2026-11-25T00:10:07.656+00:00",
   "live_check_status": "live"
  },
@@ -42985,7 +43135,7 @@
   "github_stars": null,
   "recent_try_count": 0,
   "published_at": "2026-11-24T19:28:15.174+00:00",
-  "live_check_status": "at_risk"
+  "live_check_status": "unavailable"
  },
  {
   "slug": "qsmp",
@@ -43969,7 +44119,7 @@
   ],
   "is_featured": false,
   "github_stars": null,
-  "recent_try_count": 0,
+  "recent_try_count": 1,
   "published_at": "2026-11-23T19:56:48.122+00:00",
   "live_check_status": "live"
  },
@@ -45567,7 +45717,7 @@
    "GitHub Pages"
   ],
   "is_featured": false,
-  "github_stars": null,
+  "github_stars": 184,
   "recent_try_count": 0,
   "published_at": "2026-11-23T19:22:48.288+00:00",
   "live_check_status": "live"
@@ -47822,7 +47972,7 @@
   "github_stars": null,
   "recent_try_count": 0,
   "published_at": "2026-11-22T19:34:23.978+00:00",
-  "live_check_status": "at_risk"
+  "live_check_status": "unavailable"
  },
  {
   "slug": "cute-fudge-fc4a08-netlify",
@@ -48523,7 +48673,7 @@
   ],
   "is_featured": false,
   "github_stars": 11,
-  "recent_try_count": 0,
+  "recent_try_count": 1,
   "published_at": "2026-11-22T08:02:15.009+00:00",
   "live_check_status": "live"
  },
@@ -50578,7 +50728,7 @@
   ],
   "is_featured": false,
   "github_stars": null,
-  "recent_try_count": 44,
+  "recent_try_count": 47,
   "published_at": "2026-11-21T19:13:23.282+00:00",
   "live_check_status": "live"
  },
@@ -54275,7 +54425,7 @@
    "Perl"
   ],
   "is_featured": false,
-  "github_stars": 4,
+  "github_stars": 19,
   "recent_try_count": 0,
   "published_at": "2026-11-20T01:03:55.226+00:00",
   "live_check_status": "live"
@@ -54764,7 +54914,7 @@
   "github_stars": null,
   "recent_try_count": 0,
   "published_at": "2026-11-19T20:26:07.664+00:00",
-  "live_check_status": "live"
+  "live_check_status": "at_risk"
  },
  {
   "slug": "seeqer",
@@ -55076,8 +55226,8 @@
  {
   "slug": "dabaiketang",
   "title": "币圈数据中心：AHR999、恐惧贪婪指数、爆仓与资金费率 | 大白课堂",
-  "short_description": "Live crypto market dashboard showing BTC/ETH spot ETF flows, stablecoin issuance, token unlocks, AHR999 and Fear & Greed index.",
-  "short_description_zh": "实时加密市场看板，展示BTC/ETH现货ETF资金流、稳定币发行、代币解锁、AHR999与恐惧贪婪指数。",
+  "short_description": "View a live crypto dashboard of BTC/ETH spot ETF flows, stablecoin issuance, token unlocks, AHR999 and Fear & Greed index.",
+  "short_description_zh": "实时加密货币市场面板，查看BTC/ETH现货ETF资金流、稳定币发行、代币解锁、AHR999与恐惧贪婪指数",
   "live_url": "https://dabaiketang.com/markets/",
   "primary_category": "finance_business",
   "tag_slugs": [
@@ -57184,7 +57334,7 @@
   ],
   "is_featured": false,
   "github_stars": null,
-  "recent_try_count": 1,
+  "recent_try_count": 2,
   "published_at": "2026-11-19T19:18:53.709+00:00",
   "live_check_status": "live"
  },
@@ -59571,7 +59721,7 @@
   ],
   "is_featured": false,
   "github_stars": 11,
-  "recent_try_count": 0,
+  "recent_try_count": 1,
   "published_at": "2026-11-18T21:00:32.297+00:00",
   "live_check_status": "live"
  },
@@ -60020,7 +60170,7 @@
   "github_stars": null,
   "recent_try_count": 0,
   "published_at": "2026-11-18T20:28:51.863+00:00",
-  "live_check_status": "at_risk"
+  "live_check_status": "unavailable"
  },
  {
   "slug": "fullcourtpress1-netlify",
@@ -60656,7 +60806,7 @@
   "github_stars": null,
   "recent_try_count": 0,
   "published_at": "2026-11-18T20:19:52.269+00:00",
-  "live_check_status": "at_risk"
+  "live_check_status": "unavailable"
  },
  {
   "slug": "horahflow",
@@ -61239,7 +61389,7 @@
   "github_stars": null,
   "recent_try_count": 0,
   "published_at": "2026-11-18T19:55:12.839+00:00",
-  "live_check_status": "at_risk"
+  "live_check_status": "unavailable"
  },
  {
   "slug": "humanincircuit",
@@ -62663,7 +62813,7 @@
   "github_stars": null,
   "recent_try_count": 0,
   "published_at": "2026-11-17T22:15:20.923+00:00",
-  "live_check_status": "live"
+  "live_check_status": "at_risk"
  },
  {
   "slug": "heir-si",
@@ -73547,7 +73697,7 @@
   ],
   "is_featured": false,
   "github_stars": null,
-  "recent_try_count": 0,
+  "recent_try_count": 1,
   "published_at": "2026-11-15T19:09:11.853+00:00",
   "live_check_status": "live"
  },
@@ -76653,7 +76803,7 @@
    "GitHub Pages"
   ],
   "is_featured": false,
-  "github_stars": null,
+  "github_stars": 593,
   "recent_try_count": 0,
   "published_at": "2026-11-14T01:02:58.145+00:00",
   "live_check_status": "live"
@@ -76670,7 +76820,7 @@
    "GitHub Pages"
   ],
   "is_featured": false,
-  "github_stars": null,
+  "github_stars": 581,
   "recent_try_count": 0,
   "published_at": "2026-11-14T01:02:50.595+00:00",
   "live_check_status": "live"
@@ -78696,7 +78846,7 @@
   ],
   "is_featured": false,
   "github_stars": null,
-  "recent_try_count": 0,
+  "recent_try_count": 1,
   "published_at": "2026-11-13T19:35:05.495+00:00",
   "live_check_status": "live"
  },
@@ -80101,7 +80251,7 @@
    "GitHub Pages"
   ],
   "is_featured": false,
-  "github_stars": null,
+  "github_stars": 2,
   "recent_try_count": 0,
   "published_at": "2026-11-13T01:06:10.963+00:00",
   "live_check_status": "live"
@@ -82608,7 +82758,7 @@
   "github_stars": null,
   "recent_try_count": 0,
   "published_at": "2026-11-12T19:40:31.82+00:00",
-  "live_check_status": "live"
+  "live_check_status": "at_risk"
  },
  {
   "slug": "jazzy-phoenix-e84d59-netlify",
@@ -83912,7 +84062,7 @@
   ],
   "is_featured": true,
   "github_stars": 48,
-  "recent_try_count": 2,
+  "recent_try_count": 5,
   "published_at": "2026-11-12T01:06:53.269+00:00",
   "live_check_status": "live"
  },
@@ -84305,7 +84455,7 @@
   "github_stars": null,
   "recent_try_count": 0,
   "published_at": "2026-11-11T22:44:24.818+00:00",
-  "live_check_status": "at_risk"
+  "live_check_status": "unavailable"
  },
  {
   "slug": "xgifdownloader",
@@ -84946,7 +85096,7 @@
   "github_stars": null,
   "recent_try_count": 0,
   "published_at": "2026-11-11T22:18:08.051+00:00",
-  "live_check_status": "at_risk"
+  "live_check_status": "unavailable"
  },
  {
   "slug": "designdribbl-n7lo-vercel",
@@ -89456,7 +89606,7 @@
   "github_stars": null,
   "recent_try_count": 1,
   "published_at": "2026-11-11T19:12:24.39+00:00",
-  "live_check_status": "at_risk"
+  "live_check_status": "unavailable"
  },
  {
   "slug": "spacefast",
@@ -90236,7 +90386,7 @@
    "Kotlin"
   ],
   "is_featured": false,
-  "github_stars": 160,
+  "github_stars": 12283,
   "recent_try_count": 0,
   "published_at": "2026-11-11T01:03:54.887+00:00",
   "live_check_status": "live"
@@ -91635,7 +91785,7 @@
   ],
   "is_featured": false,
   "github_stars": null,
-  "recent_try_count": 19,
+  "recent_try_count": 20,
   "published_at": "2026-11-10T21:06:06.228+00:00",
   "live_check_status": "live"
  },
@@ -92566,7 +92716,7 @@
   "detected_stack": null,
   "is_featured": false,
   "github_stars": null,
-  "recent_try_count": 144,
+  "recent_try_count": 151,
   "published_at": "2026-11-10T20:21:51.814+00:00",
   "live_check_status": "live"
  },
@@ -93280,7 +93430,7 @@
   "detected_stack": null,
   "is_featured": false,
   "github_stars": null,
-  "recent_try_count": 5,
+  "recent_try_count": 6,
   "published_at": "2026-11-10T20:07:24.521+00:00",
   "live_check_status": "live"
  },
@@ -93759,7 +93909,7 @@
   "github_stars": null,
   "recent_try_count": 0,
   "published_at": "2026-11-10T19:57:48.284+00:00",
-  "live_check_status": "at_risk"
+  "live_check_status": "unavailable"
  },
  {
   "slug": "scenecue-ashen-vercel",
@@ -93898,7 +94048,7 @@
   "detected_stack": null,
   "is_featured": false,
   "github_stars": null,
-  "recent_try_count": 1,
+  "recent_try_count": 2,
   "published_at": "2026-11-10T19:56:53.995+00:00",
   "live_check_status": "live"
  },
@@ -94397,7 +94547,7 @@
   "github_stars": null,
   "recent_try_count": 0,
   "published_at": "2026-11-10T19:31:25.718+00:00",
-  "live_check_status": "at_risk"
+  "live_check_status": "unavailable"
  },
  {
   "slug": "fit-cv",
@@ -96572,7 +96722,7 @@
   ],
   "is_featured": false,
   "github_stars": 98,
-  "recent_try_count": 9,
+  "recent_try_count": 10,
   "published_at": "2026-11-09T21:29:32.705+00:00",
   "live_check_status": "live"
  },
@@ -97517,7 +97667,7 @@
   "github_stars": null,
   "recent_try_count": 0,
   "published_at": "2026-11-09T20:56:18.101+00:00",
-  "live_check_status": "at_risk"
+  "live_check_status": "unavailable"
  },
  {
   "slug": "saytrim",
@@ -99704,7 +99854,7 @@
   "github_stars": null,
   "recent_try_count": 0,
   "published_at": "2026-11-09T19:40:30.065+00:00",
-  "live_check_status": "at_risk"
+  "live_check_status": "unavailable"
  },
  {
   "slug": "postergrammar",
@@ -100092,7 +100242,7 @@
   "github_stars": null,
   "recent_try_count": 0,
   "published_at": "2026-11-09T19:34:46.97+00:00",
-  "live_check_status": "at_risk"
+  "live_check_status": "unavailable"
  },
  {
   "slug": "case040-pages",
@@ -100126,7 +100276,7 @@
   "github_stars": null,
   "recent_try_count": 0,
   "published_at": "2026-11-09T19:13:44.211+00:00",
-  "live_check_status": "at_risk"
+  "live_check_status": "unavailable"
  },
  {
   "slug": "sid-studio-64-vercel",
@@ -102930,7 +103080,7 @@
   ],
   "is_featured": false,
   "github_stars": null,
-  "recent_try_count": 0,
+  "recent_try_count": 1,
   "published_at": "2026-11-08T20:29:35.556+00:00",
   "live_check_status": "live"
  },
@@ -105710,7 +105860,7 @@
    "Python"
   ],
   "is_featured": false,
-  "github_stars": 699,
+  "github_stars": 15,
   "recent_try_count": 0,
   "published_at": "2026-11-07T19:57:20.225+00:00",
   "live_check_status": "live"
@@ -109221,7 +109371,7 @@
   "github_stars": null,
   "recent_try_count": 0,
   "published_at": "2026-11-06T19:55:00.037+00:00",
-  "live_check_status": "at_risk"
+  "live_check_status": "unavailable"
  },
  {
   "slug": "zelsis",
@@ -110807,7 +110957,7 @@
    "GitHub Pages"
   ],
   "is_featured": false,
-  "github_stars": null,
+  "github_stars": 0,
   "recent_try_count": 0,
   "published_at": "2026-11-06T19:05:56.995+00:00",
   "live_check_status": "live"
@@ -112298,7 +112448,7 @@
   ],
   "is_featured": false,
   "github_stars": null,
-  "recent_try_count": 0,
+  "recent_try_count": 1,
   "published_at": "2026-11-05T21:44:55.144+00:00",
   "live_check_status": "live"
  },
@@ -113248,7 +113398,7 @@
   ],
   "is_featured": false,
   "github_stars": null,
-  "recent_try_count": 0,
+  "recent_try_count": 1,
   "published_at": "2026-11-05T20:49:51.308+00:00",
   "live_check_status": "live"
  },
@@ -115476,7 +115626,7 @@
   ],
   "is_featured": false,
   "github_stars": null,
-  "recent_try_count": 0,
+  "recent_try_count": 1,
   "published_at": "2026-11-05T19:16:25.93+00:00",
   "live_check_status": "live"
  },
@@ -116908,7 +117058,7 @@
   ],
   "is_featured": false,
   "github_stars": null,
-  "recent_try_count": 1,
+  "recent_try_count": 2,
   "published_at": "2026-11-04T20:20:14.154+00:00",
   "live_check_status": "live"
  },
@@ -120968,7 +121118,7 @@
   "github_stars": null,
   "recent_try_count": 0,
   "published_at": "2026-11-03T21:08:07.567+00:00",
-  "live_check_status": "at_risk"
+  "live_check_status": "unavailable"
  },
  {
   "slug": "popscout",
@@ -121526,7 +121676,7 @@
   "github_stars": null,
   "recent_try_count": 0,
   "published_at": "2026-11-03T20:39:30.739+00:00",
-  "live_check_status": "at_risk"
+  "live_check_status": "unavailable"
  },
  {
   "slug": "candle-compass-market-signals-lovable",
@@ -121920,7 +122070,7 @@
   "github_stars": null,
   "recent_try_count": 0,
   "published_at": "2026-11-03T20:14:10.788+00:00",
-  "live_check_status": "at_risk"
+  "live_check_status": "unavailable"
  },
  {
   "slug": "acleanslate",
@@ -122520,7 +122670,7 @@
   "github_stars": null,
   "recent_try_count": 0,
   "published_at": "2026-11-03T20:05:48.451+00:00",
-  "live_check_status": "at_risk"
+  "live_check_status": "unavailable"
  },
  {
   "slug": "askmychatty",
@@ -123702,7 +123852,7 @@
   ],
   "is_featured": false,
   "github_stars": null,
-  "recent_try_count": 0,
+  "recent_try_count": 1,
   "published_at": "2026-11-03T19:10:25.669+00:00",
   "live_check_status": "live"
  },
@@ -125445,7 +125595,7 @@
   "github_stars": null,
   "recent_try_count": 0,
   "published_at": "2026-11-02T21:24:03.734+00:00",
-  "live_check_status": "at_risk"
+  "live_check_status": "unavailable"
  },
  {
   "slug": "wiztradex",
@@ -127958,7 +128108,7 @@
   "github_stars": null,
   "recent_try_count": 0,
   "published_at": "2026-11-02T19:45:18.146+00:00",
-  "live_check_status": "at_risk"
+  "live_check_status": "unavailable"
  },
  {
   "slug": "mindmademany",
@@ -129756,7 +129906,7 @@
   "github_stars": 1,
   "recent_try_count": 0,
   "published_at": "2026-11-02T01:04:03.592+00:00",
-  "live_check_status": "at_risk"
+  "live_check_status": "unavailable"
  },
  {
   "slug": "kilasec",
@@ -129847,7 +129997,7 @@
    "Next.js"
   ],
   "is_featured": false,
-  "github_stars": 307,
+  "github_stars": 317,
   "recent_try_count": 0,
   "published_at": "2026-11-02T01:02:50.769+00:00",
   "live_check_status": "live"
@@ -132099,7 +132249,7 @@
   "github_stars": null,
   "recent_try_count": 0,
   "published_at": "2026-11-01T22:47:31.949+00:00",
-  "live_check_status": "at_risk"
+  "live_check_status": "unavailable"
  },
  {
   "slug": "ranktoolsmd",
@@ -132896,7 +133046,7 @@
   "github_stars": null,
   "recent_try_count": 0,
   "published_at": "2026-11-01T22:17:33.751+00:00",
-  "live_check_status": "at_risk"
+  "live_check_status": "unavailable"
  },
  {
   "slug": "soldy",
@@ -134312,7 +134462,7 @@
   "github_stars": null,
   "recent_try_count": 0,
   "published_at": "2026-11-01T21:23:50.498+00:00",
-  "live_check_status": "at_risk"
+  "live_check_status": "unavailable"
  },
  {
   "slug": "designkoro-vercel",
@@ -137116,7 +137266,9 @@
   "live_url": "https://Dotpros.com",
   "primary_category": "developer_tools",
   "tag_slugs": null,
-  "detected_stack": null,
+  "detected_stack": [
+   "Bootstrap"
+  ],
   "is_featured": false,
   "github_stars": null,
   "recent_try_count": 0,
@@ -137486,7 +137638,7 @@
   ],
   "is_featured": false,
   "github_stars": null,
-  "recent_try_count": 0,
+  "recent_try_count": 2,
   "published_at": "2026-11-01T19:17:50.03+00:00",
   "live_check_status": "live"
  },
@@ -138069,7 +138221,7 @@
   ],
   "is_featured": false,
   "github_stars": null,
-  "recent_try_count": 5,
+  "recent_try_count": 6,
   "published_at": "2026-11-01T19:09:58.228+00:00",
   "live_check_status": "live"
  },
@@ -139718,7 +139870,7 @@
   "github_stars": null,
   "recent_try_count": 0,
   "published_at": "2026-10-31T19:50:52.497+00:00",
-  "live_check_status": "at_risk"
+  "live_check_status": "unavailable"
  },
  {
   "slug": "listoptix",
@@ -140520,7 +140672,7 @@
   "slug": "jointter",
   "title": "Jointter #61 — October 31, 2026",
   "short_description": "Solve a daily word puzzle by finding two hidden 7-letter words from letter-cost clues shown as dots and lines.",
-  "short_description_zh": "每日单词谜题：根据以点和线表示的字母成本线索，找出两个隐藏的7个字母单词。",
+  "short_description_zh": "每日单词谜题：根据以点和线表示的字母成本线索，找出两个隐藏的7字母单词。",
   "live_url": "https://www.jointter.com/",
   "primary_category": "games_play",
   "tag_slugs": [
@@ -145206,7 +145358,7 @@
   "github_stars": null,
   "recent_try_count": 0,
   "published_at": "2026-10-29T19:56:03.112+00:00",
-  "live_check_status": "at_risk"
+  "live_check_status": "unavailable"
  },
  {
   "slug": "station-light-rail-sound-wudijimao-chatgpt-site",
@@ -147393,7 +147545,7 @@
    "GitHub Pages"
   ],
   "is_featured": false,
-  "github_stars": null,
+  "github_stars": 0,
   "recent_try_count": 0,
   "published_at": "2026-10-29T01:08:28.541+00:00",
   "live_check_status": "live"
@@ -149053,7 +149205,7 @@
   "github_stars": null,
   "recent_try_count": 0,
   "published_at": "2026-10-28T20:36:12.386+00:00",
-  "live_check_status": "at_risk"
+  "live_check_status": "unavailable"
  },
  {
   "slug": "vibeappwatchdog",
@@ -149452,7 +149604,7 @@
   "github_stars": null,
   "recent_try_count": 0,
   "published_at": "2026-10-28T20:10:37.466+00:00",
-  "live_check_status": "at_risk"
+  "live_check_status": "unavailable"
  },
  {
   "slug": "giotto",
@@ -149755,7 +149907,7 @@
   "github_stars": null,
   "recent_try_count": 0,
   "published_at": "2026-10-28T20:06:28.768+00:00",
-  "live_check_status": "at_risk"
+  "live_check_status": "unavailable"
  },
  {
   "slug": "staging-vandostore",
@@ -149773,7 +149925,7 @@
   "github_stars": null,
   "recent_try_count": 0,
   "published_at": "2026-10-28T20:06:07.087+00:00",
-  "live_check_status": "at_risk"
+  "live_check_status": "unavailable"
  },
  {
   "slug": "friendly-buttercream-935919-netlify",
@@ -151516,7 +151668,7 @@
    "HTML"
   ],
   "is_featured": false,
-  "github_stars": 177,
+  "github_stars": 3,
   "recent_try_count": 0,
   "published_at": "2026-10-28T19:13:53.062+00:00",
   "live_check_status": "live"
@@ -151958,7 +152110,7 @@
    "GitHub Pages"
   ],
   "is_featured": false,
-  "github_stars": null,
+  "github_stars": 0,
   "recent_try_count": 0,
   "published_at": "2026-10-28T01:17:26.131+00:00",
   "live_check_status": "live"
@@ -152550,7 +152702,7 @@
   "detected_stack": null,
   "is_featured": false,
   "github_stars": null,
-  "recent_try_count": 0,
+  "recent_try_count": 1,
   "published_at": "2026-10-28T01:11:02.588+00:00",
   "live_check_status": "live"
  },
@@ -154049,7 +154201,7 @@
   "github_stars": null,
   "recent_try_count": 0,
   "published_at": "2026-10-27T21:08:16.798+00:00",
-  "live_check_status": "at_risk"
+  "live_check_status": "unavailable"
  },
  {
   "slug": "repoalerts",
@@ -161192,7 +161344,7 @@
   "github_stars": null,
   "recent_try_count": 0,
   "published_at": "2026-10-26T20:17:08.954+00:00",
-  "live_check_status": "at_risk"
+  "live_check_status": "unavailable"
  },
  {
   "slug": "mr-tech-consults1-lovable",
@@ -161373,7 +161525,7 @@
    "JavaScript",
    "HTML"
   ],
-  "is_featured": true,
+  "is_featured": false,
   "github_stars": 2,
   "recent_try_count": 7,
   "published_at": "2026-10-26T20:14:39.45+00:00",
@@ -164021,7 +164173,7 @@
    "GitHub Pages"
   ],
   "is_featured": false,
-  "github_stars": null,
+  "github_stars": 0,
   "recent_try_count": 0,
   "published_at": "2026-10-26T01:06:00.51+00:00",
   "live_check_status": "live"
@@ -164123,7 +164275,7 @@
    "JavaScript"
   ],
   "is_featured": false,
-  "github_stars": 107,
+  "github_stars": 190,
   "recent_try_count": 1,
   "published_at": "2026-10-25T21:02:42.199+00:00",
   "live_check_status": "live"
@@ -164963,7 +165115,7 @@
   "github_stars": null,
   "recent_try_count": 0,
   "published_at": "2026-10-25T20:33:21.193+00:00",
-  "live_check_status": "at_risk"
+  "live_check_status": "unavailable"
  },
  {
   "slug": "paytopin",
@@ -166362,7 +166514,7 @@
   "github_stars": null,
   "recent_try_count": 0,
   "published_at": "2026-10-25T19:46:33.262+00:00",
-  "live_check_status": "at_risk"
+  "live_check_status": "unavailable"
  },
  {
   "slug": "chimpersbinder",
@@ -166554,7 +166706,7 @@
   "github_stars": null,
   "recent_try_count": 0,
   "published_at": "2026-10-25T19:44:55.266+00:00",
-  "live_check_status": "live"
+  "live_check_status": "at_risk"
  },
  {
   "slug": "compass-designcompass",
@@ -176808,29 +176960,6 @@
   "live_check_status": "live"
  },
  {
-  "slug": "mixtura-monster",
-  "title": "AI music creation: lyrics, Suno audio and WAV | Mixtura",
-  "short_description": "Create AI lyrics and a Style prompt, generate Suno audio, and download original WAV or MP3 files.",
-  "short_description_zh": "用 AI 创作歌词和 Style，生成 Suno 音频，并下载原始 WAV 或 MP3 文件。",
-  "live_url": "https://mixtura.monster/en",
-  "primary_category": "creative_tools",
-  "tag_slugs": [
-   "agent",
-   "music",
-   "writing"
-  ],
-  "detected_stack": [
-   "Vercel",
-   "Google Analytics",
-   "Vercel Analytics"
-  ],
-  "is_featured": false,
-  "github_stars": null,
-  "recent_try_count": 1,
-  "published_at": "2026-10-22T20:20:14.217+00:00",
-  "live_check_status": "unavailable"
- },
- {
   "slug": "vibe-check-9000-vercel",
   "title": "VIBE CHECK 9000 — a night in Midtown, 1954",
   "short_description": "A free first-person game in your browser. November 12, 1954: a club on 47th Street, an open Manhattan to walk, drive and ride, and the last uptown train at 12:04.",
@@ -178815,23 +178944,6 @@
   "live_check_status": "live"
  },
  {
-  "slug": "calledit2-lovable",
-  "title": "CalledIt — call the score, win the league",
-  "short_description": "Predict the scores in any sport and settle it with your friends in private leagues.",
-  "short_description_zh": null,
-  "live_url": "https://calledit2.lovable.app/",
-  "primary_category": "games_play",
-  "tag_slugs": null,
-  "detected_stack": [
-   "Lovable"
-  ],
-  "is_featured": false,
-  "github_stars": null,
-  "recent_try_count": 0,
-  "published_at": "2026-10-22T19:20:37.09+00:00",
-  "live_check_status": "unavailable"
- },
- {
   "slug": "alberta-vote-atlas-2026-vercel",
   "title": "Alberta Referendum Atlas | 87 electoral divisions",
   "short_description": "An independent citizen transparency tool for Alberta's 2026 referendum. Explore unofficial results across 87 divisions, make charts, and share findings others can check.",
@@ -180371,7 +180483,7 @@
   ],
   "is_featured": false,
   "github_stars": null,
-  "recent_try_count": 4,
+  "recent_try_count": 5,
   "published_at": "2026-10-21T21:11:53.812+00:00",
   "live_check_status": "live"
  },
@@ -182330,7 +182442,7 @@
    "GitHub Pages"
   ],
   "is_featured": false,
-  "github_stars": null,
+  "github_stars": 27,
   "recent_try_count": 0,
   "published_at": "2026-10-21T19:57:36.6+00:00",
   "live_check_status": "live"
@@ -183807,7 +183919,7 @@
    "GitHub Pages"
   ],
   "is_featured": false,
-  "github_stars": null,
+  "github_stars": 0,
   "recent_try_count": 0,
   "published_at": "2026-10-21T19:13:53.865+00:00",
   "live_check_status": "live"
@@ -185369,7 +185481,7 @@
   ],
   "is_featured": false,
   "github_stars": null,
-  "recent_try_count": 1,
+  "recent_try_count": 2,
   "published_at": "2026-10-20T01:05:34.848+00:00",
   "live_check_status": "live"
  },
@@ -185549,7 +185661,7 @@
   "github_stars": 0,
   "recent_try_count": 0,
   "published_at": "2026-10-20T00:56:29.851+00:00",
-  "live_check_status": "at_risk"
+  "live_check_status": "unavailable"
  },
  {
   "slug": "stillpen-synov8studio",
@@ -185719,7 +185831,7 @@
   ],
   "is_featured": false,
   "github_stars": 2,
-  "recent_try_count": 2,
+  "recent_try_count": 3,
   "published_at": "2026-10-20T00:54:18.529+00:00",
   "live_check_status": "live"
  },
@@ -185871,7 +185983,7 @@
   "github_stars": null,
   "recent_try_count": 0,
   "published_at": "2026-10-20T00:51:53.012+00:00",
-  "live_check_status": "at_risk"
+  "live_check_status": "live"
  },
  {
   "slug": "samogram",
@@ -193398,7 +193510,7 @@
   "detected_stack": null,
   "is_featured": false,
   "github_stars": null,
-  "recent_try_count": 0,
+  "recent_try_count": 1,
   "published_at": "2026-10-18T21:55:55.925+00:00",
   "live_check_status": "live"
  },
@@ -196762,7 +196874,7 @@
   ],
   "is_featured": false,
   "github_stars": null,
-  "recent_try_count": 0,
+  "recent_try_count": 1,
   "published_at": "2026-10-18T19:27:36.427+00:00",
   "live_check_status": "live"
  },
@@ -200621,7 +200733,7 @@
   "github_stars": null,
   "recent_try_count": 0,
   "published_at": "2026-10-17T21:55:03.12+00:00",
-  "live_check_status": "at_risk"
+  "live_check_status": "unavailable"
  },
  {
   "slug": "stackstats",
@@ -202067,7 +202179,7 @@
   "github_stars": null,
   "recent_try_count": 3,
   "published_at": "2026-10-17T20:54:12.039+00:00",
-  "live_check_status": "at_risk"
+  "live_check_status": "unavailable"
  },
  {
   "slug": "shareabl",
@@ -205471,10 +205583,10 @@
  {
   "slug": "carejobs-now",
   "title": "Healthcare jobs for nurses, doctors, CNAs and everyone in care",
-  "short_description": "Filter daily-updated healthcare job listings from hospitals, clinics and home care by job, place, shift and pay.",
-  "short_description_zh": "筛选每日更新的医疗职位，来源包括医院、诊所和居家护理，可按职位、地点、班次和薪资筛选。",
+  "short_description": "Browse daily-updated healthcare job listings from hospitals, clinics and home care, filterable by job, place, shift and pay.",
+  "short_description_zh": "浏览每日更新的医疗岗位招聘信息，涵盖医院、诊所和居家护理，可按职位、地点、班次和薪资筛选。",
   "live_url": "https://carejobs.now/",
-  "primary_category": "other",
+  "primary_category": "utilities",
   "tag_slugs": [
    "job-search",
    "health",
@@ -206186,7 +206298,7 @@
   "github_stars": null,
   "recent_try_count": 0,
   "published_at": "2026-10-17T02:15:31.102+00:00",
-  "live_check_status": "at_risk"
+  "live_check_status": "unavailable"
  },
  {
   "slug": "dettox",
@@ -210292,7 +210404,7 @@
   "github_stars": null,
   "recent_try_count": 0,
   "published_at": "2026-10-16T19:58:43.22+00:00",
-  "live_check_status": "at_risk"
+  "live_check_status": "live"
  },
  {
   "slug": "askpoli-us",
@@ -211011,7 +211123,7 @@
   ],
   "is_featured": false,
   "github_stars": null,
-  "recent_try_count": 0,
+  "recent_try_count": 1,
   "published_at": "2026-10-16T19:40:48.302+00:00",
   "live_check_status": "live"
  },
@@ -213421,7 +213533,7 @@
   "github_stars": null,
   "recent_try_count": 0,
   "published_at": "2026-10-15T21:21:36.531+00:00",
-  "live_check_status": "at_risk"
+  "live_check_status": "unavailable"
  },
  {
   "slug": "lendz-social",
@@ -213772,7 +213884,7 @@
   "github_stars": null,
   "recent_try_count": 0,
   "published_at": "2026-10-15T21:17:52.789+00:00",
-  "live_check_status": "at_risk"
+  "live_check_status": "unavailable"
  },
  {
   "slug": "nolapp-vercel",
@@ -214313,7 +214425,7 @@
   "slug": "imademoneywithai",
   "title": "I Made Money With AI — Real AI business case studies, with receipts",
   "short_description": "Browse verified case studies of people earning money with AI, with revenue evidence, timelines, costs and replication steps.",
-  "short_description_zh": "浏览经过验证的人们用 AI 赚钱案例，包含收入证据、时间线、成本和复制步骤。",
+  "short_description_zh": "浏览经过核实的 AI 赚钱案例，包含收入证据、时间线、成本和复现步骤。",
   "live_url": "https://imademoneywithai.com/",
   "primary_category": "other",
   "tag_slugs": [
@@ -215015,7 +215127,7 @@
   "github_stars": null,
   "recent_try_count": 0,
   "published_at": "2026-10-15T19:20:15.119+00:00",
-  "live_check_status": "at_risk"
+  "live_check_status": "unavailable"
  },
  {
   "slug": "daanmijing-cn",
@@ -218006,7 +218118,7 @@
   "github_stars": null,
   "recent_try_count": 0,
   "published_at": "2026-10-14T19:22:57.308+00:00",
-  "live_check_status": "at_risk"
+  "live_check_status": "unavailable"
  },
  {
   "slug": "aitrainerjobs",
@@ -219537,7 +219649,7 @@
   "github_stars": null,
   "recent_try_count": 0,
   "published_at": "2026-10-13T21:38:07.788+00:00",
-  "live_check_status": "live"
+  "live_check_status": "at_risk"
  },
  {
   "slug": "mywa",
@@ -220455,7 +220567,7 @@
   "github_stars": null,
   "recent_try_count": 0,
   "published_at": "2026-10-13T21:14:28.757+00:00",
-  "live_check_status": "at_risk"
+  "live_check_status": "unavailable"
  },
  {
   "slug": "objify",
@@ -220563,13 +220675,14 @@
  {
   "slug": "vaneform",
   "title": "Website traffic checker · Vaneform",
-  "short_description": "Checks a website's traffic estimates and search visibility, with source, dates and confidence shown for each figure.",
-  "short_description_zh": "查看网站的流量估算和搜索可见度，并显示每项数据的来源、日期和置信度。",
+  "short_description": "Estimates a website's traffic and search visibility, showing the source, dates and confidence for each figure.",
+  "short_description_zh": "估算网站的流量和搜索可见度，并显示每项数据的来源、日期和置信度。",
   "live_url": "https://vaneform.com",
-  "primary_category": "utilities",
+  "primary_category": "productivity",
   "tag_slugs": [
    "analytics",
    "seo",
+   "marketing",
    "data"
   ],
   "detected_stack": [
@@ -221410,7 +221523,7 @@
   "github_stars": null,
   "recent_try_count": 0,
   "published_at": "2026-10-13T01:13:03.149+00:00",
-  "live_check_status": "at_risk"
+  "live_check_status": "unavailable"
  },
  {
   "slug": "gexanalytic-tech",
@@ -221639,12 +221752,13 @@
   "slug": "aitraining-jobs",
   "title": "AI Training Jobs & AI Trainer Jobs: Real Pay, Measured Daily",
   "short_description": "Browse AI trainer job listings from many platforms, with hourly pay shown from live feeds.",
-  "short_description_zh": "浏览来自多个平台的AI训练师职位列表，并查看实时数据显示的每小时薪资。",
+  "short_description_zh": "浏览来自多个平台的 AI 训练师职位列表，并显示实时数据源中的小时薪酬。",
   "live_url": "https://aitraining.jobs/",
-  "primary_category": "other",
+  "primary_category": "productivity",
   "tag_slugs": [
    "job-search",
    "analytics",
+   "search",
    "data"
   ],
   "detected_stack": [
@@ -228366,7 +228480,7 @@
    "GitHub Pages"
   ],
   "is_featured": false,
-  "github_stars": null,
+  "github_stars": 0,
   "recent_try_count": 0,
   "published_at": "2026-10-11T19:12:40.994+00:00",
   "live_check_status": "live"
@@ -229440,7 +229554,7 @@
   "github_stars": null,
   "recent_try_count": 0,
   "published_at": "2026-10-10T21:50:38+00:00",
-  "live_check_status": "at_risk"
+  "live_check_status": "unavailable"
  },
  {
   "slug": "uprankly",
@@ -229575,7 +229689,7 @@
   "github_stars": null,
   "recent_try_count": 0,
   "published_at": "2026-10-10T21:48:51.447+00:00",
-  "live_check_status": "at_risk"
+  "live_check_status": "unavailable"
  },
  {
   "slug": "credfolio-five-vercel",
@@ -229830,7 +229944,7 @@
   "github_stars": null,
   "recent_try_count": 0,
   "published_at": "2026-10-10T21:45:06.164+00:00",
-  "live_check_status": "at_risk"
+  "live_check_status": "unavailable"
  },
  {
   "slug": "sellpage-store",
@@ -231955,7 +232069,7 @@
   "github_stars": null,
   "recent_try_count": 0,
   "published_at": "2026-10-10T01:09:18.593+00:00",
-  "live_check_status": "at_risk"
+  "live_check_status": "unavailable"
  },
  {
   "slug": "tryonswap",
@@ -233242,7 +233356,7 @@
    "Cloudflare",
    "Google Analytics"
   ],
-  "is_featured": false,
+  "is_featured": true,
   "github_stars": null,
   "recent_try_count": 0,
   "published_at": "2026-10-09T21:53:35.883+00:00",
@@ -233360,7 +233474,7 @@
   "github_stars": null,
   "recent_try_count": 0,
   "published_at": "2026-10-09T21:51:37.193+00:00",
-  "live_check_status": "at_risk"
+  "live_check_status": "unavailable"
  },
  {
   "slug": "websiteswithpunch",
@@ -239514,7 +239628,7 @@
   "github_stars": null,
   "recent_try_count": 0,
   "published_at": "2026-10-07T19:13:59.923+00:00",
-  "live_check_status": "at_risk"
+  "live_check_status": "unavailable"
  },
  {
   "slug": "demo-dashboard-arsa-technology",
@@ -240095,7 +240209,7 @@
   "github_stars": null,
   "recent_try_count": 0,
   "published_at": "2026-10-07T01:20:55.6+00:00",
-  "live_check_status": "at_risk"
+  "live_check_status": "unavailable"
  },
  {
   "slug": "docreadi",
@@ -241021,7 +241135,7 @@
   "github_stars": null,
   "recent_try_count": 0,
   "published_at": "2026-10-06T21:43:06+00:00",
-  "live_check_status": "at_risk"
+  "live_check_status": "unavailable"
  },
  {
   "slug": "presty",
@@ -242283,7 +242397,7 @@
   "github_stars": null,
   "recent_try_count": 1,
   "published_at": "2026-10-06T19:27:23.635+00:00",
-  "live_check_status": "at_risk"
+  "live_check_status": "unavailable"
  },
  {
   "slug": "pintu-xiaowuleyi",
@@ -242549,7 +242663,7 @@
    "GitHub Pages"
   ],
   "is_featured": false,
-  "github_stars": null,
+  "github_stars": 0,
   "recent_try_count": 0,
   "published_at": "2026-10-06T19:24:04.699+00:00",
   "live_check_status": "live"
@@ -246772,7 +246886,7 @@
   "slug": "tryflamingo",
   "title": "Flamingo: AI Outfit Try-On & Wardrobe with a Free AI Avatar",
   "short_description": "Upload two photos to get a free AI avatar, then try on outfits from your closet or the shops.",
-  "short_description_zh": "上传两张照片获取免费AI头像，然后试穿衣橱或商店中的服装。",
+  "short_description_zh": "上传两张照片获取免费 AI 头像，然后试穿你衣柜或商店里的服装。",
   "live_url": "https://tryflamingo.app/",
   "primary_category": "creative_tools",
   "tag_slugs": [
@@ -249220,7 +249334,9 @@
   "live_url": "https://Gospodarz.pro",
   "primary_category": "finance_business",
   "tag_slugs": null,
-  "detected_stack": null,
+  "detected_stack": [
+   "Cloudflare"
+  ],
   "is_featured": false,
   "github_stars": null,
   "recent_try_count": 0,
@@ -251958,7 +252074,7 @@
   "github_stars": null,
   "recent_try_count": 0,
   "published_at": "2026-10-03T19:19:02.709+00:00",
-  "live_check_status": "live"
+  "live_check_status": "at_risk"
  },
  {
   "slug": "tryrevline",
@@ -253892,7 +254008,7 @@
   ],
   "is_featured": false,
   "github_stars": null,
-  "recent_try_count": 19,
+  "recent_try_count": 21,
   "published_at": "2026-10-02T19:10:45.924+00:00",
   "live_check_status": "live"
  },
@@ -255124,7 +255240,7 @@
   "github_stars": null,
   "recent_try_count": 0,
   "published_at": "2026-10-02T01:44:05.59+00:00",
-  "live_check_status": "at_risk"
+  "live_check_status": "unavailable"
  },
  {
   "slug": "nexus-share",
@@ -255378,7 +255494,7 @@
   "github_stars": null,
   "recent_try_count": 1,
   "published_at": "2026-10-02T01:18:16.137+00:00",
-  "live_check_status": "at_risk"
+  "live_check_status": "unavailable"
  },
  {
   "slug": "cognicraftedu",
@@ -262654,7 +262770,7 @@
   "github_stars": 6,
   "recent_try_count": 0,
   "published_at": "2026-09-29T23:49:43.94+00:00",
-  "live_check_status": "at_risk"
+  "live_check_status": "unavailable"
  },
  {
   "slug": "yesodai-polsia",
@@ -262731,7 +262847,7 @@
   ],
   "is_featured": false,
   "github_stars": null,
-  "recent_try_count": 16,
+  "recent_try_count": 17,
   "published_at": "2026-09-29T23:24:28.124+00:00",
   "live_check_status": "live"
  },
@@ -263685,7 +263801,7 @@
   "github_stars": null,
   "recent_try_count": 0,
   "published_at": "2026-09-29T01:41:59.733+00:00",
-  "live_check_status": "at_risk"
+  "live_check_status": "unavailable"
  },
  {
   "slug": "livepublicator",
@@ -265571,7 +265687,7 @@
   "github_stars": null,
   "recent_try_count": 0,
   "published_at": "2026-09-28T23:19:58.925+00:00",
-  "live_check_status": "at_risk"
+  "live_check_status": "unavailable"
  },
  {
   "slug": "vm-price-board-sf-tools",
@@ -269834,7 +269950,7 @@
    "GitHub Pages"
   ],
   "is_featured": false,
-  "github_stars": null,
+  "github_stars": 1,
   "recent_try_count": 0,
   "published_at": "2026-09-27T05:14:40.731+00:00",
   "live_check_status": "live"
@@ -273190,7 +273306,7 @@
   "github_stars": null,
   "recent_try_count": 0,
   "published_at": "2026-09-26T02:14:26.385+00:00",
-  "live_check_status": "at_risk"
+  "live_check_status": "unavailable"
  },
  {
   "slug": "deep-fake",
@@ -275701,7 +275817,7 @@
   "github_stars": null,
   "recent_try_count": 0,
   "published_at": "2026-09-25T01:59:29.678+00:00",
-  "live_check_status": "at_risk"
+  "live_check_status": "unavailable"
  },
  {
   "slug": "onlinekotha",
@@ -276166,7 +276282,7 @@
   "github_stars": null,
   "recent_try_count": 0,
   "published_at": "2026-09-25T01:23:49.54+00:00",
-  "live_check_status": "at_risk"
+  "live_check_status": "unavailable"
  },
  {
   "slug": "getpaperwork",
@@ -276367,7 +276483,7 @@
   "github_stars": null,
   "recent_try_count": 0,
   "published_at": "2026-09-25T01:15:50.508+00:00",
-  "live_check_status": "at_risk"
+  "live_check_status": "unavailable"
  },
  {
   "slug": "deployvera",
@@ -277830,7 +277946,7 @@
   "github_stars": null,
   "recent_try_count": 0,
   "published_at": "2026-09-24T05:33:16.795+00:00",
-  "live_check_status": "at_risk"
+  "live_check_status": "unavailable"
  },
  {
   "slug": "jaybase",
@@ -278352,7 +278468,7 @@
   "github_stars": null,
   "recent_try_count": 0,
   "published_at": "2026-09-24T02:26:51.753+00:00",
-  "live_check_status": "at_risk"
+  "live_check_status": "unavailable"
  },
  {
   "slug": "jobtether",
@@ -278723,7 +278839,7 @@
   "github_stars": null,
   "recent_try_count": 0,
   "published_at": "2026-09-24T02:14:14.277+00:00",
-  "live_check_status": "live"
+  "live_check_status": "at_risk"
  },
  {
   "slug": "thedailythrone",
@@ -280371,7 +280487,7 @@
    "GitHub Pages"
   ],
   "is_featured": false,
-  "github_stars": null,
+  "github_stars": 0,
   "recent_try_count": 0,
   "published_at": "2026-09-23T23:36:40.038+00:00",
   "live_check_status": "live"
@@ -284621,7 +284737,7 @@
   "github_stars": null,
   "recent_try_count": 0,
   "published_at": "2026-09-21T03:33:18.676+00:00",
-  "live_check_status": "at_risk"
+  "live_check_status": "unavailable"
  },
  {
   "slug": "flyc-space",
@@ -285219,7 +285335,7 @@
   ],
   "is_featured": false,
   "github_stars": null,
-  "recent_try_count": 0,
+  "recent_try_count": 1,
   "published_at": "2026-09-21T02:44:41.493+00:00",
   "live_check_status": "live"
  },
@@ -286843,7 +286959,7 @@
   "github_stars": null,
   "recent_try_count": 0,
   "published_at": "2026-09-20T23:18:50.995+00:00",
-  "live_check_status": "at_risk"
+  "live_check_status": "unavailable"
  },
  {
   "slug": "photopurr",
@@ -288569,28 +288685,6 @@
   "live_check_status": "live"
  },
  {
-  "slug": "vitafin",
-  "title": "Vitafin: a daily vitamin for your money",
-  "short_description": "Track accounts, cards, loans, investments, budgets and bills in one unified dashboard.",
-  "short_description_zh": "Vitafin 是统一追踪账户、卡、贷款、投资和预算的资金管理工具。",
-  "live_url": "https://vitafin.io",
-  "primary_category": "finance_business",
-  "tag_slugs": [
-   "analytics",
-   "finance",
-   "automation",
-   "productivity"
-  ],
-  "detected_stack": [
-   "Google Analytics"
-  ],
-  "is_featured": false,
-  "github_stars": null,
-  "recent_try_count": 0,
-  "published_at": "2026-09-20T01:36:17.847+00:00",
-  "live_check_status": "unavailable"
- },
- {
   "slug": "1usd-life",
   "title": "1 USD studio",
   "short_description": "Tiny tools available free in your browser; pay $1 to unlock extras without creating an account.",
@@ -289240,24 +289334,6 @@
   "recent_try_count": 0,
   "published_at": "2026-09-20T00:20:25.47+00:00",
   "live_check_status": "live"
- },
- {
-  "slug": "flipkall",
-  "title": "Flipkall",
-  "short_description": "A studying tool build for the digital age",
-  "short_description_zh": null,
-  "live_url": "https://flipkall.com/",
-  "primary_category": "productivity",
-  "tag_slugs": null,
-  "detected_stack": [
-   "Vercel",
-   "Next.js"
-  ],
-  "is_featured": false,
-  "github_stars": null,
-  "recent_try_count": 0,
-  "published_at": "2026-09-20T00:19:41.491+00:00",
-  "live_check_status": "unavailable"
  },
  {
   "slug": "thenichegap",
@@ -291395,7 +291471,7 @@
   "github_stars": null,
   "recent_try_count": 0,
   "published_at": "2026-09-19T02:38:37.703+00:00",
-  "live_check_status": "at_risk"
+  "live_check_status": "unavailable"
  },
  {
   "slug": "aiapplyd",
@@ -293388,7 +293464,7 @@
   "github_stars": null,
   "recent_try_count": 0,
   "published_at": "2026-09-18T05:26:00.32+00:00",
-  "live_check_status": "at_risk"
+  "live_check_status": "live"
  },
  {
   "slug": "modelsnap",
@@ -294815,7 +294891,7 @@
    "Google Analytics"
   ],
   "is_featured": false,
-  "github_stars": null,
+  "github_stars": 5,
   "recent_try_count": 1,
   "published_at": "2026-09-18T01:17:59.59+00:00",
   "live_check_status": "live"
@@ -296525,7 +296601,7 @@
   "github_stars": null,
   "recent_try_count": 1,
   "published_at": "2026-09-17T02:43:07.838+00:00",
-  "live_check_status": "at_risk"
+  "live_check_status": "unavailable"
  },
  {
   "slug": "homeoai-in",
@@ -296808,7 +296884,7 @@
   "github_stars": null,
   "recent_try_count": 0,
   "published_at": "2026-09-17T02:04:19.048+00:00",
-  "live_check_status": "at_risk"
+  "live_check_status": "unavailable"
  },
  {
   "slug": "kinestex",
@@ -298435,7 +298511,7 @@
    "GitHub Pages"
   ],
   "is_featured": false,
-  "github_stars": null,
+  "github_stars": 1,
   "recent_try_count": 0,
   "published_at": "2026-09-16T23:19:34.513+00:00",
   "live_check_status": "live"
@@ -298641,7 +298717,7 @@
   "github_stars": null,
   "recent_try_count": 0,
   "published_at": "2026-09-16T07:56:37.623+00:00",
-  "live_check_status": "at_risk"
+  "live_check_status": "unavailable"
  },
  {
   "slug": "arca-budgeting-vercel",
@@ -298945,7 +299021,7 @@
   "github_stars": 1,
   "recent_try_count": 0,
   "published_at": "2026-09-16T05:36:38.915+00:00",
-  "live_check_status": "at_risk"
+  "live_check_status": "unavailable"
  },
  {
   "slug": "nycsquarebid-lol",
@@ -300063,27 +300139,6 @@
   "live_check_status": "live"
  },
  {
-  "slug": "finxacademy",
-  "title": "Financial Modeling Courses & Excel Practice | FinX Academy",
-  "short_description": "Financial modeling lessons and hands-on Excel exercises with automated checks, plus a 10-minute modeling test.",
-  "short_description_zh": "财务建模课程与 Excel 实操练习，附自动检查，并提供 10 分钟建模测试。",
-  "live_url": "https://www.finxacademy.org",
-  "primary_category": "education",
-  "tag_slugs": [
-   "education",
-   "finance"
-  ],
-  "detected_stack": [
-   "Next.js",
-   "Radix UI"
-  ],
-  "is_featured": false,
-  "github_stars": null,
-  "recent_try_count": 0,
-  "published_at": "2026-09-16T03:09:25.286+00:00",
-  "live_check_status": "unavailable"
- },
- {
   "slug": "affiliateprogramterms",
   "title": "Affiliate program terms for 417+ dev and SaaS tools",
   "short_description": "Searchable directory of commission rates, cookie windows, and terms for 417+ developer and SaaS affiliate programs.",
@@ -301187,7 +301242,7 @@
    "GitHub Pages"
   ],
   "is_featured": false,
-  "github_stars": null,
+  "github_stars": 2,
   "recent_try_count": 0,
   "published_at": "2026-09-16T01:35:40.821+00:00",
   "live_check_status": "live"
@@ -302224,7 +302279,7 @@
   ],
   "is_featured": false,
   "github_stars": null,
-  "recent_try_count": 55,
+  "recent_try_count": 58,
   "published_at": "2026-09-15T23:55:50.219+00:00",
   "live_check_status": "live"
  },
@@ -303106,7 +303161,7 @@
   "github_stars": null,
   "recent_try_count": 0,
   "published_at": "2026-09-15T02:38:37.491+00:00",
-  "live_check_status": "at_risk"
+  "live_check_status": "unavailable"
  },
  {
   "slug": "heylomeet",
@@ -304743,7 +304798,7 @@
   ],
   "is_featured": false,
   "github_stars": 10,
-  "recent_try_count": 44,
+  "recent_try_count": 45,
   "published_at": "2026-09-14T23:26:41.351+00:00",
   "live_check_status": "live"
  },
@@ -306145,7 +306200,7 @@
   "github_stars": null,
   "recent_try_count": 0,
   "published_at": "2026-09-14T01:43:08.703+00:00",
-  "live_check_status": "at_risk"
+  "live_check_status": "unavailable"
  },
  {
   "slug": "lawdiver",
@@ -308504,7 +308559,7 @@
   "github_stars": null,
   "recent_try_count": 0,
   "published_at": "2026-09-13T01:58:54.893+00:00",
-  "live_check_status": "at_risk"
+  "live_check_status": "unavailable"
  },
  {
   "slug": "aimanjack",
@@ -310487,9 +310542,9 @@
   "slug": "layoffiq",
   "title": "Layoff IQ - Layoff Alerts, WARN Notices & Job Matching",
   "short_description": "Browse layoff alerts built from WARN Act filings and get AI-matched job recommendations.",
-  "short_description_zh": "浏览基于 WARN 法案裁员备案生成的裁员预警，并获取 AI 匹配的职位推荐。",
+  "short_description_zh": "浏览基于 WARN Act 通知整理的裁员提醒，并获取 AI 匹配的职位推荐。",
   "live_url": "https://layoffiq.com",
-  "primary_category": "finance_business",
+  "primary_category": "productivity",
   "tag_slugs": [
    "job-search",
    "analytics",
@@ -311912,7 +311967,7 @@
   "github_stars": null,
   "recent_try_count": 0,
   "published_at": "2026-09-12T01:13:48.667+00:00",
-  "live_check_status": "at_risk"
+  "live_check_status": "unavailable"
  },
  {
   "slug": "caledapt",
@@ -312138,7 +312193,7 @@
   "github_stars": null,
   "recent_try_count": 0,
   "published_at": "2026-09-11T20:01:07.22+00:00",
-  "live_check_status": "live"
+  "live_check_status": "at_risk"
  },
  {
   "slug": "qumak",
@@ -313618,7 +313673,7 @@
   "github_stars": null,
   "recent_try_count": 0,
   "published_at": "2026-09-11T03:12:45.111+00:00",
-  "live_check_status": "at_risk"
+  "live_check_status": "unavailable"
  },
  {
   "slug": "embeddab-ly",
@@ -315590,7 +315645,7 @@
   ],
   "is_featured": false,
   "github_stars": null,
-  "recent_try_count": 1,
+  "recent_try_count": 2,
   "published_at": "2026-09-10T20:24:14.035+00:00",
   "live_check_status": "live"
  },
@@ -317286,7 +317341,7 @@
   "github_stars": null,
   "recent_try_count": 0,
   "published_at": "2026-09-10T03:20:37.328+00:00",
-  "live_check_status": "live"
+  "live_check_status": "at_risk"
  },
  {
   "slug": "vertex-app-steel-vercel",
@@ -317558,7 +317613,7 @@
   "github_stars": null,
   "recent_try_count": 0,
   "published_at": "2026-09-10T02:45:48.954+00:00",
-  "live_check_status": "at_risk"
+  "live_check_status": "unavailable"
  },
  {
   "slug": "vaidence",
@@ -319147,7 +319202,7 @@
   "github_stars": null,
   "recent_try_count": 0,
   "published_at": "2026-09-09T20:18:22.419+00:00",
-  "live_check_status": "at_risk"
+  "live_check_status": "unavailable"
  },
  {
   "slug": "local-file-converter-localfile-workers",
@@ -320651,7 +320706,7 @@
   "github_stars": null,
   "recent_try_count": 0,
   "published_at": "2026-09-09T04:02:59.765+00:00",
-  "live_check_status": "at_risk"
+  "live_check_status": "unavailable"
  },
  {
   "slug": "everdailyindia",
@@ -325201,7 +325256,7 @@
   "github_stars": null,
   "recent_try_count": 0,
   "published_at": "2026-09-08T03:15:24.129+00:00",
-  "live_check_status": "at_risk"
+  "live_check_status": "unavailable"
  },
  {
   "slug": "patientnexa",
@@ -331610,7 +331665,7 @@
   "github_stars": null,
   "recent_try_count": 0,
   "published_at": "2026-09-06T03:25:13.093+00:00",
-  "live_check_status": "at_risk"
+  "live_check_status": "unavailable"
  },
  {
   "slug": "satisfecho-de",
@@ -332147,11 +332202,16 @@
  {
   "slug": "mailmark",
   "title": "Mailmark - One Email Platform for All Your Products",
-  "short_description": "Built for developers running more than one product. Manage every product's domain and mailboxes, send update campaigns to your users, and send email from your code with a REST API ",
-  "short_description_zh": null,
+  "short_description": "Manage email domains, mailboxes and user update campaigns for multiple products, and send email from code via a REST API.",
+  "short_description_zh": "管理多个产品的邮件域名、邮箱和用户更新活动，并通过 REST API 从代码发送邮件。",
   "live_url": "https://mailmark.dev",
   "primary_category": "developer_tools",
-  "tag_slugs": null,
+  "tag_slugs": [
+   "email",
+   "marketing",
+   "developer-tool",
+   "api"
+  ],
   "detected_stack": [
    "Vercel",
    "Next.js",
@@ -332375,11 +332435,15 @@
  {
   "slug": "lotiqlab",
   "title": "Free Online Lottie Editor & Motion Tool | Lotiqlab",
-  "short_description": "Free online Lottie editor and motion tool. Create, edit, recolor, remove watermarks, and export to GIF, MP4, PNG or dotLottie, all in your own browser.",
-  "short_description_zh": null,
+  "short_description": "Edit, recolor and export Lottie animations to GIF, MP4, PNG or dotLottie, all in your own browser.",
+  "short_description_zh": "在浏览器中编辑、重新上色并导出 Lottie 动画，支持 GIF、MP4、PNG 或 dotLottie 格式。",
   "live_url": "https://Lotiqlab.com",
   "primary_category": "creative_tools",
-  "tag_slugs": null,
+  "tag_slugs": [
+   "animation",
+   "video",
+   "design"
+  ],
   "detected_stack": [
    "Vercel"
   ],
@@ -332883,10 +332947,10 @@
  {
   "slug": "backlinkexpress",
   "title": "Backlink Express - Link Building Marketplace",
-  "short_description": "Link-building marketplace for buying and selling backlinks to improve search visibility.",
-  "short_description_zh": "外链建设市场，用于购买和出售反向链接以提升搜索可见度。",
+  "short_description": "A marketplace for buying and selling backlinks to improve search visibility.",
+  "short_description_zh": "用于买卖外链、提升搜索可见度的交易市场。",
   "live_url": "https://backlinkexpress.com/",
-  "primary_category": "other",
+  "primary_category": "finance_business",
   "tag_slugs": [
    "seo",
    "marketing"
@@ -333340,11 +333404,15 @@
  {
   "slug": "leaduplift",
   "title": "Lead Uplift - Discover & Convert Business Opportunities",
-  "short_description": "Find businesses lacking digital solutions, analyse their online presence, and convert them into clients with personalised outreach campaigns.",
-  "short_description_zh": null,
+  "short_description": "Finds businesses lacking digital solutions, analyses their online presence, and runs personalised outreach campaigns.",
+  "short_description_zh": "查找缺少数字化方案的企业，分析其线上形象，并开展个性化外联营销活动。",
   "live_url": "https://leaduplift.com/",
-  "primary_category": "other",
-  "tag_slugs": null,
+  "primary_category": "finance_business",
+  "tag_slugs": [
+   "analytics",
+   "marketing",
+   "automation"
+  ],
   "detected_stack": [
    "Google Analytics",
    "Hotjar"
@@ -334926,7 +334994,7 @@
   ],
   "is_featured": false,
   "github_stars": null,
-  "recent_try_count": 0,
+  "recent_try_count": 1,
   "published_at": "2026-09-05T19:41:51.162+00:00",
   "live_check_status": "live"
  },
@@ -334971,7 +335039,7 @@
   "github_stars": null,
   "recent_try_count": 0,
   "published_at": "2026-09-05T19:41:19.464+00:00",
-  "live_check_status": "live"
+  "live_check_status": "at_risk"
  },
  {
   "slug": "ox-lol",
@@ -335485,7 +335553,7 @@
   "github_stars": null,
   "recent_try_count": 0,
   "published_at": "2026-09-05T19:32:45.385+00:00",
-  "live_check_status": "at_risk"
+  "live_check_status": "unavailable"
  },
  {
   "slug": "cryptolistingstracker",
@@ -336504,7 +336572,7 @@
   "github_stars": null,
   "recent_try_count": 0,
   "published_at": "2026-09-05T02:51:24.943+00:00",
-  "live_check_status": "at_risk"
+  "live_check_status": "unavailable"
  },
  {
   "slug": "piecesync-gracelink-cc",
@@ -336634,7 +336702,7 @@
   "github_stars": null,
   "recent_try_count": 0,
   "published_at": "2026-09-05T02:48:21.246+00:00",
-  "live_check_status": "at_risk"
+  "live_check_status": "unavailable"
  },
  {
   "slug": "lifetracker",
@@ -337630,7 +337698,7 @@
   "github_stars": null,
   "recent_try_count": 0,
   "published_at": "2026-09-05T02:00:17.988+00:00",
-  "live_check_status": "at_risk"
+  "live_check_status": "unavailable"
  },
  {
   "slug": "actonixai",
@@ -340834,7 +340902,7 @@
   "github_stars": null,
   "recent_try_count": 0,
   "published_at": "2026-09-03T01:19:48.472+00:00",
-  "live_check_status": "live"
+  "live_check_status": "at_risk"
  },
  {
   "slug": "luna-lisa-art",
@@ -341056,7 +341124,7 @@
   "github_stars": null,
   "recent_try_count": 0,
   "published_at": "2026-09-03T01:13:34.11+00:00",
-  "live_check_status": "at_risk"
+  "live_check_status": "unavailable"
  },
  {
   "slug": "atlas-alesha",
@@ -343971,7 +344039,7 @@
   "github_stars": null,
   "recent_try_count": 0,
   "published_at": "2026-08-30T02:37:33.792+00:00",
-  "live_check_status": "at_risk"
+  "live_check_status": "unavailable"
  },
  {
   "slug": "app-consultease-tech",
@@ -344981,7 +345049,7 @@
   "github_stars": null,
   "recent_try_count": 0,
   "published_at": "2026-08-30T01:22:57.401+00:00",
-  "live_check_status": "at_risk"
+  "live_check_status": "unavailable"
  },
  {
   "slug": "picklockapp",
@@ -347020,7 +347088,7 @@
   "github_stars": null,
   "recent_try_count": 0,
   "published_at": "2026-08-29T04:06:28.817+00:00",
-  "live_check_status": "at_risk"
+  "live_check_status": "unavailable"
  },
  {
   "slug": "grandtheftads-lol",
@@ -349600,7 +349668,7 @@
   "github_stars": null,
   "recent_try_count": 0,
   "published_at": "2026-08-29T01:26:23.699+00:00",
-  "live_check_status": "at_risk"
+  "live_check_status": "unavailable"
  },
  {
   "slug": "lemonsqueezy",
@@ -352492,7 +352560,7 @@
   ],
   "is_featured": false,
   "github_stars": null,
-  "recent_try_count": 25,
+  "recent_try_count": 27,
   "published_at": "2026-08-28T02:23:33.594+00:00",
   "live_check_status": "live"
  },
@@ -354852,7 +354920,7 @@
   "github_stars": null,
   "recent_try_count": 0,
   "published_at": "2026-08-27T19:17:10.125+00:00",
-  "live_check_status": "at_risk"
+  "live_check_status": "unavailable"
  },
  {
   "slug": "birthdayvideo",
@@ -358077,7 +358145,7 @@
    "GitHub Pages"
   ],
   "is_featured": false,
-  "github_stars": null,
+  "github_stars": 0,
   "recent_try_count": 0,
   "published_at": "2026-08-26T20:04:59.777+00:00",
   "live_check_status": "live"
@@ -361587,7 +361655,7 @@
   ],
   "is_featured": false,
   "github_stars": null,
-  "recent_try_count": 0,
+  "recent_try_count": 1,
   "published_at": "2026-08-26T01:29:39.676+00:00",
   "live_check_status": "live"
  },
@@ -363718,7 +363786,7 @@
   "github_stars": null,
   "recent_try_count": 0,
   "published_at": "2026-08-25T04:38:51.417+00:00",
-  "live_check_status": "at_risk"
+  "live_check_status": "unavailable"
  },
  {
   "slug": "outdram-lol",
@@ -363925,7 +363993,7 @@
   "github_stars": null,
   "recent_try_count": 0,
   "published_at": "2026-08-25T04:33:54.638+00:00",
-  "live_check_status": "at_risk"
+  "live_check_status": "unavailable"
  },
  {
   "slug": "bestfolio-lol",
@@ -366590,7 +366658,7 @@
   "github_stars": null,
   "recent_try_count": 0,
   "published_at": "2026-08-25T01:51:24.255+00:00",
-  "live_check_status": "at_risk"
+  "live_check_status": "unavailable"
  },
  {
   "slug": "terraunits",
@@ -368620,7 +368688,7 @@
   "github_stars": null,
   "recent_try_count": 0,
   "published_at": "2026-08-24T03:58:42.899+00:00",
-  "live_check_status": "live"
+  "live_check_status": "at_risk"
  },
  {
   "slug": "oneusd-lol",
@@ -370139,7 +370207,7 @@
   "github_stars": 3,
   "recent_try_count": 0,
   "published_at": "2026-08-24T02:26:15.498+00:00",
-  "live_check_status": "at_risk"
+  "live_check_status": "unavailable"
  },
  {
   "slug": "shadcnexamples",
@@ -370338,7 +370406,7 @@
   "github_stars": null,
   "recent_try_count": 0,
   "published_at": "2026-08-24T01:56:56.436+00:00",
-  "live_check_status": "at_risk"
+  "live_check_status": "unavailable"
  },
  {
   "slug": "niraanimates",
@@ -372370,7 +372438,7 @@
   ],
   "is_featured": false,
   "github_stars": null,
-  "recent_try_count": 1,
+  "recent_try_count": 2,
   "published_at": "2026-08-23T19:18:57.254+00:00",
   "live_check_status": "live"
  },
@@ -377972,7 +378040,7 @@
   "github_stars": null,
   "recent_try_count": 0,
   "published_at": "2026-08-22T02:28:55.375+00:00",
-  "live_check_status": "at_risk"
+  "live_check_status": "unavailable"
  },
  {
   "slug": "rankfirst-lol",
@@ -380460,7 +380528,7 @@
   "github_stars": null,
   "recent_try_count": 0,
   "published_at": "2026-08-21T19:47:08.939+00:00",
-  "live_check_status": "at_risk"
+  "live_check_status": "unavailable"
  },
  {
   "slug": "little-acre-grok",
@@ -382199,7 +382267,7 @@
   "github_stars": null,
   "recent_try_count": 0,
   "published_at": "2026-08-21T01:22:05.115+00:00",
-  "live_check_status": "at_risk"
+  "live_check_status": "unavailable"
  },
  {
   "slug": "announcr-fm",
@@ -382553,7 +382621,7 @@
   "github_stars": null,
   "recent_try_count": 0,
   "published_at": "2026-08-21T01:14:10.175+00:00",
-  "live_check_status": "at_risk"
+  "live_check_status": "live"
  },
  {
   "slug": "mainly-crnst8",
@@ -386128,7 +386196,7 @@
   "github_stars": null,
   "recent_try_count": 0,
   "published_at": "2026-08-19T02:51:04.357+00:00",
-  "live_check_status": "unavailable"
+  "live_check_status": "live"
  },
  {
   "slug": "repurpr-ai-studio",
@@ -386892,7 +386960,7 @@
   "github_stars": null,
   "recent_try_count": 0,
   "published_at": "2026-08-19T01:52:44.566+00:00",
-  "live_check_status": "at_risk"
+  "live_check_status": "unavailable"
  },
  {
   "slug": "saasreadyit",
@@ -387071,7 +387139,7 @@
   "github_stars": null,
   "recent_try_count": 0,
   "published_at": "2026-08-19T01:48:01.11+00:00",
-  "live_check_status": "at_risk"
+  "live_check_status": "unavailable"
  },
  {
   "slug": "fluxproai-net",
@@ -387730,7 +387798,7 @@
    "GitHub Pages"
   ],
   "is_featured": false,
-  "github_stars": null,
+  "github_stars": 0,
   "recent_try_count": 0,
   "published_at": "2026-08-18T23:55:13.184+00:00",
   "live_check_status": "live"
@@ -391916,7 +391984,7 @@
   "github_stars": null,
   "recent_try_count": 0,
   "published_at": "2026-08-17T01:49:21.557+00:00",
-  "live_check_status": "at_risk"
+  "live_check_status": "unavailable"
  },
  {
   "slug": "monmedjs",
@@ -393544,7 +393612,7 @@
   "github_stars": null,
   "recent_try_count": 0,
   "published_at": "2026-08-16T19:36:10.066+00:00",
-  "live_check_status": "at_risk"
+  "live_check_status": "unavailable"
  },
  {
   "slug": "spread-butterup",
@@ -395856,7 +395924,7 @@
   "github_stars": null,
   "recent_try_count": 0,
   "published_at": "2026-08-15T21:30:36.696+00:00",
-  "live_check_status": "at_risk"
+  "live_check_status": "unavailable"
  },
  {
   "slug": "thetrillioniar",
@@ -396490,7 +396558,7 @@
   "github_stars": null,
   "recent_try_count": 1,
   "published_at": "2026-08-15T19:41:37.141+00:00",
-  "live_check_status": "at_risk"
+  "live_check_status": "unavailable"
  },
  {
   "slug": "workbuddy-cn",
@@ -396581,7 +396649,7 @@
    "GitHub Pages"
   ],
   "is_featured": false,
-  "github_stars": null,
+  "github_stars": 0,
   "recent_try_count": 0,
   "published_at": "2026-08-15T19:29:01.436+00:00",
   "live_check_status": "live"
@@ -399157,7 +399225,7 @@
   "github_stars": null,
   "recent_try_count": 0,
   "published_at": "2026-08-14T01:58:28.688+00:00",
-  "live_check_status": "at_risk"
+  "live_check_status": "unavailable"
  },
  {
   "slug": "voinex-in",
@@ -400006,7 +400074,7 @@
   "github_stars": null,
   "recent_try_count": 0,
   "published_at": "2026-08-14T01:14:51.263+00:00",
-  "live_check_status": "at_risk"
+  "live_check_status": "unavailable"
  },
  {
   "slug": "fusecake",
@@ -400790,7 +400858,7 @@
    "GitHub Pages"
   ],
   "is_featured": false,
-  "github_stars": null,
+  "github_stars": 0,
   "recent_try_count": 0,
   "published_at": "2026-08-13T19:37:55.126+00:00",
   "live_check_status": "live"
@@ -407159,7 +407227,7 @@
   "github_stars": null,
   "recent_try_count": 0,
   "published_at": "2026-08-11T01:57:21.754+00:00",
-  "live_check_status": "at_risk"
+  "live_check_status": "unavailable"
  },
  {
   "slug": "ustaad-systems",
@@ -408917,7 +408985,7 @@
   ],
   "is_featured": false,
   "github_stars": null,
-  "recent_try_count": 0,
+  "recent_try_count": 1,
   "published_at": "2026-08-10T22:00:05.576+00:00",
   "live_check_status": "live"
  },
@@ -409872,7 +409940,7 @@
   ],
   "is_featured": false,
   "github_stars": null,
-  "recent_try_count": 0,
+  "recent_try_count": 1,
   "published_at": "2026-08-10T19:51:26.237+00:00",
   "live_check_status": "live"
  },
@@ -410659,7 +410727,7 @@
   ],
   "is_featured": false,
   "github_stars": null,
-  "recent_try_count": 0,
+  "recent_try_count": 1,
   "published_at": "2026-08-10T19:17:14.933+00:00",
   "live_check_status": "live"
  },
@@ -412832,7 +412900,7 @@
    "GitHub Pages"
   ],
   "is_featured": false,
-  "github_stars": null,
+  "github_stars": 0,
   "recent_try_count": 0,
   "published_at": "2026-08-09T19:48:14.253+00:00",
   "live_check_status": "live"
@@ -419893,7 +419961,7 @@
   "github_stars": null,
   "recent_try_count": 0,
   "published_at": "2026-08-07T01:32:33.887+00:00",
-  "live_check_status": "at_risk"
+  "live_check_status": "live"
  },
  {
   "slug": "shufaf",
@@ -421521,7 +421589,7 @@
   "github_stars": null,
   "recent_try_count": 0,
   "published_at": "2026-08-06T19:57:44.913+00:00",
-  "live_check_status": "live"
+  "live_check_status": "at_risk"
  },
  {
   "slug": "physicsbase",
@@ -423576,7 +423644,7 @@
   "github_stars": null,
   "recent_try_count": 0,
   "published_at": "2026-08-05T19:50:23.938+00:00",
-  "live_check_status": "at_risk"
+  "live_check_status": "unavailable"
  },
  {
   "slug": "dashayu",
@@ -425134,7 +425202,7 @@
   "github_stars": null,
   "recent_try_count": 0,
   "published_at": "2026-08-05T01:39:13.986+00:00",
-  "live_check_status": "at_risk"
+  "live_check_status": "unavailable"
  },
  {
   "slug": "pokeindie",
@@ -425583,21 +425651,6 @@
   "recent_try_count": 0,
   "published_at": "2026-08-05T01:22:46.118+00:00",
   "live_check_status": "live"
- },
- {
-  "slug": "heatdesk-duckdns",
-  "title": "HeatDesk — Out of Hours Call Agent",
-  "short_description": "AI-powered out of hours call agent for heating and plumbing trades.",
-  "short_description_zh": null,
-  "live_url": "https://heatdesk.duckdns.org",
-  "primary_category": "creative_tools",
-  "tag_slugs": null,
-  "detected_stack": null,
-  "is_featured": false,
-  "github_stars": null,
-  "recent_try_count": 0,
-  "published_at": "2026-08-05T01:22:20.2+00:00",
-  "live_check_status": "unavailable"
  },
  {
   "slug": "pixelpush-in",
@@ -426265,7 +426318,7 @@
   "github_stars": null,
   "recent_try_count": 0,
   "published_at": "2026-08-04T20:16:22.815+00:00",
-  "live_check_status": "at_risk"
+  "live_check_status": "unavailable"
  },
  {
   "slug": "hypanac",
@@ -426872,7 +426925,7 @@
   ],
   "is_featured": false,
   "github_stars": null,
-  "recent_try_count": 0,
+  "recent_try_count": 1,
   "published_at": "2026-08-04T19:41:48.795+00:00",
   "live_check_status": "live"
  },
@@ -428173,7 +428226,7 @@
    "GitHub Pages"
   ],
   "is_featured": false,
-  "github_stars": null,
+  "github_stars": 0,
   "recent_try_count": 0,
   "published_at": "2026-08-04T01:25:27.127+00:00",
   "live_check_status": "live"
@@ -428599,7 +428652,7 @@
   "github_stars": null,
   "recent_try_count": 0,
   "published_at": "2026-08-04T01:13:16.966+00:00",
-  "live_check_status": "live"
+  "live_check_status": "at_risk"
  },
  {
   "slug": "routewise-ai-pages",
@@ -434548,7 +434601,7 @@
   "github_stars": null,
   "recent_try_count": 0,
   "published_at": "2026-08-01T04:54:11.197+00:00",
-  "live_check_status": "at_risk"
+  "live_check_status": "unavailable"
  },
  {
   "slug": "lubot",
@@ -434714,7 +434767,7 @@
   "github_stars": null,
   "recent_try_count": 0,
   "published_at": "2026-08-01T03:51:07.808+00:00",
-  "live_check_status": "at_risk"
+  "live_check_status": "unavailable"
  },
  {
   "slug": "secnavpro",
@@ -435852,7 +435905,7 @@
   "slug": "skydex-online",
   "title": "Skydex — Fly over the real Earth in your browser",
   "short_description": "Fly an FPV drone or a gull over real satellite terrain and cities in your browser, alongside other pilots.",
-  "short_description_zh": "在浏览器中驾驶 FPV 无人机或海鸥，飞越真实卫星地形和城市，并与其他飞行员同场飞行。",
+  "short_description_zh": "在浏览器中驾驶FPV无人机或海鸥，飞越真实卫星地形与城市，并与其他飞行员一同飞行。",
   "live_url": "https://skydex.online",
   "primary_category": "games_play",
   "tag_slugs": [
@@ -437705,7 +437758,7 @@
   "github_stars": null,
   "recent_try_count": 0,
   "published_at": "2026-07-31T02:46:31.996+00:00",
-  "live_check_status": "at_risk"
+  "live_check_status": "unavailable"
  },
  {
   "slug": "inventorychamber",
@@ -439379,7 +439432,7 @@
   ],
   "is_featured": false,
   "github_stars": null,
-  "recent_try_count": 2,
+  "recent_try_count": 3,
   "published_at": "2026-07-30T19:45:46.872+00:00",
   "live_check_status": "live"
  },
@@ -440320,7 +440373,7 @@
   "github_stars": null,
   "recent_try_count": 0,
   "published_at": "2026-07-30T02:34:18.149+00:00",
-  "live_check_status": "at_risk"
+  "live_check_status": "unavailable"
  },
  {
   "slug": "plotisha",
@@ -440445,7 +440498,7 @@
   "github_stars": null,
   "recent_try_count": 0,
   "published_at": "2026-07-30T02:31:35.245+00:00",
-  "live_check_status": "at_risk"
+  "live_check_status": "unavailable"
  },
  {
   "slug": "papertrace",
@@ -441783,7 +441836,7 @@
   "github_stars": null,
   "recent_try_count": 0,
   "published_at": "2026-07-30T01:17:46.15+00:00",
-  "live_check_status": "at_risk"
+  "live_check_status": "unavailable"
  },
  {
   "slug": "flux3-video-online",
@@ -444518,7 +444571,7 @@
   ],
   "is_featured": false,
   "github_stars": null,
-  "recent_try_count": 0,
+  "recent_try_count": 1,
   "published_at": "2026-07-29T01:18:22.624+00:00",
   "live_check_status": "live"
  },
@@ -447304,7 +447357,7 @@
   "github_stars": null,
   "recent_try_count": 0,
   "published_at": "2026-07-28T01:39:16.784+00:00",
-  "live_check_status": "at_risk"
+  "live_check_status": "unavailable"
  },
  {
   "slug": "tribefunnels",
@@ -448982,7 +449035,7 @@
   ],
   "is_featured": false,
   "github_stars": null,
-  "recent_try_count": 24,
+  "recent_try_count": 26,
   "published_at": "2026-07-27T19:16:16.388+00:00",
   "live_check_status": "live"
  },
@@ -456883,7 +456936,7 @@
   "github_stars": null,
   "recent_try_count": 0,
   "published_at": "2026-07-24T01:51:05.654+00:00",
-  "live_check_status": "at_risk"
+  "live_check_status": "unavailable"
  },
  {
   "slug": "findourtime-attalos-life",
@@ -459269,7 +459322,7 @@
   "github_stars": null,
   "recent_try_count": 0,
   "published_at": "2026-07-23T19:08:48.669+00:00",
-  "live_check_status": "at_risk"
+  "live_check_status": "unavailable"
  },
  {
   "slug": "cobro-mvp-vercel",
@@ -460466,7 +460519,7 @@
   "github_stars": null,
   "recent_try_count": 0,
   "published_at": "2026-07-22T20:09:22.604+00:00",
-  "live_check_status": "at_risk"
+  "live_check_status": "unavailable"
  },
  {
   "slug": "personalang",
@@ -461394,7 +461447,7 @@
   ],
   "is_featured": false,
   "github_stars": null,
-  "recent_try_count": 2,
+  "recent_try_count": 3,
   "published_at": "2026-07-22T19:47:26.33+00:00",
   "live_check_status": "live"
  },
@@ -464877,7 +464930,7 @@
    "Next.js"
   ],
   "is_featured": false,
-  "github_stars": null,
+  "github_stars": 0,
   "recent_try_count": 0,
   "published_at": "2026-07-21T19:54:07.495+00:00",
   "live_check_status": "live"
@@ -468511,7 +468564,7 @@
   "github_stars": null,
   "recent_try_count": 0,
   "published_at": "2026-07-20T01:16:56.798+00:00",
-  "live_check_status": "at_risk"
+  "live_check_status": "unavailable"
  },
  {
   "slug": "47-107-180-19",
@@ -471530,7 +471583,7 @@
   "github_stars": null,
   "recent_try_count": 0,
   "published_at": "2026-07-18T22:13:18.409+00:00",
-  "live_check_status": "live"
+  "live_check_status": "at_risk"
  },
  {
   "slug": "my-synex-vercel",
@@ -472762,7 +472815,7 @@
    "GitHub Pages"
   ],
   "is_featured": false,
-  "github_stars": null,
+  "github_stars": 0,
   "recent_try_count": 0,
   "published_at": "2026-07-18T21:45:34.283+00:00",
   "live_check_status": "live"
@@ -473261,7 +473314,7 @@
   "github_stars": null,
   "recent_try_count": 0,
   "published_at": "2026-07-18T21:33:08.508+00:00",
-  "live_check_status": "at_risk"
+  "live_check_status": "unavailable"
  },
  {
   "slug": "paperadventures-online",
@@ -473430,7 +473483,7 @@
   "github_stars": null,
   "recent_try_count": 0,
   "published_at": "2026-07-18T21:30:44.89+00:00",
-  "live_check_status": "live"
+  "live_check_status": "at_risk"
  },
  {
   "slug": "getreelspeak",
@@ -478548,7 +478601,7 @@
   ],
   "is_featured": false,
   "github_stars": null,
-  "recent_try_count": 1,
+  "recent_try_count": 2,
   "published_at": "2026-07-17T04:48:53.699+00:00",
   "live_check_status": "live"
  },
@@ -479882,13 +479935,14 @@
  {
   "slug": "toontones",
   "title": "ToonTones · Color Memory Game — Match the Shade",
-  "short_description": "A browser color memory game where you match hidden shades using HSL sliders and score 0–10.",
-  "short_description_zh": "ToonTones 色彩记忆游戏，观察隐藏色后用 HSL 滑块还原，获得 0-10 分。",
+  "short_description": "Match hidden shades by setting HSL sliders in your browser, then see your score out of 10.",
+  "short_description_zh": "在浏览器中用 HSL 滑块还原隐藏的颜色，查看 0–10 的得分。",
   "live_url": "https://toontones.net",
   "primary_category": "games_play",
   "tag_slugs": [
    "no-login",
    "puzzle",
+   "fun",
    "game",
    "memory",
    "arcade"
@@ -480004,7 +480058,7 @@
   "github_stars": null,
   "recent_try_count": 0,
   "published_at": "2026-07-16T01:35:05.127+00:00",
-  "live_check_status": "at_risk"
+  "live_check_status": "unavailable"
  },
  {
   "slug": "skilltry-aimos",
@@ -480814,7 +480868,7 @@
   "github_stars": null,
   "recent_try_count": 0,
   "published_at": "2026-07-15T21:20:21.06+00:00",
-  "live_check_status": "at_risk"
+  "live_check_status": "unavailable"
  },
  {
   "slug": "bassnote-site",
@@ -481867,7 +481921,7 @@
   ],
   "is_featured": false,
   "github_stars": null,
-  "recent_try_count": 1,
+  "recent_try_count": 2,
   "published_at": "2026-07-15T19:55:12.763+00:00",
   "live_check_status": "live"
  },
@@ -482895,7 +482949,7 @@
   "github_stars": 512,
   "recent_try_count": 1,
   "published_at": "2026-07-15T01:17:30.858+00:00",
-  "live_check_status": "at_risk"
+  "live_check_status": "unavailable"
  },
  {
   "slug": "anachron-qizhen",
@@ -484708,31 +484762,6 @@
   "recent_try_count": 1,
   "published_at": "2026-07-14T19:38:40+00:00",
   "live_check_status": "live"
- },
- {
-  "slug": "poseberry",
-  "title": "poseberry",
-  "short_description": "Create AI influencers and UGC-style photos and videos for ads, social, and brand campaigns.",
-  "short_description_zh": "为广告、社交和品牌营销创建 AI 网红和 UGC 风格的照片和视频",
-  "live_url": "https://poseberry.com",
-  "primary_category": "creative_tools",
-  "tag_slugs": [
-   "ugc",
-   "marketing",
-   "image-generation",
-   "video",
-   "ai-agents",
-   "design"
-  ],
-  "detected_stack": [
-   "Cloudflare",
-   "Google Analytics"
-  ],
-  "is_featured": false,
-  "github_stars": null,
-  "recent_try_count": 0,
-  "published_at": "2026-07-14T19:37:56.8+00:00",
-  "live_check_status": "unavailable"
  },
  {
   "slug": "roastmysaas-lol",
@@ -488757,7 +488786,7 @@
   "github_stars": null,
   "recent_try_count": 0,
   "published_at": "2026-07-12T23:06:08.934+00:00",
-  "live_check_status": "at_risk"
+  "live_check_status": "live"
  },
  {
   "slug": "privatetake",
@@ -491867,7 +491896,7 @@
   ],
   "is_featured": false,
   "github_stars": null,
-  "recent_try_count": 0,
+  "recent_try_count": 1,
   "published_at": "2026-07-12T11:17:43.071+00:00",
   "live_check_status": "live"
  },
@@ -493667,7 +493696,7 @@
   "github_stars": null,
   "recent_try_count": 0,
   "published_at": "2026-07-12T09:40:17.57+00:00",
-  "live_check_status": "at_risk"
+  "live_check_status": "unavailable"
  },
  {
   "slug": "bananaeditor-art",
@@ -495834,7 +495863,7 @@
   ],
   "is_featured": false,
   "github_stars": 0,
-  "recent_try_count": 0,
+  "recent_try_count": 1,
   "published_at": "2026-07-12T08:02:51.13+00:00",
   "live_check_status": "live"
  },
@@ -496261,7 +496290,7 @@
   "github_stars": null,
   "recent_try_count": 0,
   "published_at": "2026-07-12T07:52:51.181+00:00",
-  "live_check_status": "at_risk"
+  "live_check_status": "unavailable"
  },
  {
   "slug": "svggenerator",
@@ -504467,7 +504496,7 @@
   "github_stars": null,
   "recent_try_count": 0,
   "published_at": "2026-07-09T23:08:05.115+00:00",
-  "live_check_status": "at_risk"
+  "live_check_status": "unavailable"
  },
  {
   "slug": "rentalease-in",
@@ -507920,7 +507949,7 @@
   "github_stars": null,
   "recent_try_count": 0,
   "published_at": "2026-07-09T01:23:39.697+00:00",
-  "live_check_status": "live"
+  "live_check_status": "at_risk"
  },
  {
   "slug": "tweetback",
@@ -508917,7 +508946,7 @@
    "GitHub Pages"
   ],
   "is_featured": false,
-  "github_stars": null,
+  "github_stars": 0,
   "recent_try_count": 0,
   "published_at": "2026-07-08T23:05:18.862+00:00",
   "live_check_status": "live"
@@ -512500,7 +512529,7 @@
    "GitHub Pages"
   ],
   "is_featured": false,
-  "github_stars": 4616,
+  "github_stars": 4637,
   "recent_try_count": 0,
   "published_at": "2026-07-08T19:16:16.072+00:00",
   "live_check_status": "live"
@@ -514757,7 +514786,7 @@
   "github_stars": null,
   "recent_try_count": 0,
   "published_at": "2026-07-07T22:15:26.84+00:00",
-  "live_check_status": "at_risk"
+  "live_check_status": "unavailable"
  },
  {
   "slug": "quantbuddyai",
@@ -515647,7 +515676,7 @@
    "GitHub Pages"
   ],
   "is_featured": false,
-  "github_stars": null,
+  "github_stars": 0,
   "recent_try_count": 0,
   "published_at": "2026-07-07T21:23:21.813+00:00",
   "live_check_status": "live"
@@ -518587,7 +518616,7 @@
    "GitHub Pages"
   ],
   "is_featured": false,
-  "github_stars": null,
+  "github_stars": 0,
   "recent_try_count": 0,
   "published_at": "2026-07-06T20:09:03.427+00:00",
   "live_check_status": "live"
@@ -520797,7 +520826,7 @@
   "github_stars": null,
   "recent_try_count": 0,
   "published_at": "2026-07-05T22:19:13.029+00:00",
-  "live_check_status": "live"
+  "live_check_status": "at_risk"
  },
  {
   "slug": "keevora-life",
@@ -521166,7 +521195,7 @@
   "github_stars": null,
   "recent_try_count": 0,
   "published_at": "2026-07-05T21:41:48.463+00:00",
-  "live_check_status": "at_risk"
+  "live_check_status": "unavailable"
  },
  {
   "slug": "rankquest",
@@ -523601,31 +523630,6 @@
   "recent_try_count": 0,
   "published_at": "2026-07-05T12:39:23.971+00:00",
   "live_check_status": "live"
- },
- {
-  "slug": "clarix",
-  "title": "Clarix – AI for Legal Clarity",
-  "short_description": "Analyze legal documents with AI to identify risks and get actionable insights.",
-  "short_description_zh": "用AI分析法律文件，识别风险并获得建议。",
-  "live_url": "https://Clarix.co.in",
-  "primary_category": "finance_business",
-  "tag_slugs": [
-   "contract-analysis",
-   "legal",
-   "automation",
-   "india",
-   "productivity"
-  ],
-  "detected_stack": [
-   "Cloudflare",
-   "Express",
-   "Google Analytics"
-  ],
-  "is_featured": false,
-  "github_stars": null,
-  "recent_try_count": 0,
-  "published_at": "2026-07-05T12:38:52.659+00:00",
-  "live_check_status": "unavailable"
  },
  {
   "slug": "m365clarity",
@@ -533875,7 +533879,7 @@
   "github_stars": null,
   "recent_try_count": 0,
   "published_at": "2026-07-02T13:34:13.475+00:00",
-  "live_check_status": "at_risk"
+  "live_check_status": "unavailable"
  },
  {
   "slug": "buildrunkit",
@@ -535898,28 +535902,6 @@
   "live_check_status": "live"
  },
  {
-  "slug": "forclubandcountry",
-  "title": "For Club and Country",
-  "short_description": "Browse which club each 2026 World Cup player plays for, including all squads, groups, and schedule.",
-  "short_description_zh": "浏览每位2026 World Cup球员所在的俱乐部，包括所有球队、小组和赛程。",
-  "live_url": "https://forclubandcountry.football",
-  "primary_category": "utilities",
-  "tag_slugs": [
-   "sports",
-   "no-login",
-   "fun",
-   "data"
-  ],
-  "detected_stack": [
-   "Vercel"
-  ],
-  "is_featured": false,
-  "github_stars": null,
-  "recent_try_count": 0,
-  "published_at": "2026-07-01T15:23:22.302033+00:00",
-  "live_check_status": "live"
- },
- {
   "slug": "verisite",
   "title": "Verisite",
   "short_description": "Paste your URL to get security findings for web apps explained in plain English",
@@ -535965,6 +535947,28 @@
   "live_check_status": "live"
  },
  {
+  "slug": "forclubandcountry",
+  "title": "For Club and Country",
+  "short_description": "Browse which club each 2026 World Cup player plays for, including all squads, groups, and schedule.",
+  "short_description_zh": "浏览每位2026 World Cup球员所在的俱乐部，包括所有球队、小组和赛程。",
+  "live_url": "https://forclubandcountry.football",
+  "primary_category": "utilities",
+  "tag_slugs": [
+   "sports",
+   "no-login",
+   "fun",
+   "data"
+  ],
+  "detected_stack": [
+   "Vercel"
+  ],
+  "is_featured": false,
+  "github_stars": null,
+  "recent_try_count": 0,
+  "published_at": "2026-07-01T15:23:22.302033+00:00",
+  "live_check_status": "live"
+ },
+ {
   "slug": "guest-camera-roll",
   "title": "Guest Camera Roll",
   "short_description": "Collect guest photos at events via a shared link or QR code.",
@@ -535984,53 +535988,6 @@
   "github_stars": null,
   "recent_try_count": 0,
   "published_at": "2026-07-01T15:23:22.302033+00:00",
-  "live_check_status": "live"
- },
- {
-  "slug": "game-buddy",
-  "title": "Game Buddy",
-  "short_description": "Play arcade Keepy-Uppy King and browse FIFA World Cup 2026 fixtures and scores.",
-  "short_description_zh": "玩街机Keepy-Uppy King游戏，浏览FIFA World Cup 2026的赛程和比分。",
-  "live_url": "https://www.game-buddy.co.uk",
-  "primary_category": "games_play",
-  "tag_slugs": [
-   "united-kingdom",
-   "fun",
-   "game",
-   "arcade"
-  ],
-  "detected_stack": [
-   "Vercel",
-   "Google Analytics"
-  ],
-  "is_featured": false,
-  "github_stars": null,
-  "recent_try_count": 0,
-  "published_at": "2026-07-01T14:55:03.674747+00:00",
-  "live_check_status": "live"
- },
- {
-  "slug": "mcprobe",
-  "title": "MCProbe",
-  "short_description": "Paste a URL to audit an MCP server and get a conformance score with fix recommendations.",
-  "short_description_zh": "粘贴URL来审计MCP服务器，获得符合性评分和修复建议。",
-  "live_url": "https://mcprobe.org",
-  "primary_category": "developer_tools",
-  "tag_slugs": [
-   "analytics",
-   "developer-tool",
-   "api",
-   "automation"
-  ],
-  "detected_stack": [
-   "Vercel",
-   "Next.js",
-   "Google Analytics"
-  ],
-  "is_featured": false,
-  "github_stars": 6,
-  "recent_try_count": 0,
-  "published_at": "2026-07-01T14:55:03.674747+00:00",
   "live_check_status": "live"
  },
  {
@@ -536104,6 +536061,53 @@
   ],
   "is_featured": false,
   "github_stars": null,
+  "recent_try_count": 0,
+  "published_at": "2026-07-01T14:55:03.674747+00:00",
+  "live_check_status": "live"
+ },
+ {
+  "slug": "game-buddy",
+  "title": "Game Buddy",
+  "short_description": "Play arcade Keepy-Uppy King and browse FIFA World Cup 2026 fixtures and scores.",
+  "short_description_zh": "玩街机Keepy-Uppy King游戏，浏览FIFA World Cup 2026的赛程和比分。",
+  "live_url": "https://www.game-buddy.co.uk",
+  "primary_category": "games_play",
+  "tag_slugs": [
+   "united-kingdom",
+   "fun",
+   "game",
+   "arcade"
+  ],
+  "detected_stack": [
+   "Vercel",
+   "Google Analytics"
+  ],
+  "is_featured": false,
+  "github_stars": null,
+  "recent_try_count": 0,
+  "published_at": "2026-07-01T14:55:03.674747+00:00",
+  "live_check_status": "live"
+ },
+ {
+  "slug": "mcprobe",
+  "title": "MCProbe",
+  "short_description": "Paste a URL to audit an MCP server and get a conformance score with fix recommendations.",
+  "short_description_zh": "粘贴URL来审计MCP服务器，获得符合性评分和修复建议。",
+  "live_url": "https://mcprobe.org",
+  "primary_category": "developer_tools",
+  "tag_slugs": [
+   "analytics",
+   "developer-tool",
+   "api",
+   "automation"
+  ],
+  "detected_stack": [
+   "Vercel",
+   "Next.js",
+   "Google Analytics"
+  ],
+  "is_featured": false,
+  "github_stars": 6,
   "recent_try_count": 0,
   "published_at": "2026-07-01T14:55:03.674747+00:00",
   "live_check_status": "live"
