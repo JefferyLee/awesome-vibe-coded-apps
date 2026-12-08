@@ -1,5 +1,77 @@
 [
  {
+  "slug": "downagain",
+  "title": "Is it down again? Hosting, cloud, database and AI API status, ranked · downagain",
+  "short_description": "Who went down, for how long, by their own admission. Live status and 90-day uptime for Vercel, Railway, Netlify, OpenAI, Anthropic and more.",
+  "live_url": "https://downagain.dev",
+  "published_at": "2026-10-24T19:59:41.769+00:00",
+  "updated_at": "2026-12-07T16:01:30.36462+00:00"
+ },
+ {
+  "slug": "zarek-tech",
+  "title": "Zarek — writes your launch. You press send.",
+  "short_description": "AI tool that generates product launch plans, social posts, and pitch targets, then verifies each listing went live.",
+  "live_url": "https://zarek.tech",
+  "published_at": "2026-08-27T02:30:45.265+00:00",
+  "updated_at": "2026-12-07T16:01:30.079868+00:00"
+ },
+ {
+  "slug": "only50-lol",
+  "title": "Only50 — 50 spots. Highest bid wins.",
+  "short_description": "Bid to earn and keep one of 50 leaderboard spots; outbid others to climb the ranks.",
+  "live_url": "https://only50.lol",
+  "published_at": "2026-08-26T01:32:38.153+00:00",
+  "updated_at": "2026-12-07T16:01:29.782854+00:00"
+ },
+ {
+  "slug": "wram-chat",
+  "title": "wram.chat — AI Judge Courtroom",
+  "short_description": "Challenge friends to AI-judged courtroom battles in a real-time multiplayer game.",
+  "live_url": "https://wram.chat",
+  "published_at": "2026-07-10T19:39:14.107+00:00",
+  "updated_at": "2026-12-07T16:01:29.497602+00:00"
+ },
+ {
+  "slug": "aurora-night-vercel",
+  "title": "Aurora Night",
+  "short_description": "https://t.co/z8MusDMcSv 哈哈，我也让AI做了一个极光+星空+海洋的 https://t.co/iT2VzNgsin",
+  "live_url": "https://aurora-night.vercel.app",
+  "published_at": "2026-10-19T21:15:30.232+00:00",
+  "updated_at": "2026-12-07T16:01:29.212803+00:00"
+ },
+ {
+  "slug": "eniyisi-lol",
+  "title": "Eniyisi — Şehrindeki iyi kişi ve işletmeleri keşfet",
+  "short_description": "Türkiye'nin 81 şehrinde iyi kişi ve işletmeleri keşfet, karşılaştır ve toplulukla seç.",
+  "live_url": "https://eniyisi.lol",
+  "published_at": "2026-08-24T02:32:42.593+00:00",
+  "updated_at": "2026-12-07T16:01:28.929881+00:00"
+ },
+ {
+  "slug": "prime-stream-willow-vercel",
+  "title": "prime-stream-willow-vercel",
+  "short_description": "AUSTRALIA 🇦🇺 VS ENGLAND 🏴󠁧󠁢󠁥󠁮󠁧󠁿 FOX🔥 https://t.co/jJzPAfYGWN SKY-NZ🔥 https://t.co/1yafGFRVME TNT-1🔥 https://t.co/gLSzB4P50q WILLOW 🔥 https://t.co/GsuJBucgf7 ALL IN ONE WEB🔥 https:/",
+  "live_url": "https://prime-stream-willow.vercel.app/?id=B0HQ6HNHXB",
+  "published_at": "2026-11-19T19:54:29.004+00:00",
+  "updated_at": "2026-12-07T16:01:28.632559+00:00"
+ },
+ {
+  "slug": "magnificent-brigadeiros-9476c9-netlify",
+  "title": "هادشي لي وقع معايا - البث المباشر والتسجيل",
+  "short_description": "https://t.co/NMvQcVelm8 you’re going to tell us your stories. And not just any stories—stories that if you told them to someone else, they’d call you a liar or laugh at you. We are",
+  "live_url": "https://magnificent-brigadeiros-9476c9.netlify.app/",
+  "published_at": "2026-11-19T19:29:59.714+00:00",
+  "updated_at": "2026-12-07T16:01:28.333149+00:00"
+ },
+ {
+  "slug": "cirvix",
+  "title": "Cirvix AgentControl — Enterprise AI Control Plane",
+  "short_description": "Cirvix checks every tool call an AI agent makes against policy before it runs, and records the decision in a tamper-evident chain. Local-first and self-hosted.",
+  "live_url": "https://Cirvix.com",
+  "published_at": "2026-09-06T01:52:39.385+00:00",
+  "updated_at": "2026-12-07T16:01:28.019075+00:00"
+ },
+ {
   "slug": "aiamazing-art",
   "title": "AI Amazing - Imagine. Generate. Amaze.",
   "short_description": "Turns text prompts into images and videos; the page describes commercial-grade output (not verified live).",
