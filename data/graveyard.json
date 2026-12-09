@@ -1,5 +1,141 @@
 [
  {
+  "slug": "zyva",
+  "title": "ZYVA — AI-powered IDE in the cloud and on your desktop",
+  "short_description": "AI-powered IDE running in browser or desktop with live code editor and design tools.",
+  "live_url": "https://zyva.dev",
+  "published_at": "2026-07-05T19:48:24.614+00:00",
+  "updated_at": "2026-12-08T16:01:46.24592+00:00"
+ },
+ {
+  "slug": "liamghennigan-github",
+  "title": "HyperFurion VK — Your voice is the keyboard",
+  "short_description": "System-wide voice input device that turns speech into text, edits, and terminal commands.",
+  "live_url": "https://liamghennigan.github.io/HyperFurion-VK/",
+  "published_at": "2026-07-05T05:54:42.313+00:00",
+  "updated_at": "2026-12-08T16:01:44.290577+00:00"
+ },
+ {
+  "slug": "evex-sh",
+  "title": "Install eve Agents with One Command · evex",
+  "short_description": "Browse, preview, and install community-built eve agents via npm.",
+  "live_url": "https://evex.sh",
+  "published_at": "2026-07-03T06:54:59.766+00:00",
+  "updated_at": "2026-12-08T16:01:43.523618+00:00"
+ },
+ {
+  "slug": "frontend-kohl-eight-66-vercel",
+  "title": "India Post | Online Quiz Portal",
+  "short_description": "India - From Independence To Today: A Journey Through Stamps ; Every stamp tells a story ; Test your knowledge, celebrate our heritage! Join the Quiz using the link below 👇🏻, https",
+  "live_url": "https://frontend-kohl-eight-66.vercel.app/employee/login?type=other",
+  "published_at": "2026-11-20T19:34:57.556+00:00",
+  "updated_at": "2026-12-08T16:01:36.556487+00:00"
+ },
+ {
+  "slug": "instamove-tech",
+  "title": "Instamovie - Discover Your Next Favorite Film",
+  "short_description": "AI-powered movie discovery platform",
+  "live_url": "https://www.instamove.tech/",
+  "published_at": "2026-07-02T20:50:49.38+00:00",
+  "updated_at": "2026-12-08T16:01:36.357715+00:00"
+ },
+ {
+  "slug": "x-cross-pxi-lovable",
+  "title": "X-CROSS — Cross Ideas. Discover Truth.",
+  "short_description": "X-CROSS AI chat: ask in Thai or English and get answers from OpenAI or Google Gemini, with Markdown, code and chat history.",
+  "live_url": "https://x-cross-pxi.lovable.app",
+  "published_at": "2026-11-20T19:37:17.933+00:00",
+  "updated_at": "2026-12-08T16:01:36.184851+00:00"
+ },
+ {
+  "slug": "sharper-ai",
+  "title": "Sharper AI | AI Office Assistant Built on Your Knowledge",
+  "short_description": "AI office assistant that automates tasks in coding, research, and presentations using your knowledge base.",
+  "live_url": "https://sharper-ai.co",
+  "published_at": "2026-07-20T19:21:21.952+00:00",
+  "updated_at": "2026-12-08T16:01:36.028443+00:00"
+ },
+ {
+  "slug": "pixel-perfect-storymaker-18-lovable",
+  "title": "بيت الثعلب 🦊 | رحلة مع سورة الزلزلة",
+  "short_description": "حكاية فرحان والثعلب مكّار بالمصري، بالصوت والرسوم، ومعاها سورة الزلزلة ودروس ونجوم دهب للأطفال.",
+  "live_url": "https://pixel-perfect-storymaker-18.lovable.app",
+  "published_at": "2026-11-21T19:11:38.111+00:00",
+  "updated_at": "2026-12-08T16:01:35.886485+00:00"
+ },
+ {
+  "slug": "justvibe-lol",
+  "title": "JustVibe — Pay. Rank. Just vibe.",
+  "short_description": "The permanent pay-to-rank board for internet products. Start at $1, top up anytime, and let the lifetime total decide the order.",
+  "live_url": "https://justvibe.lol",
+  "published_at": "2026-08-26T03:22:52.494+00:00",
+  "updated_at": "2026-12-08T16:01:35.735128+00:00"
+ },
+ {
+  "slug": "lifepilot-ai225-netlify",
+  "title": "LifePilot AI — Personal Life Assistant",
+  "short_description": "Personal life assistant powered by Google Gemini for conversational guidance, daily planning, budgeting, CV building, and goal tracking.",
+  "live_url": "https://lifepilot-ai225.netlify.app/",
+  "published_at": "2026-11-20T19:33:17.339+00:00",
+  "updated_at": "2026-12-08T16:01:35.590645+00:00"
+ },
+ {
+  "slug": "orlume-site",
+  "title": "AI Website Builder: Beautiful Sites in Seconds | Orlume",
+  "short_description": "Generates a publishable website from a text prompt, with no coding or design skills needed.",
+  "live_url": "https://orlume.site",
+  "published_at": "2026-10-09T21:25:29.506+00:00",
+  "updated_at": "2026-12-08T16:01:35.449063+00:00"
+ },
+ {
+  "slug": "wram-sprucekit",
+  "title": "wram.chat — AI Judge Courtroom",
+  "short_description": "Settle any dispute in a pixel courtroom. Argue your side against a friend or the AI lawyer — an AI judge rules in seconds.",
+  "live_url": "https://wram.sprucekit.app/",
+  "published_at": "2026-10-30T19:31:46.253+00:00",
+  "updated_at": "2026-12-08T16:01:35.296143+00:00"
+ },
+ {
+  "slug": "solana-pulse-gateway-1021990235790-us-central1-run",
+  "title": "Solana Pulse · Safety layer for AI agents on Solana",
+  "short_description": "Stop AI agents losing money on Solana: check transactions before signing, verify intent, vet tokens and explain failures. MCP and HTTP, pay per call with x402.",
+  "live_url": "https://solana-pulse-gateway-1021990235790.us-central1.run.app/",
+  "published_at": "2026-11-02T21:25:49.929+00:00",
+  "updated_at": "2026-12-08T16:01:35.110157+00:00"
+ },
+ {
+  "slug": "solosaas",
+  "title": "Distribution Engine for Solo Founders | SoloSaaS",
+  "short_description": "Finds X and Reddit threads where buyers describe a problem you solve, and drafts a reply for you.",
+  "live_url": "https://solosaas.co",
+  "published_at": "2026-08-27T03:55:19.364+00:00",
+  "updated_at": "2026-12-08T16:01:34.944851+00:00"
+ },
+ {
+  "slug": "vaulticks",
+  "title": "vaulticks.com",
+  "short_description": "Risk management tool for prop firm futures traders — track your drawdown across all your accounts in",
+  "live_url": "https://vaulticks.com/",
+  "published_at": "2026-08-10T02:33:50.415+00:00",
+  "updated_at": "2026-12-08T16:01:34.77989+00:00"
+ },
+ {
+  "slug": "crazy8-my",
+  "title": "Crazy8 — Sketch Your Ideas. 8 Minutes. 8 Ideas.",
+  "short_description": "Co-create 8 ideas in 8 minutes by sketching and voting with AI.",
+  "live_url": "https://crazy8.my",
+  "published_at": "2026-09-05T19:36:23.029+00:00",
+  "updated_at": "2026-12-08T16:01:34.620639+00:00"
+ },
+ {
+  "slug": "arkor",
+  "title": "Arkor: Build a custom model with your coding agent",
+  "short_description": "A TypeScript framework for training and deploying custom ML models on managed GPUs, driven by a coding agent.",
+  "live_url": "https://arkor.ai/",
+  "published_at": "2026-07-23T01:12:56.464+00:00",
+  "updated_at": "2026-12-08T16:01:34.443968+00:00"
+ },
+ {
   "slug": "downagain",
   "title": "Is it down again? Hosting, cloud, database and AI API status, ranked · downagain",
   "short_description": "Who went down, for how long, by their own admission. Live status and 90-day uptime for Vercel, Railway, Netlify, OpenAI, Anthropic and more.",
@@ -1134,30 +1270,6 @@
   "live_url": "https://calledit2.lovable.app/",
   "published_at": "2026-10-22T19:20:37.09+00:00",
   "updated_at": "2026-12-05T16:01:14.185583+00:00"
- },
- {
-  "slug": "zyva",
-  "title": "ZYVA — AI-powered IDE in the cloud and on your desktop",
-  "short_description": "AI-powered IDE running in browser or desktop with live code editor and design tools.",
-  "live_url": "https://zyva.dev",
-  "published_at": "2026-07-05T19:48:24.614+00:00",
-  "updated_at": "2026-12-04T16:01:20.269128+00:00"
- },
- {
-  "slug": "liamghennigan-github",
-  "title": "HyperFurion VK — Your voice is the keyboard",
-  "short_description": "System-wide voice input device that turns speech into text, edits, and terminal commands.",
-  "live_url": "https://liamghennigan.github.io/HyperFurion-VK/",
-  "published_at": "2026-07-05T05:54:42.313+00:00",
-  "updated_at": "2026-12-04T16:01:18.484459+00:00"
- },
- {
-  "slug": "evex-sh",
-  "title": "Install eve Agents with One Command · evex",
-  "short_description": "Browse, preview, and install community-built eve agents via npm.",
-  "live_url": "https://evex.sh",
-  "published_at": "2026-07-03T06:54:59.766+00:00",
-  "updated_at": "2026-12-04T16:01:17.941929+00:00"
  },
  {
   "slug": "agegap-info",
