@@ -1,11 +1,19 @@
 [
  {
+  "slug": "slopcop-adriankrebs-ch",
+  "title": "Design Slop Cop: how AI-generated does this website look?",
+  "short_description": "Scan websites for AI design patterns and score how AI-generated their design looks.",
+  "live_url": "https://slopcop.adriankrebs.ch",
+  "published_at": "2026-07-07T19:17:40.2+00:00",
+  "updated_at": "2026-12-09T16:02:21.555314+00:00"
+ },
+ {
   "slug": "zyva",
   "title": "ZYVA — AI-powered IDE in the cloud and on your desktop",
   "short_description": "AI-powered IDE running in browser or desktop with live code editor and design tools.",
   "live_url": "https://zyva.dev",
   "published_at": "2026-07-05T19:48:24.614+00:00",
-  "updated_at": "2026-12-08T16:01:46.24592+00:00"
+  "updated_at": "2026-12-09T16:02:12.641285+00:00"
  },
  {
   "slug": "liamghennigan-github",
@@ -13,7 +21,7 @@
   "short_description": "System-wide voice input device that turns speech into text, edits, and terminal commands.",
   "live_url": "https://liamghennigan.github.io/HyperFurion-VK/",
   "published_at": "2026-07-05T05:54:42.313+00:00",
-  "updated_at": "2026-12-08T16:01:44.290577+00:00"
+  "updated_at": "2026-12-09T16:02:09.16344+00:00"
  },
  {
   "slug": "evex-sh",
@@ -21,7 +29,39 @@
   "short_description": "Browse, preview, and install community-built eve agents via npm.",
   "live_url": "https://evex.sh",
   "published_at": "2026-07-03T06:54:59.766+00:00",
-  "updated_at": "2026-12-08T16:01:43.523618+00:00"
+  "updated_at": "2026-12-09T16:02:07.988059+00:00"
+ },
+ {
+  "slug": "layout-im",
+  "title": "Layout - Pro Layouts for the AI-Built Web",
+  "short_description": "Browse designer-made React and Tailwind section prompts to copy into an AI assistant.",
+  "live_url": "https://layout.im",
+  "published_at": "2026-11-01T23:21:04.322+00:00",
+  "updated_at": "2026-12-09T16:01:48.694763+00:00"
+ },
+ {
+  "slug": "dashing-gelato-b7c469-netlify",
+  "title": "月雫ノワール ― バンサバ型試作2",
+  "short_description": "ブラウザで遊べるサバイバルゲーム作りました。 紹介動画：https://t.co/tO5yJI6JLv ゲームはこちら：https://t.co/qfiasSXIG3 #ブラウザゲーム #フリーゲーム",
+  "live_url": "https://dashing-gelato-b7c469.netlify.app",
+  "published_at": "2026-11-24T22:20:38.906+00:00",
+  "updated_at": "2026-12-09T16:01:48.298676+00:00"
+ },
+ {
+  "slug": "simgen",
+  "title": "AI Agent Security Scan for AI-Built Sites and Apps | AgentDecoy",
+  "short_description": "Free scan that checks an AI-built site or app for leaked keys, exposed AI tool configs, open MCP servers, and open databases.",
+  "live_url": "https://simgen.dev/agentdecoy",
+  "published_at": "2026-10-26T01:07:56.181+00:00",
+  "updated_at": "2026-12-09T16:01:47.906818+00:00"
+ },
+ {
+  "slug": "okf-eullrich",
+  "title": "OKF Tool – create, browse and chat with an Open Knowledge Format",
+  "short_description": "Upload data bundles, visualize as knowledge graphs, and query with AI-powered chat.",
+  "live_url": "https://okf.eullrich.com/",
+  "published_at": "2026-08-04T01:24:31.733+00:00",
+  "updated_at": "2026-12-09T16:01:47.484866+00:00"
  },
  {
   "slug": "frontend-kohl-eight-66-vercel",
@@ -9142,14 +9182,6 @@
   "live_url": "https://betaer.github.io/AISignalGuard/",
   "published_at": "2026-07-09T19:43:20.544+00:00",
   "updated_at": "2026-11-26T16:02:44.77969+00:00"
- },
- {
-  "slug": "slopcop-adriankrebs-ch",
-  "title": "Design Slop Cop: how AI-generated does this website look?",
-  "short_description": "Scan websites for AI design patterns and score how AI-generated their design looks.",
-  "live_url": "https://slopcop.adriankrebs.ch",
-  "published_at": "2026-07-07T19:17:40.2+00:00",
-  "updated_at": "2026-11-26T16:02:41.876373+00:00"
  },
  {
   "slug": "cuff",
