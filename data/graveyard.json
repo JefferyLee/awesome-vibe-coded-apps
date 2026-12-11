@@ -1,5 +1,93 @@
 [
  {
+  "slug": "aislopp",
+  "title": "AISlopp: Prompt to AI Video Clips",
+  "short_description": "Type a text prompt to generate short AI video clips with characters and effects.",
+  "live_url": "https://AISlopp.com",
+  "published_at": "2026-09-19T02:08:01.405+00:00",
+  "updated_at": "2026-12-10T16:01:47.497447+00:00"
+ },
+ {
+  "slug": "borderly-tech",
+  "title": "Borderly | Export Readiness Dashboard",
+  "short_description": "Production-grade export management for SMEs",
+  "live_url": "https://borderly.tech",
+  "published_at": "2026-09-06T01:58:24.61+00:00",
+  "updated_at": "2026-12-10T16:01:47.12645+00:00"
+ },
+ {
+  "slug": "meridian-embarko",
+  "title": "Meridian",
+  "short_description": "Capital of Australia? Not Sydney. It's Canberra. I built Meridian to master all 195 capitals with flashcards, quizzes & a live map—deployed in 1 prompt via Claude Code. Try it: htt",
+  "live_url": "https://meridian.embarko.app",
+  "published_at": "2026-11-21T20:09:46.684+00:00",
+  "updated_at": "2026-12-10T16:01:46.76584+00:00"
+ },
+ {
+  "slug": "shoud-online",
+  "title": "shoud.online — 100+ AI Executives, Each With Their Own Computer | From ₹649",
+  "short_description": "Hire a persistent AI executive with its own Linux machine, browser, Python, shell, and files.",
+  "live_url": "https://shoud.online",
+  "published_at": "2026-10-04T22:15:26.242+00:00",
+  "updated_at": "2026-12-10T16:01:46.419231+00:00"
+ },
+ {
+  "slug": "bidawall",
+  "title": "bidawall. Own a square of a real wall.",
+  "short_description": "The walls of a private home, inside and out, sold in 40 cm squares by auction. Your logo is laser-engraved into a metal plate and stays for good. Pay in crypto or by bank transfer.",
+  "live_url": "https://bidawall.com",
+  "published_at": "2026-11-15T19:34:11.806+00:00",
+  "updated_at": "2026-12-10T16:01:46.072665+00:00"
+ },
+ {
+  "slug": "nexonoa",
+  "title": "NexoNOA",
+  "short_description": "Encontrá proveedores mineros verificados del NOA que tu sistema de compras no conoce, y cumplí el 20% de gasto local que exige el RIGI.",
+  "live_url": "https://nexonoa.app",
+  "published_at": "2026-09-06T01:58:41.48+00:00",
+  "updated_at": "2026-12-10T16:01:45.722888+00:00"
+ },
+ {
+  "slug": "raspy-puppet-33m5l-ship-place",
+  "title": "Polaris — Your life's north star",
+  "short_description": "@hakimuddinkika Building Polaris 🧠🌿✨💪 A premium Habit Tracker & Life OS template. Clean design, RPG mechanics under the hood. Live demo: https://t.co/dxuyHfz5kQ Source code: https:",
+  "live_url": "https://raspy-puppet-33m5l.ship.place",
+  "published_at": "2026-11-21T20:40:54.195+00:00",
+  "updated_at": "2026-12-10T16:01:45.339279+00:00"
+ },
+ {
+  "slug": "incomplete-meaning-pen-dust-trycloudflare",
+  "title": "紫微命盘 · 传统紫微斗数在线排盘与解读",
+  "short_description": "免费在线紫微斗数排盘：十四主星、十二宫位、四化格局一目了然；提供白话解读、AI 深度问答与解读视频，帮你认识自己、把握当下。",
+  "live_url": "https://incomplete-meaning-pen-dust.trycloudflare.com",
+  "published_at": "2026-11-21T20:40:20.409+00:00",
+  "updated_at": "2026-12-10T16:01:44.977114+00:00"
+ },
+ {
+  "slug": "rug-check-1021990235790-us-central1-run",
+  "title": "Solana Rug Pull Checker — Free Solana Token Safety Check",
+  "short_description": "Free Solana token safety check. Paste a token address to check for rug pulls — liquidity the creator can pull, insider wallets, honeypots that block selling, and mint or freeze tra",
+  "live_url": "https://rug-check-1021990235790.us-central1.run.app/",
+  "published_at": "2026-11-21T20:05:25.211+00:00",
+  "updated_at": "2026-12-10T16:01:44.611906+00:00"
+ },
+ {
+  "slug": "drain-check-1021990235790-us-central1-run",
+  "title": "Solana Wallet Drain Checker — Where Did My SOL Go? Free Wallet Trace",
+  "short_description": "Wallet drained? Free Solana wallet trace: paste the address to see where the money went, which wallet took it, and whether it matches a sweeper drain or address poisoning. Read-onl",
+  "live_url": "https://drain-check-1021990235790.us-central1.run.app/",
+  "published_at": "2026-11-21T20:03:07.629+00:00",
+  "updated_at": "2026-12-10T16:01:44.270413+00:00"
+ },
+ {
+  "slug": "trone-lol",
+  "title": "TRONE — Rule the world. Until someone outbids you.",
+  "short_description": "Claim the digital throne of a city, a country, a continent — or the world. Hold it until a higher bid takes it from you.",
+  "live_url": "https://trone.lol",
+  "published_at": "2026-08-26T01:30:20.466+00:00",
+  "updated_at": "2026-12-10T16:01:43.878996+00:00"
+ },
+ {
   "slug": "slopcop-adriankrebs-ch",
   "title": "Design Slop Cop: how AI-generated does this website look?",
   "short_description": "Scan websites for AI design patterns and score how AI-generated their design looks.",
