@@ -1,5 +1,109 @@
 [
  {
+  "slug": "slopcop-adriankrebs-ch",
+  "title": "Design Slop Cop: how AI-generated does this website look?",
+  "short_description": "Scan websites for AI design patterns and score how AI-generated their design looks.",
+  "live_url": "https://slopcop.adriankrebs.ch",
+  "published_at": "2026-07-07T19:17:40.2+00:00",
+  "updated_at": "2026-12-11T16:01:23.742593+00:00"
+ },
+ {
+  "slug": "zyva",
+  "title": "ZYVA — AI-powered IDE in the cloud and on your desktop",
+  "short_description": "AI-powered IDE running in browser or desktop with live code editor and design tools.",
+  "live_url": "https://zyva.dev",
+  "published_at": "2026-07-05T19:48:24.614+00:00",
+  "updated_at": "2026-12-11T16:01:18.683806+00:00"
+ },
+ {
+  "slug": "liamghennigan-github",
+  "title": "HyperFurion VK — Your voice is the keyboard",
+  "short_description": "System-wide voice input device that turns speech into text, edits, and terminal commands.",
+  "live_url": "https://liamghennigan.github.io/HyperFurion-VK/",
+  "published_at": "2026-07-05T05:54:42.313+00:00",
+  "updated_at": "2026-12-11T16:01:17.017505+00:00"
+ },
+ {
+  "slug": "evex-sh",
+  "title": "Install eve Agents with One Command · evex",
+  "short_description": "Browse, preview, and install community-built eve agents via npm.",
+  "live_url": "https://evex.sh",
+  "published_at": "2026-07-03T06:54:59.766+00:00",
+  "updated_at": "2026-12-11T16:01:16.512378+00:00"
+ },
+ {
+  "slug": "equarank",
+  "title": "EquaRank — Math Practice from Arithmetic to IMO",
+  "short_description": "Practice 8k+ math problems with instant symbolic checking — roadmaps from arithmetic to IMO, timed mocks, and a ranked ladder.",
+  "live_url": "https://equarank.com",
+  "published_at": "2026-10-05T21:06:45.639+00:00",
+  "updated_at": "2026-12-11T16:01:11.313233+00:00"
+ },
+ {
+  "slug": "spontaneous-licorice-b83ac3-netlify",
+  "title": "IKMI 익미 — 익명 미션함",
+  "short_description": "https://t.co/JOdxD5DxXF 미션주면 수행해줌",
+  "live_url": "https://spontaneous-licorice-b83ac3.netlify.app/?u=openslut",
+  "published_at": "2026-10-21T20:46:14.365+00:00",
+  "updated_at": "2026-12-11T16:01:11.099066+00:00"
+ },
+ {
+  "slug": "surface-veridome",
+  "title": "Veridome Surface | Security Layer for Apps Built with AI",
+  "short_description": "Scans AI-built app deployments for security issues and generates fixes.",
+  "live_url": "https://surface.veridome.io/",
+  "published_at": "2026-07-27T01:09:01.082+00:00",
+  "updated_at": "2026-12-11T16:01:10.890057+00:00"
+ },
+ {
+  "slug": "poetic-gelato-0be841-netlify",
+  "title": "押させないゲーム",
+  "short_description": "『絶対に押させない「同意します」ボタン』で全クリア（カモ認定）しました。 #クソゲー #バカゲー https://t.co/voVrBASKEK",
+  "live_url": "https://poetic-gelato-0be841.netlify.app/",
+  "published_at": "2026-11-22T19:42:20.513+00:00",
+  "updated_at": "2026-12-11T16:01:10.7396+00:00"
+ },
+ {
+  "slug": "campusconnectt1-vercel",
+  "title": "CampusConnect",
+  "short_description": "CampusConnect helps students meet their people, join campus communities, and discover opportunities.",
+  "live_url": "https://campusconnectt1.vercel.app/",
+  "published_at": "2026-11-15T20:29:49.962+00:00",
+  "updated_at": "2026-12-11T16:01:10.580436+00:00"
+ },
+ {
+  "slug": "logsu-duckdns",
+  "title": "Logsu — SIWES Logbook Tracker",
+  "short_description": "AI-powered logbook app for SIWES students to refine daily notes and generate training plans from curriculum.",
+  "live_url": "https://logsu.duckdns.org",
+  "published_at": "2026-07-29T19:52:43.229+00:00",
+  "updated_at": "2026-12-11T16:01:10.430653+00:00"
+ },
+ {
+  "slug": "shader-learn",
+  "title": "GLSL 学习平台 - Shader 学习 - Shader 学习",
+  "short_description": "掌握现代图形编程技能，通过实战练习深入理解 GLSL 着色器开发。从基础语法到高级特效，打造属于你的视觉作品。",
+  "live_url": "https://shader-learn.com/zh/learn",
+  "published_at": "2026-11-15T20:59:11.876+00:00",
+  "updated_at": "2026-12-11T16:01:10.265052+00:00"
+ },
+ {
+  "slug": "districtworlds2-base44",
+  "title": "Easten — Parcours der 205 Welten",
+  "short_description": "Springe durch 205 einzigartige 3D-Welten – jede mit eigener Musik, Shop und Multiplayer.",
+  "live_url": "https://districtworlds2.base44.app",
+  "published_at": "2026-11-15T20:57:21.081+00:00",
+  "updated_at": "2026-12-11T16:01:10.09304+00:00"
+ },
+ {
+  "slug": "bitcoinshipbattles-silvershot",
+  "title": "Bitcoin Ship Battles: live BTC trades and liquidations as a 3D space battle",
+  "short_description": "Watch Bitcoin's live order flow as a 3D space battle. Trades are shots between bull and bear fleets, liquidations destroy ships, and big ones bring a death star.",
+  "live_url": "https://bitcoinshipbattles.silvershot.xyz",
+  "published_at": "2026-10-05T19:26:33.528+00:00",
+  "updated_at": "2026-12-11T16:01:09.903363+00:00"
+ },
+ {
   "slug": "aislopp",
   "title": "AISlopp: Prompt to AI Video Clips",
   "short_description": "Type a text prompt to generate short AI video clips with characters and effects.",
@@ -86,38 +190,6 @@
   "live_url": "https://trone.lol",
   "published_at": "2026-08-26T01:30:20.466+00:00",
   "updated_at": "2026-12-10T16:01:43.878996+00:00"
- },
- {
-  "slug": "slopcop-adriankrebs-ch",
-  "title": "Design Slop Cop: how AI-generated does this website look?",
-  "short_description": "Scan websites for AI design patterns and score how AI-generated their design looks.",
-  "live_url": "https://slopcop.adriankrebs.ch",
-  "published_at": "2026-07-07T19:17:40.2+00:00",
-  "updated_at": "2026-12-09T16:02:21.555314+00:00"
- },
- {
-  "slug": "zyva",
-  "title": "ZYVA — AI-powered IDE in the cloud and on your desktop",
-  "short_description": "AI-powered IDE running in browser or desktop with live code editor and design tools.",
-  "live_url": "https://zyva.dev",
-  "published_at": "2026-07-05T19:48:24.614+00:00",
-  "updated_at": "2026-12-09T16:02:12.641285+00:00"
- },
- {
-  "slug": "liamghennigan-github",
-  "title": "HyperFurion VK — Your voice is the keyboard",
-  "short_description": "System-wide voice input device that turns speech into text, edits, and terminal commands.",
-  "live_url": "https://liamghennigan.github.io/HyperFurion-VK/",
-  "published_at": "2026-07-05T05:54:42.313+00:00",
-  "updated_at": "2026-12-09T16:02:09.16344+00:00"
- },
- {
-  "slug": "evex-sh",
-  "title": "Install eve Agents with One Command · evex",
-  "short_description": "Browse, preview, and install community-built eve agents via npm.",
-  "live_url": "https://evex.sh",
-  "published_at": "2026-07-03T06:54:59.766+00:00",
-  "updated_at": "2026-12-09T16:02:07.988059+00:00"
  },
  {
   "slug": "layout-im",
