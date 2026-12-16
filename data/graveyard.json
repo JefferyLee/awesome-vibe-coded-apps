@@ -1,5 +1,85 @@
 [
  {
+  "slug": "veluna-colors-vercel",
+  "title": "Veluna Colors — Tailwind CSS Color Palette Generator & Perceptual Scale Engine",
+  "short_description": "Generates an 11-step Tailwind CSS color scale from a brand color and checks WCAG contrast ratios with live UI previews.",
+  "live_url": "https://veluna-colors.vercel.app",
+  "published_at": "2026-11-30T20:15:38.793+00:00",
+  "updated_at": "2026-12-15T16:01:42.560803+00:00"
+ },
+ {
+  "slug": "sprintgauge",
+  "title": "SprintGauge",
+  "short_description": "Identifica gli scostamenti tra la capacity dichiarata e le ore effettivamente tracciate su Azure DevOps, così puoi verificarli con la persona giusta.",
+  "live_url": "https://sprintgauge.com",
+  "published_at": "2026-08-04T01:13:16.966+00:00",
+  "updated_at": "2026-12-15T16:01:42.218798+00:00"
+ },
+ {
+  "slug": "docuqueue",
+  "title": "The Deterministic Document Layer for AI Agents | DocuQueue MCP",
+  "short_description": "Document processing layer for AI agent integrations via Model Context Protocol.",
+  "live_url": "https://docuqueue.com/mcp",
+  "published_at": "2026-08-06T19:57:44.913+00:00",
+  "updated_at": "2026-12-15T16:01:41.875598+00:00"
+ },
+ {
+  "slug": "seviqai",
+  "title": "Seviq AI — Find Out Why AI Search Ignores Your Product (and Fix It)",
+  "short_description": "Analyzes why AI search engines ignore a product page and generates code to fix it.",
+  "live_url": "https://seviqai.com",
+  "published_at": "2026-07-05T22:19:13.029+00:00",
+  "updated_at": "2026-12-15T16:01:41.542985+00:00"
+ },
+ {
+  "slug": "nothings-wtf",
+  "title": "nothings.wtf — pay for nothing, get nothing, be seen",
+  "short_description": "There is no product, no service and no delivery. You pay, you receive nothing, and your name takes a numbered slot on the wall. 1111 slots exist, and 20% of everything pays for sur",
+  "live_url": "https://nothings.wtf",
+  "published_at": "2026-09-10T03:20:37.328+00:00",
+  "updated_at": "2026-12-15T16:01:41.196199+00:00"
+ },
+ {
+  "slug": "deal-intelligence-app-vercel",
+  "title": "Deal Intelligence | Deal signals you can audit",
+  "short_description": "Look up company signals, private-market deals, investors, financial statements and country risk across African and US markets.",
+  "live_url": "https://deal-intelligence-app.vercel.app/?v=3",
+  "published_at": "2026-10-25T19:44:55.266+00:00",
+  "updated_at": "2026-12-15T16:01:40.856617+00:00"
+ },
+ {
+  "slug": "enduser",
+  "title": "END USER: AI Chip Smuggling Sim, Free in Your Browser",
+  "short_description": "Run a back-room repair shop: buy AI chips, spot re-marked GPUs and fakes, sell them, and avoid getting caught.",
+  "live_url": "https://enduser.fun/?src=hn",
+  "published_at": "2026-11-25T01:59:15.797+00:00",
+  "updated_at": "2026-12-15T16:01:40.511689+00:00"
+ },
+ {
+  "slug": "rugged-mk1-vercel",
+  "title": "Rugged MK-1 // A field-terminal skin for Video.js",
+  "short_description": "Rugged MK-1: a field-terminal skin for the Video.js v10 player, built to hold up over any footage, on any screen. By Pedro Costa.",
+  "live_url": "https://rugged-mk1.vercel.app",
+  "published_at": "2026-11-17T22:15:20.923+00:00",
+  "updated_at": "2026-12-15T16:01:40.17927+00:00"
+ },
+ {
+  "slug": "bodhi-blocks-vercel",
+  "title": "Bodhi Blocks",
+  "short_description": "A casual phone game created through AI vibe coding.",
+  "live_url": "https://bodhi-blocks.vercel.app/bodhi-blocks",
+  "published_at": "2026-09-11T20:01:07.22+00:00",
+  "updated_at": "2026-12-15T16:01:39.836658+00:00"
+ },
+ {
+  "slug": "dashboard-talocode-site",
+  "title": "Talocode Dashboard",
+  "short_description": "Create projects and manage API keys to integrate Talocode with coding agents like Claude Code and Cursor.",
+  "live_url": "https://dashboard.talocode.site",
+  "published_at": "2026-09-05T19:41:19.464+00:00",
+  "updated_at": "2026-12-15T16:01:39.487936+00:00"
+ },
+ {
   "slug": "aiboard-lol",
   "title": "aiboard.lol — pay to rank AI products",
   "short_description": "A public leaderboard for AI products. Higher bid, higher rank. No ads, no accounts.",
