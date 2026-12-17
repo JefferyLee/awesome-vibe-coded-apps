@@ -1,5 +1,85 @@
 [
  {
+  "slug": "slopcop-adriankrebs-ch",
+  "title": "Design Slop Cop: how AI-generated does this website look?",
+  "short_description": "Scan websites for AI design patterns and score how AI-generated their design looks.",
+  "live_url": "https://slopcop.adriankrebs.ch",
+  "published_at": "2026-07-07T19:17:40.2+00:00",
+  "updated_at": "2026-12-16T16:01:44.45336+00:00"
+ },
+ {
+  "slug": "zyva",
+  "title": "ZYVA — AI-powered IDE in the cloud and on your desktop",
+  "short_description": "AI-powered IDE running in browser or desktop with live code editor and design tools.",
+  "live_url": "https://zyva.dev",
+  "published_at": "2026-07-05T19:48:24.614+00:00",
+  "updated_at": "2026-12-16T16:01:39.074651+00:00"
+ },
+ {
+  "slug": "liamghennigan-github",
+  "title": "HyperFurion VK — Your voice is the keyboard",
+  "short_description": "System-wide voice input device that turns speech into text, edits, and terminal commands.",
+  "live_url": "https://liamghennigan.github.io/HyperFurion-VK/",
+  "published_at": "2026-07-05T05:54:42.313+00:00",
+  "updated_at": "2026-12-16T16:01:37.2951+00:00"
+ },
+ {
+  "slug": "evex-sh",
+  "title": "Install eve Agents with One Command · evex",
+  "short_description": "Browse, preview, and install community-built eve agents via npm.",
+  "live_url": "https://evex.sh",
+  "published_at": "2026-07-03T06:54:59.766+00:00",
+  "updated_at": "2026-12-16T16:01:36.734624+00:00"
+ },
+ {
+  "slug": "crossstitchpatternmaker",
+  "title": "Free Cross Stitch Pattern Maker | StitchCraft",
+  "short_description": "Convert photos into cross stitch patterns with automatic DMC thread color recommendations.",
+  "live_url": "https://crossstitchpatternmaker.app",
+  "published_at": "2026-09-01T19:24:39.371+00:00",
+  "updated_at": "2026-12-16T16:01:31.429972+00:00"
+ },
+ {
+  "slug": "magictoolshup-online",
+  "title": "MiragePDF Pro | Free & Private PDF Tools – Merge, Split, Compress, Sign",
+  "short_description": "Merge, split, compress, and sign PDF files in the browser for free.",
+  "live_url": "https://www.magictoolshup.online/",
+  "published_at": "2026-08-06T01:35:38.569+00:00",
+  "updated_at": "2026-12-16T16:01:31.233821+00:00"
+ },
+ {
+  "slug": "neocrew",
+  "title": "AI App Builder for Founders and Agencies | NeoCrew AI",
+  "short_description": "NeoCrew AI takes your idea through Discover, Design, Blueprint and Build to a live, tested app, with your approval at every stage, then keeps it running.",
+  "live_url": "https://neocrew.ai/",
+  "published_at": "2026-12-04T22:54:10.703+00:00",
+  "updated_at": "2026-12-16T16:01:31.022054+00:00"
+ },
+ {
+  "slug": "shiproof",
+  "title": "Shiproof — Production rescue for AI-built apps",
+  "short_description": "You built it with Lovable, Bolt, Cursor or Replit. We make it secure, fast and reliable enough for real users — in 7 days, at a fixed price, without a rewrite. We also build new we",
+  "live_url": "https://shiproof.dev",
+  "published_at": "2026-11-10T21:36:22.09+00:00",
+  "updated_at": "2026-12-16T16:01:30.846456+00:00"
+ },
+ {
+  "slug": "citerush",
+  "title": "CiteRush AI — AEO, GEO & 16-Point Technical SEO Suite",
+  "short_description": "Audits website architecture and evaluates AEO, GEO and Google EEAT signals for AI search citations.",
+  "live_url": "https://citerush.com/",
+  "published_at": "2026-09-18T23:23:21.344+00:00",
+  "updated_at": "2026-12-16T16:01:30.684403+00:00"
+ },
+ {
+  "slug": "claudepad-family",
+  "title": "AgentPad — Launch a coin for your Muse agent",
+  "short_description": "Cute META-backed launchpad for Muse agents. Every launch. META paired. Pons V2.",
+  "live_url": "https://claudepad.family",
+  "published_at": "2026-09-18T23:14:30.288+00:00",
+  "updated_at": "2026-12-16T16:01:30.479607+00:00"
+ },
+ {
   "slug": "veluna-colors-vercel",
   "title": "Veluna Colors — Tailwind CSS Color Palette Generator & Perceptual Scale Engine",
   "short_description": "Generates an 11-step Tailwind CSS color scale from a brand color and checks WCAG contrast ratios with live UI previews.",
@@ -1318,38 +1398,6 @@
   "live_url": "https://stocks-llm.com/",
   "published_at": "2026-08-18T01:04:48.468+00:00",
   "updated_at": "2026-12-12T16:01:23.479598+00:00"
- },
- {
-  "slug": "slopcop-adriankrebs-ch",
-  "title": "Design Slop Cop: how AI-generated does this website look?",
-  "short_description": "Scan websites for AI design patterns and score how AI-generated their design looks.",
-  "live_url": "https://slopcop.adriankrebs.ch",
-  "published_at": "2026-07-07T19:17:40.2+00:00",
-  "updated_at": "2026-12-11T16:01:23.742593+00:00"
- },
- {
-  "slug": "zyva",
-  "title": "ZYVA — AI-powered IDE in the cloud and on your desktop",
-  "short_description": "AI-powered IDE running in browser or desktop with live code editor and design tools.",
-  "live_url": "https://zyva.dev",
-  "published_at": "2026-07-05T19:48:24.614+00:00",
-  "updated_at": "2026-12-11T16:01:18.683806+00:00"
- },
- {
-  "slug": "liamghennigan-github",
-  "title": "HyperFurion VK — Your voice is the keyboard",
-  "short_description": "System-wide voice input device that turns speech into text, edits, and terminal commands.",
-  "live_url": "https://liamghennigan.github.io/HyperFurion-VK/",
-  "published_at": "2026-07-05T05:54:42.313+00:00",
-  "updated_at": "2026-12-11T16:01:17.017505+00:00"
- },
- {
-  "slug": "evex-sh",
-  "title": "Install eve Agents with One Command · evex",
-  "short_description": "Browse, preview, and install community-built eve agents via npm.",
-  "live_url": "https://evex.sh",
-  "published_at": "2026-07-03T06:54:59.766+00:00",
-  "updated_at": "2026-12-11T16:01:16.512378+00:00"
  },
  {
   "slug": "equarank",
