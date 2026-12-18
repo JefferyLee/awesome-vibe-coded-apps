@@ -1,19 +1,11 @@
 [
  {
-  "slug": "slopcop-adriankrebs-ch",
-  "title": "Design Slop Cop: how AI-generated does this website look?",
-  "short_description": "Scan websites for AI design patterns and score how AI-generated their design looks.",
-  "live_url": "https://slopcop.adriankrebs.ch",
-  "published_at": "2026-07-07T19:17:40.2+00:00",
-  "updated_at": "2026-12-16T16:01:44.45336+00:00"
- },
- {
   "slug": "zyva",
   "title": "ZYVA — AI-powered IDE in the cloud and on your desktop",
   "short_description": "AI-powered IDE running in browser or desktop with live code editor and design tools.",
   "live_url": "https://zyva.dev",
   "published_at": "2026-07-05T19:48:24.614+00:00",
-  "updated_at": "2026-12-16T16:01:39.074651+00:00"
+  "updated_at": "2026-12-17T16:01:43.159134+00:00"
  },
  {
   "slug": "liamghennigan-github",
@@ -21,7 +13,7 @@
   "short_description": "System-wide voice input device that turns speech into text, edits, and terminal commands.",
   "live_url": "https://liamghennigan.github.io/HyperFurion-VK/",
   "published_at": "2026-07-05T05:54:42.313+00:00",
-  "updated_at": "2026-12-16T16:01:37.2951+00:00"
+  "updated_at": "2026-12-17T16:01:41.437855+00:00"
  },
  {
   "slug": "evex-sh",
@@ -29,7 +21,111 @@
   "short_description": "Browse, preview, and install community-built eve agents via npm.",
   "live_url": "https://evex.sh",
   "published_at": "2026-07-03T06:54:59.766+00:00",
-  "updated_at": "2026-12-16T16:01:36.734624+00:00"
+  "updated_at": "2026-12-17T16:01:40.949218+00:00"
+ },
+ {
+  "slug": "runzora",
+  "title": "Runzora — Your Race, Engineered",
+  "short_description": "Runzora writes a science-based race plan and coaches you through Telegram. Personalized paces, periodization, daily reminders, Strava sync.",
+  "live_url": "https://Runzora.pro",
+  "published_at": "2026-09-19T01:50:59.382+00:00",
+  "updated_at": "2026-12-17T16:01:35.761812+00:00"
+ },
+ {
+  "slug": "design-fastaiapi",
+  "title": "创作画布 — FastDesign",
+  "short_description": "An infinite canvas for generating images with gpt-image models and reshaping generated character faces.",
+  "live_url": "https://design.fastaiapi.cloud/canvas",
+  "published_at": "2026-10-04T19:29:31.829+00:00",
+  "updated_at": "2026-12-17T16:01:35.585145+00:00"
+ },
+ {
+  "slug": "influnexpdfs",
+  "title": "PDF Tools - Modern Browser-Based PDF Operations",
+  "short_description": "Browser-based tools for editing, converting, and managing PDF documents.",
+  "live_url": "https://influnexpdfs.com/",
+  "published_at": "2026-07-29T01:16:29.377+00:00",
+  "updated_at": "2026-12-17T16:01:35.419272+00:00"
+ },
+ {
+  "slug": "helpmeretire-online",
+  "title": "HELP ME RETIRE",
+  "short_description": "I don't want to work anymore. You can fix this.",
+  "live_url": "https://helpmeretire.online",
+  "published_at": "2026-09-06T02:47:02.677+00:00",
+  "updated_at": "2026-12-17T16:01:35.243467+00:00"
+ },
+ {
+  "slug": "about-orbitos-lol",
+  "title": "Orbit OS | Web OS",
+  "short_description": "Open a browser-based OS with multitasking windows, a terminal, a package manager, and 90+ apps.",
+  "live_url": "https://about.orbitos.lol",
+  "published_at": "2026-08-29T19:45:41.736+00:00",
+  "updated_at": "2026-12-17T16:01:35.078549+00:00"
+ },
+ {
+  "slug": "locus-garden",
+  "title": "locus.garden",
+  "short_description": "Collaborative platform where developers build and share software projects.",
+  "live_url": "https://locus.garden",
+  "published_at": "2026-09-07T01:44:08.659+00:00",
+  "updated_at": "2026-12-17T16:01:34.924901+00:00"
+ },
+ {
+  "slug": "lifetheorem",
+  "title": "Life Theorem: claims about your life, proved with your own numbers",
+  "short_description": "Each theorem is one page: a claim about your life, a few numbers from you, and a result you can check.",
+  "live_url": "https://lifetheorem.com",
+  "published_at": "2026-11-13T20:13:02.884+00:00",
+  "updated_at": "2026-12-17T16:01:34.757574+00:00"
+ },
+ {
+  "slug": "agents-thethinkforge",
+  "title": "AI Agents for Founders | TheThinkForge",
+  "short_description": "AI agents for founders that plan and draft ideas, then wait for your approval before sending.",
+  "live_url": "https://agents.thethinkforge.com",
+  "published_at": "2026-09-06T03:26:11.383+00:00",
+  "updated_at": "2026-12-17T16:01:34.574205+00:00"
+ },
+ {
+  "slug": "haulslice-onrender",
+  "title": "HaulSlice: Find federal freight loads in 3 taps",
+  "short_description": "Find federal freight loads from SAM.gov in three taps. Pick your area, pick a load, contact the shipper.",
+  "live_url": "https://haulslice.onrender.com",
+  "published_at": "2026-11-21T20:39:56.686+00:00",
+  "updated_at": "2026-12-17T16:01:34.402832+00:00"
+ },
+ {
+  "slug": "aitryout-live",
+  "title": "TRYOUT — Find the best AI for the job",
+  "short_description": "Give one job to three AI workers. Judge blind. Hire the winner.",
+  "live_url": "https://aitryout.live",
+  "published_at": "2026-09-19T01:11:58.582+00:00",
+  "updated_at": "2026-12-17T16:01:34.220684+00:00"
+ },
+ {
+  "slug": "rieda",
+  "title": "Rieda — AI route planner for road, gravel & MTB",
+  "short_description": "Say your ride preferences and the AI generates routes for road, gravel, or mountain bikes.",
+  "live_url": "https://rieda.app",
+  "published_at": "2026-09-06T02:08:42.281+00:00",
+  "updated_at": "2026-12-17T16:01:34.01818+00:00"
+ },
+ {
+  "slug": "unmark-grandimam",
+  "title": "Unmark · See what your files say about how they were made.",
+  "short_description": "Find the AI markers and hidden metadata a file carries. Remove them and keep a verified copy. Your file is never stored.",
+  "live_url": "https://unmark.grandimam.com/",
+  "published_at": "2026-11-21T19:11:29.809+00:00",
+  "updated_at": "2026-12-17T16:01:33.794983+00:00"
+ },
+ {
+  "slug": "slopcop-adriankrebs-ch",
+  "title": "Design Slop Cop: how AI-generated does this website look?",
+  "short_description": "Scan websites for AI design patterns and score how AI-generated their design looks.",
+  "live_url": "https://slopcop.adriankrebs.ch",
+  "published_at": "2026-07-07T19:17:40.2+00:00",
+  "updated_at": "2026-12-16T16:01:44.45336+00:00"
  },
  {
   "slug": "crossstitchpatternmaker",
