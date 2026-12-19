@@ -1,5 +1,69 @@
 [
  {
+  "slug": "markolis",
+  "title": "Markolis — Quantitative Market Intelligence & MCP Terminal",
+  "short_description": "Empirical quantitative market structure, trapped crowd order book positioning, 100-bin auction profiles, conformal price cones, and streamable MCP server across 130+ assets.",
+  "live_url": "https://www.markolis.com",
+  "published_at": "2026-11-10T01:07:55.112+00:00",
+  "updated_at": "2026-12-18T16:01:41.369269+00:00"
+ },
+ {
+  "slug": "vibe-val-exit-base44",
+  "title": "Vibecoder Valuation Engine",
+  "short_description": "Last week you hated my vibe-coded app, so I vibe-coded a startup valuation engine    Meet the Vibecoder Valuation Engine:  https://vibe-val-exit.base44.app/  enter your hours spent",
+  "live_url": "https://vibe-val-exit.base44.app/",
+  "published_at": "2026-10-09T01:51:37.131+00:00",
+  "updated_at": "2026-12-18T16:01:41.064153+00:00"
+ },
+ {
+  "slug": "portfolio-eta-drab-90-vercel",
+  "title": "Portfolio",
+  "short_description": "Built my own full-stack portfolio with an AI-powered RAG agent and a custom admin dashboard! 🤖 Ask questions about my projects, skills, and experience. 🔗 Check it out: https://t.co",
+  "live_url": "https://portfolio-eta-drab-90.vercel.app/",
+  "published_at": "2026-10-21T21:10:12.875+00:00",
+  "updated_at": "2026-12-18T16:01:40.749665+00:00"
+ },
+ {
+  "slug": "teamski-in",
+  "title": "Teamski — a shared AI teammate for your whole team",
+  "short_description": "Channels with their own AI agents, background tasks, ready-made agents and connected apps like Notion, Linear, GitHub and Google Sheets.",
+  "live_url": "https://teamski.in",
+  "published_at": "2026-09-23T00:44:58.682+00:00",
+  "updated_at": "2026-12-18T16:01:40.424509+00:00"
+ },
+ {
+  "slug": "sex-forlove-site",
+  "title": "谨停 · 停拍互动游戏",
+  "short_description": "谨停是一款简体中文停拍节奏游戏，支持偏好匹配、双人节奏控制、实时语音。",
+  "live_url": "https://sex.forlove.site",
+  "published_at": "2026-11-22T19:34:57.035+00:00",
+  "updated_at": "2026-12-18T16:01:40.141797+00:00"
+ },
+ {
+  "slug": "fidelygo-fr",
+  "title": "FidelyGo — La carte de fidélité digitale pour commerçants",
+  "short_description": "FidelyGo digitalise la fidélité de vos clients. Cartes de tampons sans contact, programme personnalisable, statistiques en temps réel. Essai gratuit 1 mois.",
+  "live_url": "https://fidelygo.fr",
+  "published_at": "2026-10-21T20:01:58.135+00:00",
+  "updated_at": "2026-12-18T16:01:39.803291+00:00"
+ },
+ {
+  "slug": "mcprobe",
+  "title": "MCProbe",
+  "short_description": "Paste a URL to audit an MCP server and get a conformance score with fix recommendations.",
+  "live_url": "https://mcprobe.org",
+  "published_at": "2026-07-01T14:55:03.674747+00:00",
+  "updated_at": "2026-12-18T16:01:39.497238+00:00"
+ },
+ {
+  "slug": "ment-tahmin-3-d9-vercel",
+  "title": "Ment Tahmin",
+  "short_description": "Tweeti oku, mentleyen hesabı gör, ne yazdığını tahmin et.",
+  "live_url": "https://ment-tahmin-3-d9.vercel.app/",
+  "published_at": "2026-11-29T19:12:22.011+00:00",
+  "updated_at": "2026-12-18T16:01:39.172288+00:00"
+ },
+ {
   "slug": "zyva",
   "title": "ZYVA — AI-powered IDE in the cloud and on your desktop",
   "short_description": "AI-powered IDE running in browser or desktop with live code editor and design tools.",
