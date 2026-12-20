@@ -1,5 +1,69 @@
 [
  {
+  "slug": "peermeld",
+  "title": "Professional Feed | Work, Ideas & Career Insights | Peermeld",
+  "short_description": "Browse the latest work, ideas, projects, and insights from professionals across every field. Share what you do and connect with your peers on Peermeld.",
+  "live_url": "https://peermeld.com/feed",
+  "published_at": "2026-08-18T03:46:12.061+00:00",
+  "updated_at": "2026-12-19T16:01:42.803374+00:00"
+ },
+ {
+  "slug": "eink-seimo-cn",
+  "title": "InkLink Studio",
+  "short_description": "Design and send custom images to ESP32-C3 e-ink displays via USB connection.",
+  "live_url": "https://eink.seimo.cn/",
+  "published_at": "2026-07-22T19:19:17.15+00:00",
+  "updated_at": "2026-12-19T16:01:42.497629+00:00"
+ },
+ {
+  "slug": "robotfight-arena-production-up-railway",
+  "title": "ROBOTFIGHT Arena",
+  "short_description": "Live US vs China robot fights. Bet early on the bonding curve, winners split the pot.",
+  "live_url": "https://robotfight-arena-production.up.railway.app/",
+  "published_at": "2026-10-17T01:46:02.768+00:00",
+  "updated_at": "2026-12-19T16:01:42.169617+00:00"
+ },
+ {
+  "slug": "portfolio-builder-miia-onrender",
+  "title": "DevFolioX — Build a portfolio from pieces you love",
+  "short_description": "Mix and match portfolio sections, keep your content structured, and publish a professional site in minutes.",
+  "live_url": "https://portfolio-builder-miia.onrender.com/",
+  "published_at": "2026-09-19T23:21:02.144+00:00",
+  "updated_at": "2026-12-19T16:01:41.86882+00:00"
+ },
+ {
+  "slug": "mintmargin-launchyard",
+  "title": "MintMargin — Know Your Real Profit on Every Card",
+  "short_description": "Tracks trading card inventory from purchase to sale and calculates real profit after fees, shipping, and taxes.",
+  "live_url": "https://Mintmargin.launchyard.app",
+  "published_at": "2026-08-27T03:15:10.858+00:00",
+  "updated_at": "2026-12-19T16:01:41.569877+00:00"
+ },
+ {
+  "slug": "healing-paws-bible-match-copy-ab682f55-base44",
+  "title": "Healing Paws Bible Match (Copy)",
+  "short_description": "A comforting matching game featuring uplifting Bible verses focused on health and healing. Collect pairs to help a friendly bear build and grow its woodland family.",
+  "live_url": "https://healing-paws-bible-match-copy-ab682f55.base44.app/",
+  "published_at": "2026-11-29T21:15:22.711+00:00",
+  "updated_at": "2026-12-19T16:01:41.252023+00:00"
+ },
+ {
+  "slug": "risksentinel-x-vercel",
+  "title": "RiskSentinel X | Payment Risk Intelligence",
+  "short_description": "Next-gen payment risk intelligence, fraud investigation, and decision automation.",
+  "live_url": "https://risksentinel-x.vercel.app",
+  "published_at": "2026-09-07T01:44:27.801+00:00",
+  "updated_at": "2026-12-19T16:01:40.954339+00:00"
+ },
+ {
+  "slug": "brawladoodle",
+  "title": "Brawl a Doodle — Draw it. Brawl it.",
+  "short_description": "Your doodles. Your friends. One ridiculous comic battle. Draw a little trouble with Brawl a Doodle.",
+  "live_url": "https://brawladoodle.com",
+  "published_at": "2026-10-17T23:22:56.843+00:00",
+  "updated_at": "2026-12-19T16:01:40.650423+00:00"
+ },
+ {
   "slug": "markolis",
   "title": "Markolis — Quantitative Market Intelligence & MCP Terminal",
   "short_description": "Empirical quantitative market structure, trapped crowd order book positioning, 100-bin auction profiles, conformal price cones, and streamable MCP server across 130+ assets.",
