@@ -1,5 +1,165 @@
 [
  {
+  "slug": "mcprobe",
+  "title": "MCProbe",
+  "short_description": "Paste a URL to audit an MCP server and get a conformance score with fix recommendations.",
+  "live_url": "https://mcprobe.org",
+  "published_at": "2026-07-01T14:55:03.674747+00:00",
+  "updated_at": "2026-12-21T16:01:48.81825+00:00"
+ },
+ {
+  "slug": "footballaipredictionking",
+  "title": "Football AI Predictions, 2026 World Cup Picks & Match Analysis",
+  "short_description": "Get AI-powered predictions and match analysis for football matches across major leagues and tournaments.",
+  "live_url": "https://footballaipredictionking.com/en",
+  "published_at": "2026-07-19T19:16:14.677+00:00",
+  "updated_at": "2026-12-21T16:01:46.495002+00:00"
+ },
+ {
+  "slug": "pitchreel-newkwlab",
+  "title": "PitchReel — Your resume, on camera.",
+  "short_description": "Upload a resume. Get a 60-second vertical film. One sentence per screen, every number from your own pages.",
+  "live_url": "https://pitchreel.newkwlab.com",
+  "published_at": "2026-11-13T01:07:32.491+00:00",
+  "updated_at": "2026-12-21T16:01:46.345828+00:00"
+ },
+ {
+  "slug": "digimonalysion-space",
+  "title": "Digimon Alysion Card List: All 492 Cards, BD-01 to BD-04",
+  "short_description": "Search all 492 Digimon Alysion cards from BD-01 to BD-04 by color, level, pack and rarity.",
+  "live_url": "https://digimonalysion.space/?utm_source=onesvibe&utm_medium=backlink&utm_campaign=bl-1203",
+  "published_at": "2026-12-03T21:30:26.163+00:00",
+  "updated_at": "2026-12-21T16:01:46.188903+00:00"
+ },
+ {
+  "slug": "vibeeats",
+  "title": "VibeEats: find where to eat by mood, weather & time",
+  "short_description": "Pick a mood and VibeEats matches it to places nearby that are open right now, using the weather and time of day. Free, no sign-up.",
+  "live_url": "https://vibeeats.app/",
+  "published_at": "2026-11-01T21:51:18.883+00:00",
+  "updated_at": "2026-12-21T16:01:46.032553+00:00"
+ },
+ {
+  "slug": "usemindix",
+  "title": "Mindix — Knowledge that lasts.",
+  "short_description": "Builds a personalized course on any topic you want to learn, aimed at helping you retain it.",
+  "live_url": "https://usemindix.app/",
+  "published_at": "2026-08-22T01:20:12.193+00:00",
+  "updated_at": "2026-12-21T16:01:45.868409+00:00"
+ },
+ {
+  "slug": "estante26-vercel",
+  "title": "Estante CCXP26 • Guia de quadrinhos",
+  "short_description": "Guia de quadrinhos da CCXP26: bibliografias, lançamentos, mesas e fontes.",
+  "live_url": "https://estante26.vercel.app",
+  "published_at": "2026-12-04T19:09:10.35+00:00",
+  "updated_at": "2026-12-21T16:01:45.723702+00:00"
+ },
+ {
+  "slug": "oscar-global-shield-onrender",
+  "title": "Oscar Global Shield",
+  "short_description": "@Joi2James Solo developer from Brazil, building Oscar Global Shield! 🛡️ Meet Soteria, an autonomous AI agent that investigates suspicious messages, links and potential scams. Try i",
+  "live_url": "https://oscar-global-shield.onrender.com/",
+  "published_at": "2026-12-08T00:05:33.258+00:00",
+  "updated_at": "2026-12-21T16:01:45.566985+00:00"
+ },
+ {
+  "slug": "buildshipper",
+  "title": "Launch your product. Get real clicks this week. · BuildShipper",
+  "short_description": "BuildShipper is your launch buddy. Drop your URL, climb the weekly leaderboard and get real clicks.",
+  "live_url": "https://buildshipper.com",
+  "published_at": "2026-10-19T19:49:37.519+00:00",
+  "updated_at": "2026-12-21T16:01:45.421824+00:00"
+ },
+ {
+  "slug": "trybotzero",
+  "title": "Bot bill check: what AI crawlers cost you · Botzero",
+  "short_description": "Free: paste a server log to see how many requests and how much bandwidth came from AI crawlers, and what that cost at your host’s price. Nothing is uploaded.",
+  "live_url": "https://trybotzero.com/bot-bill-check",
+  "published_at": "2026-12-07T04:07:06.337+00:00",
+  "updated_at": "2026-12-21T16:01:45.259115+00:00"
+ },
+ {
+  "slug": "sable-somoswilab",
+  "title": "Chat with AI Pentesting Agents | 150 Free Credits + On-Demand Security Scans | S",
+  "short_description": "Chat with AI agents to scan web apps and APIs for security vulnerabilities.",
+  "live_url": "https://sable.somoswilab.com",
+  "published_at": "2026-07-05T21:14:53.819+00:00",
+  "updated_at": "2026-12-21T16:01:45.077133+00:00"
+ },
+ {
+  "slug": "kinetisub-studio-pages",
+  "title": "KinetiSub — Free Animated Caption & Subtitle Editor",
+  "short_description": "Create animated captions with KinetiSub. Edit SRT timing, style words, convert Hindi to Hinglish and export caption videos or MP3 locally in your browser.",
+  "live_url": "https://kinetisub-studio.pages.dev/",
+  "published_at": "2026-12-08T20:22:11.49+00:00",
+  "updated_at": "2026-12-21T16:01:44.915468+00:00"
+ },
+ {
+  "slug": "detectradar",
+  "title": "detectradar",
+  "short_description": "Checks your environment for signs of AI tool use, based on the site's own description.",
+  "live_url": "https://detectradar.com",
+  "published_at": "2026-11-25T19:49:52.963+00:00",
+  "updated_at": "2026-12-21T16:01:44.751775+00:00"
+ },
+ {
+  "slug": "mailient",
+  "title": "The Maulik Mind Archive — Make Your Place in My Mind",
+  "short_description": "25 symbolic spots. One public archive. A very strange idea hosted by Mailient.",
+  "live_url": "https://mailient.xyz/mind-archive",
+  "published_at": "2026-09-27T23:09:21.372+00:00",
+  "updated_at": "2026-12-21T16:01:44.604483+00:00"
+ },
+ {
+  "slug": "outgate-chat",
+  "title": "门外谈 | 跨越时空，让思想交锋",
+  "short_description": "门外谈：请古今思想者入席，跨越时空，让思想交锋。",
+  "live_url": "https://outgate.chat",
+  "published_at": "2026-10-11T01:07:30.371+00:00",
+  "updated_at": "2026-12-21T16:01:44.457765+00:00"
+ },
+ {
+  "slug": "webhattan",
+  "title": "WEBHATTAN — Who builds the highest?",
+  "short_description": "Build and stack floors on your plot to create the tallest tower in the city.",
+  "live_url": "https://www.webhattan.com",
+  "published_at": "2026-09-10T02:02:12.848+00:00",
+  "updated_at": "2026-12-21T16:01:44.298377+00:00"
+ },
+ {
+  "slug": "usshop",
+  "title": "USShop — Everyday upgrades, intelligently chosen",
+  "short_description": "E-commerce platform with AI-assisted recommendations and real-time order tracking.",
+  "live_url": "https://usshop.org",
+  "published_at": "2026-07-19T01:19:44.967+00:00",
+  "updated_at": "2026-12-21T16:01:44.1383+00:00"
+ },
+ {
+  "slug": "gochan-bolt-host",
+  "title": "goChan",
+  "short_description": "A 4chan-style board where you post using a Pera wallet for transactions and NFDomains for profile info.",
+  "live_url": "https://gochan.bolt.host",
+  "published_at": "2026-10-19T20:21:09.169+00:00",
+  "updated_at": "2026-12-21T16:01:43.983977+00:00"
+ },
+ {
+  "slug": "benevolent-starship-3621f7-netlify",
+  "title": "هل أنت مكتئب؟ اختبار علمي 100%",
+  "short_description": "اختبار نفسي ساخر من ست أسئلة. النتيجة مفاجأة.",
+  "live_url": "https://benevolent-starship-3621f7.netlify.app",
+  "published_at": "2026-11-19T19:30:31.192+00:00",
+  "updated_at": "2026-12-21T16:01:43.826243+00:00"
+ },
+ {
+  "slug": "chefmind-ai",
+  "title": "ChefMind AI",
+  "short_description": "ChefMind AI helps restaurants track suppliers, ingredients, mise en place, and dish suggestions across 22 pages for clearer kitchen planning.",
+  "live_url": "https://chefmind-ai.com/",
+  "published_at": "2026-10-19T20:46:48.274+00:00",
+  "updated_at": "2026-12-21T16:01:43.661147+00:00"
+ },
+ {
   "slug": "veyalove",
   "title": "Veya — Your own kind of beginning",
   "short_description": "A little courage. A real connection. Veya is a slower, kinder space for adults finding their way into dating.",
@@ -1014,14 +1174,6 @@
   "live_url": "https://fidelygo.fr",
   "published_at": "2026-10-21T20:01:58.135+00:00",
   "updated_at": "2026-12-18T16:01:39.803291+00:00"
- },
- {
-  "slug": "mcprobe",
-  "title": "MCProbe",
-  "short_description": "Paste a URL to audit an MCP server and get a conformance score with fix recommendations.",
-  "live_url": "https://mcprobe.org",
-  "published_at": "2026-07-01T14:55:03.674747+00:00",
-  "updated_at": "2026-12-18T16:01:39.497238+00:00"
  },
  {
   "slug": "ment-tahmin-3-d9-vercel",
