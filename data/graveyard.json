@@ -1,5 +1,69 @@
 [
  {
+  "slug": "smart-money-scan-app-v13-vercel",
+  "title": "Smart Money Scan | Smart Money Flow, Breakout & Stock Scanner",
+  "short_description": "https://t.co/qZBwoL8ju3 https://t.co/ZenoLcnE30",
+  "live_url": "https://smart-money-scan-app-v13.vercel.app/",
+  "published_at": "2026-12-04T22:18:09.896+00:00",
+  "updated_at": "2026-12-22T16:01:37.129497+00:00"
+ },
+ {
+  "slug": "epiclivestreams-lol",
+  "title": "Epic Livestreams.lol | Discover and boost live creators",
+  "short_description": "Discover live streamers and boost your favorites with pennies to help them climb rankings.",
+  "live_url": "https://Epiclivestreams.lol",
+  "published_at": "2026-08-26T03:13:37.601+00:00",
+  "updated_at": "2026-12-22T16:01:36.954731+00:00"
+ },
+ {
+  "slug": "claypot",
+  "title": "Claypot: Creative coding for AI",
+  "short_description": "A block-based studio where learners can build, test, and remix AI projects.",
+  "live_url": "https://claypot.app/",
+  "published_at": "2026-08-30T19:17:41.919+00:00",
+  "updated_at": "2026-12-22T16:01:36.776626+00:00"
+ },
+ {
+  "slug": "blueping",
+  "title": "Email API for AI agents: an inbox in one call | Blueping",
+  "short_description": "Blueping makes email inboxes for AI agents: one API call gives an agent its own address, with verification codes pulled out and every sender checked.",
+  "live_url": "https://blueping.dev/",
+  "published_at": "2026-11-30T19:41:48.623+00:00",
+  "updated_at": "2026-12-22T16:01:36.606491+00:00"
+ },
+ {
+  "slug": "modeltab",
+  "title": "ModelTab — Private AI spend tracker for subscriptions and API costs",
+  "short_description": "Track ChatGPT, Claude, Cursor and API charges in one monthly view. A free, local-first AI spend tracker: no account, no bank link, data stays in your browser.",
+  "live_url": "https://modeltab.app/",
+  "published_at": "2026-12-02T19:09:40.308+00:00",
+  "updated_at": "2026-12-22T16:01:36.435154+00:00"
+ },
+ {
+  "slug": "sindere-online",
+  "title": "7 Deadly Sins Test: Free 7 Sins Test with % for Every Sin",
+  "short_description": "Take a 15-question quiz and get a percentage score for each of the seven deadly sins, with a shareable result card.",
+  "live_url": "https://sindere.online/?utm_source=onesvibe&utm_medium=backlink&utm_campaign=bl-1127",
+  "published_at": "2026-11-27T11:12:42.176+00:00",
+  "updated_at": "2026-12-22T16:01:36.25624+00:00"
+ },
+ {
+  "slug": "fairtake",
+  "title": "Fairtake: a free grammar checker that keeps your voice",
+  "short_description": "Free spelling and grammar checker. Fairtake fixes typos and grammar with the smallest change, leaves your voice alone, and checks in your browser. No trial, no card.",
+  "live_url": "https://fairtake.app/",
+  "published_at": "2026-10-28T20:10:55.585+00:00",
+  "updated_at": "2026-12-22T16:01:36.040226+00:00"
+ },
+ {
+  "slug": "called-market",
+  "title": "Called",
+  "short_description": "Prove you called it. Make the call before it happens and be right in public, on a record that never changes. Put money on it if you want. No house, ever.",
+  "live_url": "https://called.market",
+  "published_at": "2026-10-19T23:56:45.401+00:00",
+  "updated_at": "2026-12-22T16:01:35.800975+00:00"
+ },
+ {
   "slug": "mcprobe",
   "title": "MCProbe",
   "short_description": "Paste a URL to audit an MCP server and get a conformance score with fix recommendations.",

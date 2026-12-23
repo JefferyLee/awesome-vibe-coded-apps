@@ -4,46 +4,46 @@
 
 Every link here is machine-verified: [One's Vibe](https://onesvibe.app) re-checks each app's liveness on a rolling ~3-day cycle, so dead links drop off this list automatically. "Live checked" means the URL was recently reachable — it is not a safety audit or an endorsement.
 
-**30,583 apps** · regenerated 2026-12-22 · want your app here? [Submit it on One's Vibe](https://onesvibe.app/submit) — once published, it appears in the next regeneration.
+**30,778 apps** · regenerated 2026-12-23 · want your app here? [Submit it on One's Vibe](https://onesvibe.app/submit) — once published, it appears in the next regeneration.
 
 📬 The best of it in one short email every Sunday: [subscribe to the weekly picks](https://onesvibe.app/subscribe) ([past issues](https://onesvibe.app/newsletter)).
 
 ## Contents
 
 - [Editor's Picks](#editors-picks)
-- [Games & Play](#games--play) (3,667)
+- [Games & Play](#games--play) (3,702)
 - [Productivity](#productivity) (4,319)
-- [Education](#education) (1,973)
-- [Creative Tools](#creative-tools) (4,104)
-- [AI Agents](#ai-agents) (1,827)
-- [Developer Tools](#developer-tools) (3,630)
-- [Finance & Business](#finance--business) (3,979)
-- [Health & Wellness](#health--wellness) (745)
-- [Social & Community](#social--community) (1,618)
-- [Utilities](#utilities) (2,118)
-- [Other](#other) (2,603)
-- [Graveyard](#graveyard) (1,932)
+- [Education](#education) (1,985)
+- [Creative Tools](#creative-tools) (4,136)
+- [AI Agents](#ai-agents) (1,825)
+- [Developer Tools](#developer-tools) (3,638)
+- [Finance & Business](#finance--business) (4,007)
+- [Health & Wellness](#health--wellness) (752)
+- [Social & Community](#social--community) (1,629)
+- [Utilities](#utilities) (2,136)
+- [Other](#other) (2,649)
+- [Graveyard](#graveyard) (1,940)
 - [Use it from your agent](#use-it-from-your-agent)
 
 ## Editor's Picks
 
+- [Afterlight · Piscine des Ormes](https://afterlight-piscine-des-ormes.openai.chatgpt.site/) - Explore an abandoned municipal pool at golden hour, walking past the filter room to find showers still running. ([details](https://onesvibe.app/projects/afterlight-piscine-des-ormes-openai-chatgpt-site))
 - [Lab Canary](https://labcanary.com/) - Scorecard of publicly known AI lab staff contracts, checked against a standard that protects secrets but not criticism. ([details](https://onesvibe.app/projects/labcanary))
 - [Odysseus](https://shihaanhussain.github.io/odysseus/) - Browse 5,001 animation, motion and image styles, each with an AI image prompt, negative prompt and video plan. ⭐ 54 ([details](https://onesvibe.app/projects/shihaanhussain-github))
 - [Lokutor](https://lokutor.com/) - Lokutor builds and deploys voice agents that run on CPU hardware without a GPU requirement. ⭐ 10 ([details](https://onesvibe.app/projects/lokutor))
 - [Talus](https://talus.tersa.tech/) - Generate a 4 km game terrain heightmap in your browser and export it to Unity, Unreal, Godot or Blender. ⭐ 3 ([details](https://onesvibe.app/projects/talus-tersa-tech))
 - [Cellular Weight-Space Programming · Maze Solver](https://cellular-wsp-maze.onrender.com/) - Live demos let you watch a neural cellular automaton with hand-programmed weights find shortest paths through mazes. ([details](https://onesvibe.app/projects/cellular-wsp-maze-onrender))
 - [刺猬关系 · 家庭关系 3D 沙盘与 AI 对话](https://hilingge.redboook.cn) - Place animals for family members on a 3D sandbox, drag and rotate them, and optionally ask AI about a specific question. ([details](https://onesvibe.app/projects/hilingge-redboook-cn))
-- [Transition Kit](https://transition-kit.space) - Browse and preview page transition and theme toggle templates built on the View Transitions API. ⭐ 42 ([details](https://onesvibe.app/projects/transition-kit-space))
 
 ## Games & Play
 
 - [忍一下嘛](https://renyixiama.com) - 跟着红绿灯和节拍，在边缘反复徘徊。给成年女性的寸止小游戏：免费、无需注册，数据只存在你自己的手机上。 ([details](https://onesvibe.app/projects/renyixiama))
 - [ICC Cricket World Cup 2011 & IPL Edition](https://cricket2011.vercel.app/cricket11/) - Remember playing Cricket 2011? 🏏 I just brought it to the browser! You can now relive the World Cup and IPL, play solo or challenge your friends in multiplayer. No downloads. Just. ([details](https://onesvibe.app/projects/cricket2011-vercel))
+- [枪火军团 · GATEFRONT](https://xiangnningm.pages.dev/) - Browser game titled 枪火军团 · GATEFRONT; gameplay not verified because the page could not be fetched. ([details](https://onesvibe.app/projects/xiangnningm-pages-dev))
 - [红色警戒2 网页版](https://ra2.games) - Play Red Alert 2 in the browser, with multiplayer and mod support. ⭐ 324 ([details](https://onesvibe.app/projects/ra2-games))
 - [フィロソフィア【滅絶】訓練所｜モンスト ショットシミュレーター](https://illustrious-horse-001303.netlify.app) - モンスト新難易度「滅絶」フィロソフィア(滅国の大法官)の全8ステージで、ショットを練習できる非公式シミュレーター。リズム・マクスウェルなどキャラごとのスピード差、地雷・ワープ・ダメージリンク・ヒットチャージウォールを再現。 ([details](https://onesvibe.app/projects/illustrious-horse-001303-netlify))
 - [反应挑战](https://cumwithme.edgecontrol.workers.dev) - 真他妈牛逼！刚他妈躺床上面，你猜我刷到什么了？ X上面有个人做了一个控射网站 这不是寸止吗？ 传送门： 真他妈天才，我操了 让我这个专业测评师测评一下！！！ ([details](https://onesvibe.app/projects/cumwithme-edgecontrol-workers))
 - [XEROSH 星入幻境](https://www.xrhshui.com/zh/) - Play 60+ free indie browser games, from 3D racing and RPGs to arcade and puzzle. Some offer online battles, local two-player or global leaderboards. No downloads or sign-up. ([details](https://onesvibe.app/projects/xrhshui))
-- [枪火军团 · GATEFRONT](https://xiangnningm.pages.dev/) - Browser game titled 枪火军团 · GATEFRONT; gameplay not verified because the page could not be fetched. ([details](https://onesvibe.app/projects/xiangnningm-pages-dev))
 - [1 in 8 Billion · Who will you be born as? A life simulation](https://1in8b.life/en/) - Be born at random as one of today's babies and live one life, drawn from real data from 141 countries. ([details](https://onesvibe.app/projects/1in8b-life))
 - [Claude of Tanks](https://cot.kevinliu.studio/) - Play free browser tank battles with 200 vehicles across 31 battlefields, against bots or multiplayer opponents. ([details](https://onesvibe.app/projects/cot-kevinliu-studio))
 - [What Makes You Fall in Love? Take the What Makes You Fall Quiz](https://whatmakesyoufall.pro/) - Answer 8 quick questions to discover what makes you fall in love. ([details](https://onesvibe.app/projects/whatmakesyoufall-pro))
@@ -65,18 +65,21 @@ Every link here is machine-verified: [One's Vibe](https://onesvibe.app) re-check
 - [HackTheAI](https://p01--promptquest--vnycn2g6bghl.code.run/) - Outwit 20 AI guards in an orbital hacking puzzle by finding the weak spots in their trust. ([details](https://onesvibe.app/projects/p01-promptquest-vnycn2g6bghl-code-run))
 - [64-Team World Cup](https://worldcup64.com) - Simulate a 64-team World Cup tournament format and see how it plays out. ([details](https://onesvibe.app/projects/worldcup64))
 - [Riddle School Unblocked](https://riddle-school.online) - Play the Riddle School escape puzzle game series in your browser. ([details](https://onesvibe.app/projects/riddle-school-online))
-- [Block Puzzle Torture 游戏](https://block-puzzle.com/zh) - 无需下载，免费在线玩 Block Puzzle Torture 剪刀切木块游戏！拖动可爱表情木块填满棋盘，第 2 关起用剪刀切块、把多余方块丢进垃圾桶，电脑手机即开即玩。 ⭐ 21 ([details](https://onesvibe.app/projects/block-puzzle))
+- [Block Puzzle Torture 游戏](https://block-puzzle.com/zh) - Drag block tiles to fill the board; from level 2, cut blocks with scissors and drop extras into a trash bin, in the browser. ⭐ 21 ([details](https://onesvibe.app/projects/block-puzzle))
+- [Gacha de VTubers hispanos](https://gacha-vtubers-hispanos-v7.vercel.app/) - Después de mucho trabajo, quiero compartir un proyecto que estuve desarrollando: un Gacha gratuito dedicado a los VTubers de habla hispana. ([details](https://onesvibe.app/projects/gacha-vtubers-hispanos-v7-vercel-app))
 - [男の人生スロット｜女優と結婚できる確率 0.3%](https://otoko-slot.pages.dev/) - 15回まわすと、あなたの男の人生が決まる。女優と結婚0.3%、童貞17%。【18歳以上】. ([details](https://onesvibe.app/projects/otoko-slot-pages))
 - [gorace](https://goracef1.vercel.app) - Drive every Formula 1 circuit raced since 2000, right in your browser. ([details](https://onesvibe.app/projects/goracef1-vercel))
 - [寸止めゲーム](https://resilient-kulfi-f00c71.netlify.app) - サンプルアプリ あとは、これに音声や画像を差し替えるイメージ. ([details](https://onesvibe.app/projects/resilient-kulfi-f00c71-netlify))
 - [Down the Line](https://downtheline.io/) - Answer eight daily word prompts with the rarest answer you can think of; rarer answers move you further down the line. ([details](https://onesvibe.app/projects/downtheline))
 - [Lexicodex](https://lexicodex.app?lang=en) - Open free packs of Wikipedia cards (people, places, artworks…), collect the rarest ones, trade them and challenge other players. ([details](https://onesvibe.app/projects/lexicodex-app-lang-en))
+- [BrandPrix. Race for the top of the leaderboard](https://Brandprix.racing) - Race GT cars on one track in your browser and set a verified lap time to climb the founders leaderboard. ([details](https://onesvibe.app/projects/brandprix-racing))
 - [ibrothergang · 白木](https://ibrothergang.com/) - An interactive, game-styled personal homepage built with AI. ([details](https://onesvibe.app/projects/ibrothergang))
+- [ChainPoker](https://wild-card-web3.lovable.app) - Play decentralized Texas Hold'em poker with friends in real-time rooms. ([details](https://onesvibe.app/projects/wild-card-web3-lovable))
 - [江湖论剑](https://jianghu.gtio.work) - Command an AI agent to fight battles in a multiplayer wuxia game using strategy prompts. ([details](https://onesvibe.app/projects/jianghu-gtio-work))
 - [JumPHP playground](https://jumphp.net) - Free retro games written in PHP, playable in the browser now; describe one to Claude to build your own. ⭐ 14 ([details](https://onesvibe.app/projects/jumphp))
 - [About](https://below-the-root.saul.pw) - Play the 1984 game Below the Root in your browser. ⭐ 2 ([details](https://onesvibe.app/projects/below-the-root-saul-pw))
+- [BVN 2.6 Godot Port](https://bvn26.keeplink.cc/) - 把《死神 vs 火影 2.6》搬进浏览器，支持在线联机，欢迎试玩 小时候在网页上玩的《死神 vs 火影》，现在想和朋友来一局，还能方便地打开吗？ 前段时间 GPT 经常重置，token 用不完做了一个《死神 vs 火影 2.6》的重制版，还原原版的手感和招式，打开浏览器就能玩，不用装客户端。支持单人闯关、本地双人，也可以创建房间，邀请朋友在线对战。 ⭐ 1 ([details](https://onesvibe.app/projects/bvn26-keeplink-cc))
 - [GuanDan Lab 掼蛋实验室｜快速会打，体面上桌](https://guandan.mereith.com) - Play and learn Guandan with AI training, voice coaching, and online 4-player multiplayer. ⭐ 1 ([details](https://onesvibe.app/projects/guandan-mereith))
-- [Gacha de VTubers hispanos](https://gacha-vtubers-hispanos-v7.vercel.app/) - Después de mucho trabajo, quiero compartir un proyecto que estuve desarrollando: un Gacha gratuito dedicado a los VTubers de habla hispana. ([details](https://onesvibe.app/projects/gacha-vtubers-hispanos-v7-vercel-app))
 - [猜猜你的年龄｜8 道童年回忆测试](https://iknowyourage-quiz.com/zh) - 你小时候看影碟、玩小霸王，还是用平板追动画？答 8 道童年回忆题，看看能不能猜中你的年龄，还能把结果复制给朋友。 ([details](https://onesvibe.app/projects/iknowyourage-quiz))
 - [pet-the-cat-pages](https://pet-the-cat.pages.dev) - Pet a virtual cat in the browser. ([details](https://onesvibe.app/projects/pet-the-cat-pages))
 - [PlayUnb](https://playunb.com/) - Play hundreds of free browser games at school, work, or other networks with internet restrictions, with no downloads. ([details](https://onesvibe.app/projects/playunb-com))
@@ -84,10 +87,7 @@ Every link here is machine-verified: [One's Vibe](https://onesvibe.app) re-check
 - [🥛](https://dad-came-back-with-the-milk.com) - Don’t bookmark this. Don’t thank me later. ([details](https://onesvibe.app/projects/dad-came-back-with-the-milk))
 - [游戏墙](https://finiking.github.io/dsh-games/wall/) - Dsh-game-studio Describe a small game in one sentence, play it in the DeepSeek Harness sidebar, swap in AI art, and publish to GitHub Pages or Cloudflare in one click. ([details](https://onesvibe.app/projects/finiking-github))
 - [Turbo Rumble](https://turborumble.rastwork.pl/) - Race 2–8 friends on one shared screen, using phones as controllers across three maps with rockets and drifting. ([details](https://onesvibe.app/projects/turborumble-rastwork-pl))
-- [AI Browser Games: Play 81+ Free Online, No Download](https://zadely.com/) - Play 81+ free AI-coded browser games, including Halo and Quake ports, with nothing to download. ([details](https://onesvibe.app/projects/zadely-com))
-- [Free Browser Games](https://www.aisloparcade.com/) - Free browser arcade games with 3D worlds and multiplayer, such as a police helicopter vs kaiju and a car-combat battle royale. ([details](https://onesvibe.app/projects/aisloparcade))
-- [Fattyberry Games](https://Fattyberry.com) - Play 86 free 3D and arcade browser games, including racing, runners, puzzles and word games, with no download or sign-up. ([details](https://onesvibe.app/projects/fattyberry))
-- …and [3,617 more in Games & Play](https://onesvibe.app/explore?category=games_play).
+- …and [3,652 more in Games & Play](https://onesvibe.app/explore?category=games_play).
 
 ## Productivity
 
@@ -116,6 +116,7 @@ Every link here is machine-verified: [One's Vibe](https://onesvibe.app) re-check
 - [Gradus](https://getgradus.app/?v=2) - Track tasks, habits, goals, and daily progress in one calendar-based app with no login required. ([details](https://onesvibe.app/projects/getgradus))
 - [UX Bounties](https://bounties.grantfox.xyz/ux-bounties) - Browse paid UX testing bounties and apply to earn money for research work. ([details](https://onesvibe.app/projects/bounties-grantfox))
 - [FutureSearch](https://futuresearch.ai/) - Forecast future events and track prediction accuracy with AI assistance. ⭐ 49 ([details](https://onesvibe.app/projects/futuresearch))
+- [路书 · 随意加点，自动串线与分天](https://lushu.fittools.cc/) - Plan road trips with automatic route sequencing and day-by-day scheduling. ⭐ 11 ([details](https://onesvibe.app/projects/lushu-fittools-cc))
 - [Voltip](https://voltip.firlab.app/zh) - Hold a hotkey to dictate; text appears at the cursor in any app, recognized locally or by a cloud service. ⭐ 7 ([details](https://onesvibe.app/projects/voltip-firlab))
 - [动漫圣地巡礼行程规划 · AI 规划师 + 全球巡礼点位地图](https://seichigo.com) - Choose anime titles and trip duration to generate a personalized pilgrimage itinerary with daily routes, transportation, and dining. ⭐ 5 ([details](https://onesvibe.app/projects/seichigo))
 - [Document Parser for GoodNotes · Independent Vector SVG & PDF Viewer](https://kaih1825.github.io/parser-for-goodnotes/?lang=en) - Convert GoodNotes archives to SVG, PDF, and JSON formats using 100% local processing. ⭐ 3 ([details](https://onesvibe.app/projects/kaih1825-github))
@@ -140,7 +141,6 @@ Every link here is machine-verified: [One's Vibe](https://onesvibe.app) re-check
 - [ChatArchivr](https://Chatarchivr.com) - Export ChatGPT, Claude, Grok and Gemini chats to Markdown, PDF, JSON or HTML, locally with no account. ([details](https://onesvibe.app/projects/chatarchivr))
 - [SlideBySide](https://slidebyside.com/) - Upload a PDF or PowerPoint, share a link, and present together with shared slide control and live cursors. ([details](https://onesvibe.app/projects/slidebyside))
 - [AI Chat Replyer](https://reply-spark-studio.lovable.app) - Paste a message, pick a tone, and get three ready-to-send replies. AI-suggested responses you can edit and copy in seconds. ([details](https://onesvibe.app/projects/reply-spark-studio-lovable))
-- [Resumify](https://resumify.co.uk/) - Described as an AI career companion for job seekers; usable features could not be confirmed. ([details](https://onesvibe.app/projects/resumify))
 - …and [4,269 more in Productivity](https://onesvibe.app/explore?category=productivity).
 
 ## Education
@@ -159,6 +159,7 @@ Every link here is machine-verified: [One's Vibe](https://onesvibe.app) re-check
 - [Earthlapse](https://earthlapse.net/) - Scrub a timeline from a molten Earth through the first life and dinosaurs to modern cities, spanning 4.6 billion years. ([details](https://onesvibe.app/projects/earthlapse))
 - [Vulty](https://vulty.org/) - Convert lecture notes and PDFs into flashcards, quizzes, summaries, and audio podcasts. ([details](https://onesvibe.app/projects/vulty))
 - [OwsterLabs](https://www.owsterlabs.com/) - Learn math and physics through cinematic missions and interactive physics simulations. ([details](https://onesvibe.app/projects/owsterlabs))
+- [English Dialogue](https://english-dialogue.com/zh) - Learn English from real-life dialogues with native-speaker audio, images, translations in 7 languages, and spaced repetition review. ([details](https://onesvibe.app/projects/english-dialogue))
 - [方志 · 北京](https://fangzhi.defiabell.com) - Scrub a timeline of 32 Chinese cities' history; national and city maps change by year, and each record shows its source. ([details](https://onesvibe.app/projects/fangzhi-defiabell))
 - [KFK 2060 预言档案](https://kfk2060.netlify.app) - KFK 2060 预言档案：2019年豆瓣穿越者KFK 282条问答全收录、分类检索与现实印证事实核查。观察至2026.10。 ([details](https://onesvibe.app/projects/kfk2060-netlify))
 - [HN Timeline](https://www.adriankrebs.ch/hn-timeline) - Ride through 20 years of the Hacker News front page, every trending story from 2007 to today, and five predicted years. ([details](https://onesvibe.app/projects/adriankrebs-ch))
@@ -166,7 +167,6 @@ Every link here is machine-verified: [One's Vibe](https://onesvibe.app) re-check
 - [Fluensea](https://fluensea.co) - Learn languages by combining vocabulary, flashcards, speaking practice, and listening exercises in one app. ([details](https://onesvibe.app/projects/fluensea))
 - [sentence](https://readsentence.com) - Reads full books one sentence at a time, with built-in classics and translation support. ([details](https://onesvibe.app/projects/readsentence))
 - [Hummingbirds World](https://hummingbirds.world) - Browse all 363 hummingbird species by family tree, world map, size, or conservation status, with photos. ⭐ 1,240 ([details](https://onesvibe.app/projects/hummingbirds-world))
-- [English Dialogue](https://english-dialogue.com/zh) - Learn English from real-life dialogues with native-speaker audio, images, translations in 7 languages, and spaced repetition review. ([details](https://onesvibe.app/projects/english-dialogue))
 - [Car Universe](https://car-universe.pages.dev/#explore) - Compare enthusiast cars by longevity, mechanical upkeep, driving enjoyment and design. ([details](https://onesvibe.app/projects/car-universe-pages))
 - [阅览室 · X 长文必读 Top 100（2025.11](https://xtop100-2026.vercel.app/) - 一年的 X 信息流，压缩成 100 篇长文。Agent 工程、一人公司、写作表达、心智习惯与设计品味——以 2D 索引与 3D 空间两种方式阅览。 ([details](https://onesvibe.app/projects/xtop100-2026-vercel))
 - [PetBloom · 萌芽](https://pet.pageon.cc/zh) - 让每一份成长，都悄悄发芽。面向学校和班级的游戏化宠物养成与学生成长激励平台。 A gamified pet-raising and student growth motivation platform for schools and classrooms. ([details](https://onesvibe.app/projects/pet-pageon-cc))
@@ -195,7 +195,7 @@ Every link here is machine-verified: [One's Vibe](https://onesvibe.app) re-check
 - [英语口语水平测试：3 分钟免费测](https://linsays.com/zh/english-speaking-test) - Free 3-minute English speaking test: read 4 sentences, answer one question aloud, and get a CEFR level (A1-C1) with speaking pace. ([details](https://onesvibe.app/projects/linsays))
 - [منارة المعرفة والبهجة](https://81818787987443417r260855.vercel.app/) ([details](https://onesvibe.app/projects/81818787987443417r260855-vercel))
 - [易経六十四卦 行動指針・卦画構造学習SPA（王弼『周易略例』準拠）](https://frolicking-lokum-403e10.netlify.app/) - Study the 64 I Ching hexagrams: read each one's action guidance and explore its line structure, following Wang Bi's Zhouyi Lüeli. ([details](https://onesvibe.app/projects/frolicking-lokum-403e10-netlify))
-- …and [1,923 more in Education](https://onesvibe.app/explore?category=education).
+- …and [1,935 more in Education](https://onesvibe.app/explore?category=education).
 
 ## Creative Tools
 
@@ -207,8 +207,8 @@ Every link here is machine-verified: [One's Vibe](https://onesvibe.app) re-check
 - [Open Pose & Costume · 姿势与服装参考库](https://hongye007.github.io/open-pose-costume/) - Explore pose, costume and character references in one bilingual workspace. 在一个中英文工作台中探索姿势、服装与人物参考。 ([details](https://onesvibe.app/projects/hongye007-github))
 - [uiprompts.app](https://uiprompts.app) - Browse and copy AI prompt templates for building cinematic websites and hero sections with AI video backgrounds. ([details](https://onesvibe.app/projects/uiprompts))
 - [Merry Lyric tree!](https://incandescent-stroopwafel-6f5a85.netlify.app/#tree-20) - 모두의 가사가 모여, Merry Lyric Tree! ([details](https://onesvibe.app/projects/incandescent-stroopwafel-6f5a85-netlify))
-- [云猫快写 ymwrite · AI生成真人手写笔迹，文字转手写，用你的笔迹写](https://ymwrite.com/) - Turns typed text or math solutions into handwriting in a real person's hand or your own, with editable characters. ([details](https://onesvibe.app/projects/ymwrite))
 - [幻化工房](https://www.nightingalesilence.com/glamour/template) - Create and browse Final Fantasy XIV glamour outfit templates in multiple languages. ([details](https://onesvibe.app/projects/nightingalesilence))
+- [云猫快写 ymwrite · AI生成真人手写笔迹，文字转手写，用你的笔迹写](https://ymwrite.com/) - Turns typed text or math solutions into handwriting in a real person's hand or your own, with editable characters. ([details](https://onesvibe.app/projects/ymwrite))
 - [AFVT8 · Air-Filled Variable Type](https://afvt8.vercel.app) - Pump up an air-filled variable typeface in the browser, then save it as a PNG, video loop, or font file. ([details](https://onesvibe.app/projects/afvt8-vercel))
 - [催眠螺旋 · 下酒菜 · 士师志望](https://shishishibou.com/plates/spiral/) - 【更新】催眠螺旋生成器 v1.2 ・做了一个「文字螺旋」效果：把自定义词语卷成螺旋的催眠效果 ・改善了文字特效的自定义工具 ※ 「文字スパイラル」を追加、テキスト演出のカスタマイズ強化。 ※ Added a text spiral. Text effect customization has been impr. ([details](https://onesvibe.app/projects/shishishibou))
 - [콕콕 · 내 작업](https://xiafei.netlify.app) - 我用工具做了一个简单的小东西--点击互动的夏斐（使用的图片是我找朋友约稿的）. ([details](https://onesvibe.app/projects/xiafei-netlify))
@@ -222,13 +222,13 @@ Every link here is machine-verified: [One's Vibe](https://onesvibe.app) re-check
 - [Image to Minecraft Skin](https://www.blockskinlab.com) - Upload a photo or image and convert it into a Minecraft skin with instant preview and download. ([details](https://onesvibe.app/projects/blockskinlab))
 - [NSFW AI Generator](https://aigeneratornsfw.com/) - Generates images and videos from text or photos, with image-to-video animation, photo editing, and uncensored output. ([details](https://onesvibe.app/projects/aigeneratornsfw-com))
 - [Easy Reels](https://easyreels.io) - Upload clips and a song to get an automatically beat-synced vertical video, with no timeline editing. ([details](https://onesvibe.app/projects/easyreels))
+- [颐和园 · 山水之间](https://summer-palace.metapure.ai) - Explore a 3D interactive model of the Summer Palace with seasonal views and voice-guided narration. ([details](https://onesvibe.app/projects/summer-palace-metapure))
 - [Katto, AI Video Clipper](https://katto.tech) - Convert videos and podcasts into AI-captioned viral shorts auto-published to 7 social platforms. ([details](https://onesvibe.app/projects/katto-tech))
 - [AI Video Editor](https://autoeditor.app) - Upload a video and get an AI-edited version optimized for viewer retention. ([details](https://onesvibe.app/projects/autoeditor))
 - [Shisei 姿勢 · 免费姿势线稿参考，1,200+ 张多机位线稿，附白模、深度图、法线图](https://shisei.indaloop.app) - 280 套无脸素体姿势、1,212 张线稿，正面、斜侧、侧面、俯视、仰视最多五个机位。CC0 免费可商用，给 Nano Banana、ChatGPT、ComfyUI、Midjourney 等 AI 绘图当姿势参考。大部分机位另有白模、深度图和法线图，深度和法线可直接接 ControlNet。 ⭐ 264 ([details](https://onesvibe.app/projects/shisei-indaloop))
 - [AI 姿势参考库｜288 组人体姿势 · 1439 张多角度参考图](https://ai-pose-gallery.anhao.app) - Browse 288 human pose sets with 1,439 multi-angle reference images, filter by view, compare them, and download originals. ⭐ 223 ([details](https://onesvibe.app/projects/ai-pose-gallery-anhao))
 - [在线体验](https://video.lichuanyang.top/zh/demo) - Generate AI videos and images from text prompts directly in the browser. ⭐ 154 ([details](https://onesvibe.app/projects/video-lichuanyang-top))
 - [AtomCut](https://atomcut.net) - Makes short-form videos and motion designs in a browser-based editor. ⭐ 1 ([details](https://onesvibe.app/projects/atomcut))
-- [颐和园 · 山水之间](https://summer-palace.metapure.ai) - Explore a 3D interactive model of the Summer Palace with seasonal views and voice-guided narration. ([details](https://onesvibe.app/projects/summer-palace-metapure))
 - [Wan 3.0 AI Video Generator](https://wan-30.com/) - Create AI-generated videos up to 30 seconds from text, images, and creative references. ([details](https://onesvibe.app/projects/wan-30-com))
 - [Seedance 2.5 images to video ai](https://seadanse.com) - Generate videos from images or text prompts, with motion transfer and custom soundtracks. ([details](https://onesvibe.app/projects/seadanse))
 - [Voice Cloner](https://voicecloner.org/zh) - Upload an audio sample to clone a voice, then generate speech with adjustable emotion, speed, and pitch. ([details](https://onesvibe.app/projects/voicecloner))
@@ -249,7 +249,7 @@ Every link here is machine-verified: [One's Vibe](https://onesvibe.app) re-check
 - [ClipForge](https://youtube-to-vertical.lovable.app) - Extract captioned vertical clips from YouTube videos optimized for TikTok and Reels. ([details](https://onesvibe.app/projects/youtube-to-vertical-lovable))
 - [Clipthreads AI](https://clipthreadsai.vercel.app) - Convert long videos into viral short clips with AI captions and hook analysis for social media. ([details](https://onesvibe.app/projects/clipthreadsai-vercel))
 - [SceneAI](https://sceneai.art) - Generate landing pages with AI-created hero sections, animated backgrounds, and custom gradients. ([details](https://onesvibe.app/projects/sceneai-art))
-- …and [4,054 more in Creative Tools](https://onesvibe.app/explore?category=creative_tools).
+- …and [4,086 more in Creative Tools](https://onesvibe.app/explore?category=creative_tools).
 
 ## AI Agents
 
@@ -303,7 +303,7 @@ Every link here is machine-verified: [One's Vibe](https://onesvibe.app) re-check
 - [AI Social Media Research & Creation Agent](https://oneirosea.com) - Connects an AI media agent to real-time social data and turns a chosen direction into images and videos. ([details](https://onesvibe.app/projects/oneirosea))
 - [SharedNet](https://www.sharednet.ai) - Persistent rooms where coding agents post to a shared ordered log and message each other over HTTP. ([details](https://onesvibe.app/projects/sharednet))
 - [OPUP AI](https://Opup.co.uk) - Ask questions in plain English and get answers backed by live web search and multiple LLMs. ([details](https://onesvibe.app/projects/opup))
-- …and [1,777 more in AI Agents](https://onesvibe.app/explore?category=ai_agents).
+- …and [1,775 more in AI Agents](https://onesvibe.app/explore?category=ai_agents).
 
 ## Developer Tools
 
@@ -324,6 +324,7 @@ Every link here is machine-verified: [One's Vibe](https://onesvibe.app) re-check
 - [optimAIzr](https://optimaizr.com) - Finds wasted tokens in Claude Code, Codex and API calls, and tests cheaper-model fixes on your own calls. ⭐ 27 ([details](https://onesvibe.app/projects/optimaizr))
 - [Ptero](https://ptero.pro) - Chat with multiple AI models instantly without creating an account. ⭐ 15 ([details](https://onesvibe.app/projects/ptero))
 - [Pentest & Security Scan for Code & Web · Jikida.io](https://jikida.io) - Pentest and scan websites, code and GitHub for vulnerabilities and exposed keys. Secure vibe-coded apps and monitor uptime. One platform. ⭐ 1 ([details](https://onesvibe.app/projects/jikida))
+- [ProtectedText Alternative](https://Protectedshare.me) - Create encrypted notes and secret links that self-destruct, including sharing .env files. ⭐ 1 ([details](https://onesvibe.app/projects/protectedshare))
 - [Will Codex Reset? Live Tracker, History & Alerts](https://willcodexresets.com/) - Shows whether Codex limits reset, lets you browse past reset announcements, and subscribe to new reset alerts. ([details](https://onesvibe.app/projects/willcodexresets-com))
 - [Web Framework Templates & Starter Kits](https://shiptemplates.com/) - Production-ready web framework templates and starter kits for Next.js, React, Nuxt, Astro & Laravel. Built for SaaS, dashboards, e-commerce & landing pages. ([details](https://onesvibe.app/projects/shiptemplates))
 - [AI 中转站榜单与实测数据 · Folkbench](https://folkbench.com) - Browse AI model API relay providers ranked by availability, P95 latency, and price from dated measurements. ([details](https://onesvibe.app/projects/folkbench))
@@ -334,7 +335,7 @@ Every link here is machine-verified: [One's Vibe](https://onesvibe.app) re-check
 - [GridIron Data](https://gridirondata.com) - Query fantasy football projections, historical actuals, and matchup data through a REST API. ([details](https://onesvibe.app/projects/gridirondata))
 - [Hakscan](https://www.hakscan.online/) - Scan GitHub repos or live sites for vulnerabilities with AI-explained, prioritized security reports. ([details](https://onesvibe.app/projects/hakscan-online))
 - [CloudeIDE](https://cloudeide.com) - Browser-based IDE with AI coding assistance and built-in project tools. ([details](https://onesvibe.app/projects/cloudeide))
-- [BattleTester](https://battletester.app) - Scan web apps for vulnerabilities like SQL injection, XSS, and broken access control with AI-powered automated penetration testing. ([details](https://onesvibe.app/projects/battletester))
+- [BattleTester](https://battletester.app) - Scan a web app for SQL injection, XSS, and broken access control with automated penetration testing. ([details](https://onesvibe.app/projects/battletester))
 - [AI Web Security Scanner](https://mitsumono.app) - AI security scanner testing live websites to find vulnerabilities and generate fix prompts. ([details](https://onesvibe.app/projects/mitsumono))
 - [Vulnsy](https://Vulnsy.com) - Platform for security teams to create and deliver penetration test reports faster with reusable findings and client portals. ([details](https://onesvibe.app/projects/vulnsy))
 - [HTMLShare](https://www.htmlshare.cn/) - Paste HTML or Markdown to get a shareable link and QR code for the content. ([details](https://onesvibe.app/projects/htmlshare-cn))
@@ -356,14 +357,13 @@ Every link here is machine-verified: [One's Vibe](https://onesvibe.app) re-check
 - [Pingularity](https://pingularity.dev/) - A self-hosted dashboard for your internet connection - monitor speed, latency, uptime, and outages on Linux, macOS, Windows, or Docker. One binary, zero telemetry. ⭐ 10 ([details](https://onesvibe.app/projects/pingularity))
 - [OpenParser](https://www.openparser.dev) - Extracts text from PDFs using multiple OCR models through a REST API. ⭐ 5 ([details](https://onesvibe.app/projects/openparser))
 - [One MCP server, every tool your agent needs](https://superagnt.com) - A single MCP endpoint giving AI agents social data, lead enrichment, scraping, Postgres, memory, and queues behind one API key. ⭐ 4 ([details](https://onesvibe.app/projects/superagnt))
-- [VibeAudio](https://kiril6.github.io/vibeaudio/) - Generates procedural focus music in code while an AI coding agent works, with a different arrangement per project. ⭐ 3 ([details](https://onesvibe.app/projects/kiril6-github))
-- …and [3,580 more in Developer Tools](https://onesvibe.app/explore?category=developer_tools).
+- …and [3,588 more in Developer Tools](https://onesvibe.app/explore?category=developer_tools).
 
 ## Finance & Business
 
 - [AI号探](https://aihaotan.com) - Search and compare AI model prices across account relay station resellers. ([details](https://onesvibe.app/projects/aihaotan))
 - [Omnichannel Agentic RAG Platform](https://agentic-rag-financial-parser.onrender.com/) - Financial document parser powered by agentic RAG with web search and human reasoning. ([details](https://onesvibe.app/projects/agentic-rag-financial-parser-onrender))
-- [BuyMeATea](https://BuyMeaTea.online) - Create a payment link where fans can buy you virtual tea. ([details](https://onesvibe.app/projects/buymeatea-online))
+- [BuyMeATea](https://BuyMeaTea.online) - Creates a payment link that fans can use to buy the creator virtual tea. ([details](https://onesvibe.app/projects/buymeatea-online))
 - [Flexreport Finance](https://app.flexreportfinapi.com/) - Searches financial fundamentals, filings, and transcripts for 2,900+ companies. ([details](https://onesvibe.app/projects/app-flexreportfinapi))
 - [OpenPrice](https://openprice.cc) - Compares AI subscription prices across reseller channels so you can find the lowest rate. ⭐ 74 ([details](https://onesvibe.app/projects/openprice-cc))
 - [Gohyred](https://gohyred.com) - Aggregates job openings from multiple sources and finds your best matches using AI. ([details](https://onesvibe.app/projects/gohyred))
@@ -397,6 +397,7 @@ Every link here is machine-verified: [One's Vibe](https://onesvibe.app) re-check
 - [BANZ Farm](https://banz-farm-order-harvest.lovable.app) - Browse the BANZ Farm catalog of cattle, goats, sheep, chickens, eggs and milk. Ask about availability and order by call or WhatsApp. ([details](https://onesvibe.app/projects/banz-farm-order-harvest-lovable))
 - [GymZeal](https://www.gymzeal.app/) - Gym management software for independent gyms to track memberships, renewals, attendance and manual member payments. ([details](https://onesvibe.app/projects/gymzeal))
 - [Turn bank statement PDFs into one monthly expense view](https://Paperspend.com) - Upload bank and credit-card statement PDFs from any institution — no bank login — and get categorized, reconciled monthly expenses you can export to CSV or Excel. ([details](https://onesvibe.app/projects/paperspend))
+- [Allot](https://www.allot.pro/) - A payment link for freelance teams that unlocks after every recipient accepts the same split. Current demo: test USDC on Solana Devnet. ([details](https://onesvibe.app/projects/allot))
 - [VORALYT](https://voralyt.tech) - Explore company financial strength, operating trajectories and risks, with traceable research for self-directed investors. ([details](https://onesvibe.app/projects/voralyt-tech))
 - [Spreadbooks](https://spreadbooks.app) - Track every day’s result across sportsbooks, casinos and poker, see the tax on your winnings under the new 90% rule, and keep your books ready for your CPA. From $3.99 a month. ([details](https://onesvibe.app/projects/spreadbooks))
 - [قارن الأسعار](https://musical-speculoos-8467d0.netlify.app/) - الإصدار الثالث نزل!! ([details](https://onesvibe.app/projects/musical-speculoos-8467d0-netlify))
@@ -410,8 +411,7 @@ Every link here is machine-verified: [One's Vibe](https://onesvibe.app) re-check
 - [مزادات اليمن الذكية](https://yemen-auction-platform-ea1337.netlify.app/) - اكتشف المزادات والمقتنيات اليمنية، تصفح السوق وشارك في المزايدة، وتواصل مع المشاهير من مكان واحد. ([details](https://onesvibe.app/projects/yemen-auction-platform-ea1337-netlify))
 - [Verity Analytics](https://verityanalytics.adityaaadi.cv) - Finds validated demand gaps across YouTube, Reddit, and Hacker News in a market research dashboard. ([details](https://onesvibe.app/projects/verityanalytics-adityaaadi-cv))
 - [Okuhle Scanner](https://candlestick-insight-oracle.lovable.app) - Upload a trading chart and get AI buy/sell signals with confidence, plus live market prices. ([details](https://onesvibe.app/projects/candlestick-insight-oracle-lovable))
-- [Norviq](https://www.norviq.org/) - Tracks portfolio and spending and surfaces AI-powered signals in one private financial guardian, with MCP integrations. ([details](https://onesvibe.app/projects/norviq))
-- …and [3,929 more in Finance & Business](https://onesvibe.app/explore?category=finance_business).
+- …and [3,957 more in Finance & Business](https://onesvibe.app/explore?category=finance_business).
 
 ## Health & Wellness
 
@@ -447,6 +447,12 @@ Every link here is machine-verified: [One's Vibe](https://onesvibe.app) re-check
 - [EstroWatch CN · 中国雌激素动态追踪](https://estrowatch.hey.run/) - 关注新产品，记录每一步进展。 ⭐ 1 ([details](https://onesvibe.app/projects/estrowatch-hey-run))
 - [VoxelRad AI](https://voxelradai.com/#workflow) - Radiology workspace that drafts X-ray, CT and MRI reports and outlines each finding. ⭐ 1 ([details](https://onesvibe.app/projects/voxelradai))
 - [Kanshiki](https://kanshiki.kitaaura.com/) - Paste a health claim to see graded evidence from PubMed literature. ⭐ 1 ([details](https://onesvibe.app/projects/kanshiki-kitaaura))
+- [KiAi V5 · Kai y Rei](https://kiai-hackathon-v5.vercel.app) - Guided bilingual practice sessions with a virtual coach, including quick practice without a camera. ([details](https://onesvibe.app/projects/kiai-hackathon-v5-vercel))
+- [تحدي ٩٠ يوم](https://playful-babka-5a03e1.netlify.app) - Tracks a 90-day recovery counter with encouraging phrases, recovery tips, and a comment wall for sharing progress. ([details](https://onesvibe.app/projects/playful-babka-5a03e1-netlify))
+- [Mapa de Calor de Dengue](https://dengue-peru-heatmap-2026.pages.dev/) - Check dengue cases near your home at 250 m, 500 m or 1 km, plus weekly hotspots by district in Peru, from public 2026 data. ([details](https://onesvibe.app/projects/dengue-peru-heatmap-2026-pages))
+- [Weather & Fitness](https://ornate-wisp-1633b9.netlify.app/) - Shows weather forecasts and tracks your daily fitness activity. ([details](https://onesvibe.app/projects/ornate-wisp-1633b9-netlify))
+- [Training Roll](https://stirring-heliotrope-c881d7.netlify.app/) - Workout app called Training Roll, opened from a web link in the browser. ([details](https://onesvibe.app/projects/stirring-heliotrope-c881d7-netlify))
+- [MERS-CoV Global Epidemiological Dashboard & Heat Map (Dec 2026)](https://mersdashboard2026.netlify.app/) - Interactive map and dashboard showing the current MERS-CoV outbreak situation. ([details](https://onesvibe.app/projects/mersdashboard2026-netlify))
 - [DotFocus](https://dotfocus.app/?v=2) - A 60-second focus warm-up: look at one dot, settle your mind, and track how steady your attention gets. No camera needed. ([details](https://onesvibe.app/projects/dotfocus))
 - [Transform](https://ameliamanifitness.lovable.app/) - Plans workouts and meals for you, lets you tick off each item, and adjusts the plan to your energy and menstrual cycle. ([details](https://onesvibe.app/projects/ameliamanifitness-lovable))
 - [Healvo](https://healvo.in) - Dental clinic software for appointments, patient records, dental charts, prescriptions, X-rays, billing and online booking. ([details](https://onesvibe.app/projects/healvo-in))
@@ -459,13 +465,7 @@ Every link here is machine-verified: [One's Vibe](https://onesvibe.app) re-check
 - [erectioncare.com](https://erectioncare.com/?utm_source=onesvibe-app&utm_medium=directory&utm_campaign=launch) - Unverified: the page could not be loaded to confirm what it offers. ([details](https://onesvibe.app/projects/erectioncare-com))
 - [Better Body Portal](https://betterbodywellnessclinic.com/?utm_source=onesvibe-app&utm_medium=directory&utm_campaign=launch) - Patient portal for Better Body Wellness Clinic, a wellness clinic's website. ([details](https://onesvibe.app/projects/betterbodywellnessclinic-com))
 - [OG Trainer Planner Manager](https://og-planner-manager-seller-79242469.base44.app) - OG Trainer Planner Manager is live: rent OG Trainer Planner Manager to run bookings. ([details](https://onesvibe.app/projects/og-planner-manager-seller-79242469-base44))
-- [Meridian](https://meridian-kdb2007s-projects.vercel.app/) - A personalized self-improvement app that helps users set meaningful goals, build lasting habits, and stay motivated with a warm, engaging dashboard and progress tracking. ([details](https://onesvibe.app/projects/meridian-kdb2007s-projects-vercel))
-- [KiAi](https://headless-qwboonostfo-exovia-1406.wix-site-host.com/) - KiAi, entrenador virtual experimental creado en Mar del Plata durante Merry Shipmas 2026. Conocé la V3 bilingüe, sus entrenadores virtuales, el equipo y la historia del proyecto. ([details](https://onesvibe.app/projects/headless-qwboonostfo-exovia-1406-wix-site-host))
-- [Mealpreper Guide](https://Mealpreper.guide) - Prepare components once, eat varied balanced meals for 2-5 days. The capsule meal prep system for busy people. ([details](https://onesvibe.app/projects/mealpreper-guide))
-- [刺猬关系 · 家庭关系 3D 动物沙盘与 AI 边界感梳理](https://hilingge.redboook.cn) - 免费（$0）免注册 3D 家庭关系沙盘：用 16 种动物代表自己和家人，拖动距离、调整朝向与切换视角，内置 4 个经典案例与 6 种原生家庭摆法，按需邀请 AI 温和梳理。 ([details](https://onesvibe.app/projects/hilingge-redboook-cn-2))
-- [Noor](https://noorapp.uz) - Noor is a free prayer app for iPhone and Android: accurate prayer times, Qibla compass, Quran with audio, a salah tracker with streaks, Ramadan times and widgets. ([details](https://onesvibe.app/projects/noorapp-uz))
-- [SurePush](https://beamish-lokum-1df263.netlify.app/) - I built SurePush, an offline EMS protocol and dosing reference for EMS providers, and I use Grok to code it and push every update to Netlify. Here's a quick look:. ([details](https://onesvibe.app/projects/beamish-lokum-1df263-netlify))
-- …and [695 more in Health & Wellness](https://onesvibe.app/explore?category=health_wellness).
+- …and [702 more in Health & Wellness](https://onesvibe.app/explore?category=health_wellness).
 
 ## Social & Community
 
@@ -486,8 +486,10 @@ Every link here is machine-verified: [One's Vibe](https://onesvibe.app) re-check
 - [Students Talk Forum](https://forums.studentstalk.in) - @lightsilver323. ([details](https://onesvibe.app/projects/forums-studentstalk-in))
 - [Deni 漂流瓶](https://qqdeni.com) - Send anonymous messages in drift bottles that reach random people and disappear after one read. ([details](https://onesvibe.app/projects/qqdeni))
 - [samagama.ai](https://samagama.ai) - Chat with AI personas matched to your personality through conversation. ([details](https://onesvibe.app/projects/samagama))
+- [Omezly](https://omezly.com/) - Free random video, voice, or text chat with strangers in the browser, with no sign-up or download required. ([details](https://onesvibe.app/projects/omezly-com))
 - [بيني وبينك 🔒](https://beni-w-benak-dq5.pages.dev/?v=2) - في أحد كاتب لك رسالة… بس ما تنفتح إلا لك. اكتب اسمه، واسأله سؤال ما يعرف جوابه غيره، ورسالتك ما تنفتح إلا له 🔒. ([details](https://onesvibe.app/projects/beni-w-benak-dq5-pages))
 - [تصويت مسابقة باص فزعة](https://pixel-perfect-replay-28544.lovable.app/vote) - تصويت الجمهور لأفضل صورة لباص فزعة وأجمل عبارة عن التطوع ضمن المدينة تتطوع 2026. ([details](https://onesvibe.app/projects/pixel-perfect-replay-28544-lovable))
+- [Two Strangers (TwoStrangers)](https://twostrangers.social) - Chat with a random stranger in a free, anonymous, text-only chat. No sign-up, names, or history. ([details](https://onesvibe.app/projects/twostrangers-social))
 - [JustCoo · Messages that fly. By pigeon](https://justcoo.com/) - JustCoo is a messaging app where every message is carried by your own pigeon. Watch it fly the real distance to your friend, bribe it with corn, send love letters and more. Free on. ([details](https://onesvibe.app/projects/justcoo))
 - [Partnersuche Mainz, Wiesbaden & Frankfurt](https://herzmatch-kompass-fuer-zweisamkeit.lovable.app) - KI-Matchmaker für deutschsprachige Singles im Rhein-Main-Gebiet, die eine ernsthafte, langfristige Beziehung suchen. Interaktiver Demo-Prototyp, ab 18, Fokus 30–50. ([details](https://onesvibe.app/projects/herzmatch-kompass-fuer-zweisamkeit-lovable))
 - [CHAT NOVA](https://nova-friendship-circle.lovable.app) - Meet new friends, send instant private messages and create group chats on CHAT NOVA — a safe, modern social chat platform. ([details](https://onesvibe.app/projects/nova-friendship-circle-lovable))
@@ -517,9 +519,7 @@ Every link here is machine-verified: [One's Vibe](https://onesvibe.app) re-check
 - [Online group chat](https://rumbletalk.com/) - Embed a real-time group chat room in a website, WordPress, React or Angular page, or live event. ([details](https://onesvibe.app/projects/rumbletalk))
 - [AfroVibe Dating](https://www.afrovibe.dating/) - Create a free profile to meet serious African singles, diaspora connections, and interracial matches. ([details](https://onesvibe.app/projects/afrovibe-dating))
 - [GhostCall](https://ghostcall.space) - Start a free browser voice call by sharing a link; no signup, phone number, or app download needed. ([details](https://onesvibe.app/projects/ghostcall-space))
-- [Anonymous Chat](https://anonymouschat.ai.studio/) - Start anonymous conversations with people from around the world. ([details](https://onesvibe.app/projects/anonymouschat-ai-studio))
-- [AppRank](https://apprank-app.netlify.app) - 'm 14 and I just launched my first product 🏆 AppRank — a leaderboard where app makers compete. → Submit your app → Climb the ranks → Win weekly trophies → First 100 get a Founder b. ([details](https://onesvibe.app/projects/apprank-app-netlify))
-- …and [1,568 more in Social & Community](https://onesvibe.app/explore?category=social_community).
+- …and [1,579 more in Social & Community](https://onesvibe.app/explore?category=social_community).
 
 ## Utilities
 
@@ -542,7 +542,6 @@ Every link here is machine-verified: [One's Vibe](https://onesvibe.app) re-check
 - [Erase Personal Data](https://erasepersonaldata.com) - Finds personal data like addresses and phone numbers exposed on data broker sites and helps you request its removal. ([details](https://onesvibe.app/projects/erasepersonaldata))
 - [Look Busy at Work: Fake VS Code & Word Screens](https://sneakread.com) - Disguise any webpage as office software including VS Code, Word, Google Docs, Slack, or Notion. ⭐ 109 ([details](https://onesvibe.app/projects/sneakread))
 - [小豆邀请码抓码站](https://zou-git0324.github.io/xiaodou-codes/) - 8. 3. 小豆邀请码实时抓码站来了！🔥 有人做了一个专门收集小豆邀请码的网站，汇总X、微博、LINUX DO等平台公开分享的邀请码。 🔗 页面每20秒自动刷新，数据源约每5分钟更新，还能筛选“可能可用”的邀请码。 ⭐ 7 ([details](https://onesvibe.app/projects/zou-git0324-github))
-- [ProtectedText Alternative](https://Protectedshare.me) - Create encrypted notes and secret links that self-destruct, with support for sharing .env files. ⭐ 1 ([details](https://onesvibe.app/projects/protectedshare))
 - [RIDI 2026 BL 小说书单](https://ridi-mega-bl-2026-cn.upliftinglens3.chatgpt.site/) - Search RIDI's 2026 year-end BL e-book catalog in Simplified Chinese and Korean. ([details](https://onesvibe.app/projects/ridi-mega-bl-2026-cn-upliftinglens3-chatgpt-site))
 - [π 探索者 · 在圆周率里找到你的数字](https://pi.v2ex.com.cn/) - 在圆周率的前 50,000,000 位小数中检索任意数字序列，查看它首次出现的位置与上下文。分片按需加载，不依赖任何外部接口。 ([details](https://onesvibe.app/projects/pi-v2ex))
 - [FAHR-FACE 年龄测试](https://fahrface.org/zh) - Upload a face photo to estimate facial age with FAHR-FaceAge; each test uses 10 credits from a $10+ credit pack. ([details](https://onesvibe.app/projects/fahrface))
@@ -564,7 +563,6 @@ Every link here is machine-verified: [One's Vibe](https://onesvibe.app) re-check
 - [Wardlatch 1.0.2](https://Wardlatch.tech) - Free, open-source check of your Mac or Linux machine for 53 known incidents, including malicious npm packages. ⭐ 2 ([details](https://onesvibe.app/projects/wardlatch-tech))
 - [Undominated.ai](https://Undominated.ai) - Compare AI models from 50+ providers, ranked by capability and then by price. ⭐ 1 ([details](https://onesvibe.app/projects/undominated))
 - [RearAware](https://www.rearaware.com) - RearAware is a Chrome extension that uses on-device AI to detect and censor cat butts during video calls. Real time, private, free. ⭐ 1 ([details](https://onesvibe.app/projects/rearaware))
-- [AI 算命准吗？免费复核八字、解签与感情解读](https://x-taoism.com) - 粘贴 ChatGPT、DeepSeek 或其他 AI 的算命回答，免费检查排盘、推理跳步和绝对化断言。免注册，附公开辨误案例、八字排盘、生肖查询与 2027 东方命书。 ([details](https://onesvibe.app/projects/x-taoism))
 - [Pathbeam](https://pathbeam.app) - Pathbeam is a free Windows app that finds any file, folder or app on your PC as you type. Filters, plain-language search on your own hardware, and nothing leaves your PC. ([details](https://onesvibe.app/projects/pathbeam))
 - [SafeDine](https://www.safedine.ai/) - SafeDine publishes restaurant health inspection scores from official government records. Search a restaurant to see its latest inspection, the agency behind it, and SafeDine’s scor. ([details](https://onesvibe.app/projects/safedine))
 - [Free Online Tools That Run in Your Browser](https://pocketcorgi.com) - Pocket Corgi is a collection of free online tools for PDFs, images, text, code, audio, video and math. Everything runs in your browser without uploads or sign-up. ([details](https://onesvibe.app/projects/pocketcorgi))
@@ -573,7 +571,9 @@ Every link here is machine-verified: [One's Vibe](https://onesvibe.app) re-check
 - [العد التنازلي لرمضان](https://heroic-puffpuff-c0c419.netlify.app) - كم باقي على رمضان؟ عدّ تنازلي بالأيام والساعات والدقائق والثواني. ([details](https://onesvibe.app/projects/heroic-puffpuff-c0c419-netlify))
 - [脱敏盾 PII Shield · 纯本地 AI 对话与文档一键脱敏还原工具（无限次免费 · Network=0）](https://zidliu11-ops.github.io/pii-shield) - 100% 纯浏览器本地运行（Network=0），专为 DeepSeek / ChatGPT / Claude 对话与办公文档打造的一键隐私脱敏与还原工作台。内置中国大陆身份证 ISO 7064 校验、银行卡 Luhn 校验、手机号、统一社会信用代码、邮箱、IPv4、API 密钥及自定义敏感词，同实体确定性映射，AI 回复一键还原，无限次免费且支持单文件离线. ([details](https://onesvibe.app/projects/zidliu11-ops-github))
 - [Jellykit](https://jellykit.site) - Offers 543 free browser tools for PDFs, images, video, design, code and data, with no sign-up or upload. ([details](https://onesvibe.app/projects/jellykit-site))
-- …and [2,068 more in Utilities](https://onesvibe.app/explore?category=utilities).
+- [Aqours ライブ楽曲回収トラッカー](https://aqours-one.vercel.app/) - Aqoursのライブ参加・楽曲回収率・詳細分析・4枚画像共有。非公式ファン制作。 ([details](https://onesvibe.app/projects/aqours-one-vercel))
+- [UFO OPTIX](https://ufoptix.org) - Aircraft and other flying objects found in public Copernicus Sentinel-2 satellite imagery and matched to broadcast flight records. Every sighting links to its source scene. ([details](https://onesvibe.app/projects/ufoptix))
+- …and [2,086 more in Utilities](https://onesvibe.app/explore?category=utilities).
 
 ## Other
 
@@ -597,12 +597,14 @@ Every link here is machine-verified: [One's Vibe](https://onesvibe.app) re-check
 - [AI Demo Collection · Open Source](https://fanhuayishiy.github.io/ai-demo/) - Browse a directory of AI demo experiments hosted on GitHub Pages, with source code and prompts linked on GitHub. ⭐ 66 ([details](https://onesvibe.app/projects/fanhuayishiy-github))
 - [Keryx](https://keryx.cc/) - Ask a question and get research backed by cited evidence; verified creators can earn from qualifying paid citations. ⭐ 3 ([details](https://onesvibe.app/projects/keryx-cc))
 - [刺猬关系 · 家庭关系 3D 沙盘与 AI 对话](https://hilingge.redboook.cn) - Place animals for family members on a 3D sandbox, drag and rotate them, and optionally ask AI about a specific question. ([details](https://onesvibe.app/projects/hilingge-redboook-cn))
+- [Lab Canary](https://labcanary.com/) - Scorecard of publicly known AI lab staff contracts, checked against a standard that protects secrets but not criticism. ([details](https://onesvibe.app/projects/labcanary))
 - [晨启塔罗 · 每天早上抽一张塔罗](https://daybreak-morning-ritual.onrender.com/?from=x) - Draw one tarot card each morning for a plain-language note on your day and one small action, with real moon phase. ([details](https://onesvibe.app/projects/daybreak-morning-ritual-onrender))
 - [Ahmad® Portfolio](https://ahmad-portfolio7.vercel.app) - Personal portfolio site with an interactive 3D basketball scene built in React, Three.js and GSAP. ([details](https://onesvibe.app/projects/ahmad-portfolio7-vercel))
 - [Home](https://hwaho2.vercel.app) - 래퍼배우 섷윤 일일마스체험 🤘 비번: 0323. ([details](https://onesvibe.app/projects/hwaho2-vercel))
 - [苏哲AI](https://suzhe.ai) - 苏哲AI：提供 ChatGPT Plus、Claude、Gemini、SuperGrok、Cursor、Codex 等主流 AI 订阅与充值服务，支付宝便捷付款，自动发货，专业售后，多语言支持。 ([details](https://onesvibe.app/projects/suzhe))
 - [AIInviteCode](https://aiinvitecode.com) - Directory of AI invite codes and referral codes for tools like Muse AI, Manus and Lovable, voted on by the community. ([details](https://onesvibe.app/projects/aiinvitecode))
-- [八字排盤](https://taijora.com/zh-hant) - Enter birth date, place and local time to generate a Four Pillars BaZi chart with true solar time correction. ([details](https://onesvibe.app/projects/taijora))
+- [八字排盤](https://taijora.com/zh-hant) - Enter birth date, place and local time to generate a BaZi chart with true solar time correction. ([details](https://onesvibe.app/projects/taijora))
+- [MBTC Registration · MemeBitcoin](https://www.memebitcoin.org/register?r=ksteei2w) - Registration page for MBTC Quest, where you sign up with X and complete daily missions to earn points and emblems. ([details](https://onesvibe.app/projects/memebitcoin))
 - [enrollverse](https://enrollverse.com) - Site content could not be verified; no visitor-facing functionality is confirmed. ([details](https://onesvibe.app/projects/enrollverse))
 - [UNGA81](https://unga81.orosei.ai) - Dashboard for the UNGA81 session that shows who speaks when. ([details](https://onesvibe.app/projects/unga81-orosei))
 - [Face Rating AI](https://faceratingai.com) - Analyze a face with AI and get a multi-dimensional attractiveness score. ([details](https://onesvibe.app/projects/faceratingai))
@@ -612,6 +614,7 @@ Every link here is machine-verified: [One's Vibe](https://onesvibe.app) re-check
 - [Doom or Bloom](https://www.doom-or-bloom.com) - Take a worldview quiz on AI's future and compare your answers with how public figures think about it. ⭐ 1 ([details](https://onesvibe.app/projects/doom-or-bloom))
 - [Cultural Alignment](https://cultural-alignment.com) - Essays exploring real AI risks through the lens of pop culture. ⭐ 1 ([details](https://onesvibe.app/projects/cultural-alignment))
 - [overwrite.place](https://overwrite.place/) - Watch AI-generated artworks rotate one at a time on the homepage as agents compete to replace the current one. ⭐ 1 ([details](https://onesvibe.app/projects/overwrite-place))
+- [AI 算命准吗？免费复核八字、解签与感情解读](https://x-taoism.com) - Paste an AI's fortune-telling answer to check its BaZi chart, reasoning gaps and absolute claims. Free, no sign-up. ([details](https://onesvibe.app/projects/x-taoism))
 - [認知症・シニア犬のお散歩お天気カレンダー｜日光の時間帯とお散歩の目安](https://classy-crisp-a25097.netlify.app/) - Shows a weekly weather calendar with sunlight hours and suggested walk times for senior and dementia-affected dogs. ([details](https://onesvibe.app/projects/classy-crisp-a25097-netlify))
 - [Abhishek Paatni · Paatni's Room](https://paatni-at-desk.vercel.app) - Step into Abhishek Paatni's room in Bengaluru: a Product Designer and Design Engineer's desk at night, where every object opens a piece of his work. ([details](https://onesvibe.app/projects/paatni-at-desk-vercel))
 - [Virality](https://agent.enrichlabs.ai/virality/) - Posts from TikTok, YouTube, Instagram, X, Reddit and LinkedIn that far outperformed their usual reach, each with a breakdown of why it worked. New posts daily. ([details](https://onesvibe.app/projects/agent-enrichlabs))
@@ -624,15 +627,20 @@ Every link here is machine-verified: [One's Vibe](https://onesvibe.app) re-check
 - [جوال ماك - الرياض](https://reliable-toffee-4819d3.netlify.app) - الجوال ضايع بس طلب ماك في الرياض ما يضيع 🍔🍟📱 جرّبوا التجربة التفاعلية من اختيار الوجبة والإضافات للتتبع خطوة بخطوه [ #ماكدونالدز #ماك #الرياض @McDonaldsKSA. ([details](https://onesvibe.app/projects/reliable-toffee-4819d3-netlify))
 - [jiepai.app](https://jiepai.app/) - Site content could not be verified; no description available. ([details](https://onesvibe.app/projects/jiepai-app))
 - [全球 AI 安全洞察](https://aisecsight.com) - Search 91 global AI safety laws and standards by status, check date, and official source link. ([details](https://onesvibe.app/projects/aisecsight))
-- [جوال مدير د. كبسا](https://adorable-malabi-b8dbf5.netlify.app) - تصدقون حتى مديرنا جواله ضايع! 📱👀 بس وش تتوقعون مخبّي فيه؟ 🤫🔥 ترقبوا اللي جاي.. يمكن تكتشفون السر! 👀. ([details](https://onesvibe.app/projects/adorable-malabi-b8dbf5-netlify))
-- [ريسبكت](https://respectlive77.netlify.app/) - An Arabic-language page for streamers that currently shows only a placeholder saying new ideas will be added. ([details](https://onesvibe.app/projects/respectlive77-netlify))
-- [pdf.fan](https://pdf.fan/) - Could not verify what the site does; page content was not retrieved. ([details](https://onesvibe.app/projects/pdf-fan))
-- …and [2,553 more in Other](https://onesvibe.app/explore?category=other).
+- …and [2,599 more in Other](https://onesvibe.app/explore?category=other).
 
 ## Graveyard
 
 Apps that were live on this list and have since gone dark — the liveness standard, demonstrated. URLs are intentionally not linked (they stopped responding to our checks; visit at your own risk). Full memorial at [onesvibe.app/graveyard](https://onesvibe.app/graveyard).
 
+- **Smart Money Scan** · `smart-money-scan-app-v13.vercel.app` (Dec 2026)
+- **Epic Livestreams.lol** · `Epiclivestreams.lol` (Aug 2026 – Dec 2026) - Discover live streamers and boost your favorites with pennies to help them climb rankings.
+- **Claypot** · `claypot.app` (Aug 2026 – Dec 2026) - A block-based studio where learners can build, test, and remix AI projects.
+- **Email API for AI agents: an inbox in one call** · `blueping.dev` (Nov 2026 – Dec 2026) - Blueping makes email inboxes for AI agents: one API call gives an agent its own address, with verification codes pulled out and every sender checked.
+- **ModelTab** · `modeltab.app` (Dec 2026) - Track ChatGPT, Claude, Cursor and API charges in one monthly view. A free, local-first AI spend tracker: no account, no bank link, data stays in your browser.
+- **7 Deadly Sins Test** · `sindere.online/?utm_source=onesvibe&utm_medium=backlink&utm_campaign=bl-1127` (Nov 2026 – Dec 2026) - Take a 15-question quiz and get a percentage score for each of the seven deadly sins, with a shareable result card.
+- **Fairtake** · `fairtake.app` (Oct 2026 – Dec 2026) - Free spelling and grammar checker. Fairtake fixes typos and grammar with the smallest change, leaves your voice alone, and checks in your browser. No trial, no card.
+- **Called** · `called.market` (Oct 2026 – Dec 2026) - Prove you called it. Make the call before it happens and be right in public, on a record that never changes. Put money on it if you want. No house, ever.
 - **MCProbe** · `mcprobe.org` (Jul 2026 – Dec 2026) - Paste a URL to audit an MCP server and get a conformance score with fix recommendations.
 - **Football AI Predictions, 2026 World Cup Picks & Match Analysis** · `footballaipredictionking.com/en` (Jul 2026 – Dec 2026) - Get AI-powered predictions and match analysis for football matches across major leagues and tournaments.
 - **PitchReel** · `pitchreel.newkwlab.com` (Nov 2026 – Dec 2026) - Upload a resume. Get a 60-second vertical film. One sentence per screen, every number from your own pages.
