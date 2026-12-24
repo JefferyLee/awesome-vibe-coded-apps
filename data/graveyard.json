@@ -1,5 +1,69 @@
 [
  {
+  "slug": "aistartuphub-win",
+  "title": "一人项目志 · AI 创业日报",
+  "short_description": "一人项目志，一份写给中文独立开发者的 AI 创业日报。从真实需求里，发现个人也能做的小项目。",
+  "live_url": "https://aistartuphub.win",
+  "published_at": "2026-11-20T20:09:49.719+00:00",
+  "updated_at": "2026-12-23T16:01:30.723094+00:00"
+ },
+ {
+  "slug": "supplementdex",
+  "title": "Supplement Checker | SupplementDEX",
+  "short_description": "Search any supplement or condition and see which products work — with patient-friendly and practitioner evidence summaries.",
+  "live_url": "https://www.supplementdex.com/supplement-checker",
+  "published_at": "2026-09-19T05:17:17.632+00:00",
+  "updated_at": "2026-12-23T16:01:30.569882+00:00"
+ },
+ {
+  "slug": "nilarts-de-deplexo",
+  "title": "NIL — Niche Internet Library",
+  "short_description": "Yo wso everyone. There's new big recent absolute peak website I made (not vibe coded... well mostly). It's an article library basically, specifically on niche topics or tutorials. ",
+  "live_url": "https://nilarts.de.deplexo.com",
+  "published_at": "2026-11-27T19:16:39.787+00:00",
+  "updated_at": "2026-12-23T16:01:30.386684+00:00"
+ },
+ {
+  "slug": "smartmoneyscan-app-v3-vercel",
+  "title": "Smart Money Scan | Smart Money Flow, Breakout & Stock Scanner",
+  "short_description": "https://t.co/Jw3cPDUOMo Smart money scan a new age trading tool our upcoming new project",
+  "live_url": "https://smartmoneyscan-app-v3.vercel.app/",
+  "published_at": "2026-12-01T20:26:03.672+00:00",
+  "updated_at": "2026-12-23T16:01:30.232645+00:00"
+ },
+ {
+  "slug": "phenomenal-toffee-7b8838-netlify",
+  "title": "騎手名言・迷言ガチャ",
+  "short_description": "🏇 騎手名言・迷言ガチャ（試作・語録未検証） 「走る馬は馬鹿、ダイワスカーレットはお馬鹿だった」 ― 安藤勝己 ― #騎手名言迷言ガチャ https://t.co/4HyDHIQrsn",
+  "live_url": "https://phenomenal-toffee-7b8838.netlify.app/",
+  "published_at": "2026-12-04T23:48:13.272+00:00",
+  "updated_at": "2026-12-23T16:01:30.067845+00:00"
+ },
+ {
+  "slug": "ottolab",
+  "title": "Otto Lab: ad creative, researched before it is written",
+  "short_description": "Generates ad copy, video scripts, and creative designs for DTC brands from research and customer voice inputs.",
+  "live_url": "https://ottolab.io",
+  "published_at": "2026-09-20T23:57:33.976+00:00",
+  "updated_at": "2026-12-23T16:01:29.899558+00:00"
+ },
+ {
+  "slug": "foodlinkpro-netlify",
+  "title": "FoodLink – Food Delivery",
+  "short_description": "Order food from local restaurants. Restaurant, rider and customer apps in one.",
+  "live_url": "https://foodlinkpro.netlify.app",
+  "published_at": "2026-11-27T20:35:10.82+00:00",
+  "updated_at": "2026-12-23T16:01:29.718622+00:00"
+ },
+ {
+  "slug": "evacplay-aholo-2026-vercel",
+  "title": "EvacPlay",
+  "short_description": "I’m building EvacPlay, a first-person fire drill you can play in your browser. I’d like to use Devin Bots to test a tricky Unity WebGL edge case: switch tabs one tick before rescue",
+  "live_url": "https://evacplay-aholo-2026.vercel.app/",
+  "published_at": "2026-11-20T19:30:10.753+00:00",
+  "updated_at": "2026-12-23T16:01:29.563565+00:00"
+ },
+ {
   "slug": "smart-money-scan-app-v13-vercel",
   "title": "Smart Money Scan | Smart Money Flow, Breakout & Stock Scanner",
   "short_description": "https://t.co/qZBwoL8ju3 https://t.co/ZenoLcnE30",
