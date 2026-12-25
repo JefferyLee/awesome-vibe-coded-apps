@@ -12,16 +12,16 @@ Every link here is machine-verified: [One's Vibe](https://onesvibe.app) re-check
 
 - [Editor's Picks](#editors-picks)
 - [Games & Play](#games--play) (3,804)
-- [Productivity](#productivity) (4,379)
+- [Productivity](#productivity) (4,380)
 - [Education](#education) (2,034)
 - [Creative Tools](#creative-tools) (4,220)
 - [AI Agents](#ai-agents) (1,871)
-- [Developer Tools](#developer-tools) (3,679)
+- [Developer Tools](#developer-tools) (3,680)
 - [Finance & Business](#finance--business) (4,108)
 - [Health & Wellness](#health--wellness) (767)
 - [Social & Community](#social--community) (1,685)
-- [Utilities](#utilities) (2,176)
-- [Other](#other) (2,751)
+- [Utilities](#utilities) (2,175)
+- [Other](#other) (2,750)
 - [Graveyard](#graveyard) (1,955)
 - [Use it from your agent](#use-it-from-your-agent)
 
@@ -141,7 +141,7 @@ Every link here is machine-verified: [One's Vibe](https://onesvibe.app) re-check
 - [FindIt AI](https://findit-test-123loavableapp.lovable.app) - Upload screenshots, PDFs and notes. FindIt reads the text inside so you can find anything in seconds. ([details](https://onesvibe.app/projects/findit-test-123loavableapp-lovable))
 - [ChatArchivr](https://Chatarchivr.com) - Export ChatGPT, Claude, Grok and Gemini chats to Markdown, PDF, JSON or HTML, locally with no account. ([details](https://onesvibe.app/projects/chatarchivr))
 - [SlideBySide](https://slidebyside.com/) - Upload a PDF or PowerPoint, share a link, and present together with shared slide control and live cursors. ([details](https://onesvibe.app/projects/slidebyside))
-- …and [4,329 more in Productivity](https://onesvibe.app/explore?category=productivity).
+- …and [4,330 more in Productivity](https://onesvibe.app/explore?category=productivity).
 
 ## Education
 
@@ -357,7 +357,7 @@ Every link here is machine-verified: [One's Vibe](https://onesvibe.app) re-check
 - [FENGARDE · Logs in. Evidence out](https://supermhel.github.io/fengarde/) - Self-hosted security pipeline that turns logs into evidence; the page only offers a recorded lab attack replay to watch. ⭐ 22 ([details](https://onesvibe.app/projects/supermhel-github))
 - [Pingularity](https://pingularity.dev/) - A self-hosted dashboard for your internet connection - monitor speed, latency, uptime, and outages on Linux, macOS, Windows, or Docker. One binary, zero telemetry. ⭐ 10 ([details](https://onesvibe.app/projects/pingularity))
 - [OpenParser](https://www.openparser.dev) - Extracts text from PDFs using multiple OCR models through a REST API. ⭐ 5 ([details](https://onesvibe.app/projects/openparser))
-- …and [3,629 more in Developer Tools](https://onesvibe.app/explore?category=developer_tools).
+- …and [3,630 more in Developer Tools](https://onesvibe.app/explore?category=developer_tools).
 
 ## Finance & Business
 
@@ -573,7 +573,7 @@ Every link here is machine-verified: [One's Vibe](https://onesvibe.app) re-check
 - [العد التنازلي لرمضان](https://heroic-puffpuff-c0c419.netlify.app) - كم باقي على رمضان؟ عدّ تنازلي بالأيام والساعات والدقائق والثواني. ([details](https://onesvibe.app/projects/heroic-puffpuff-c0c419-netlify))
 - [脱敏盾 PII Shield · 纯本地 AI 对话与文档一键脱敏还原工具（无限次免费 · Network=0）](https://zidliu11-ops.github.io/pii-shield) - 100% 纯浏览器本地运行（Network=0），专为 DeepSeek / ChatGPT / Claude 对话与办公文档打造的一键隐私脱敏与还原工作台。内置中国大陆身份证 ISO 7064 校验、银行卡 Luhn 校验、手机号、统一社会信用代码、邮箱、IPv4、API 密钥及自定义敏感词，同实体确定性映射，AI 回复一键还原，无限次免费且支持单文件离线. ([details](https://onesvibe.app/projects/zidliu11-ops-github))
 - [Jellykit](https://jellykit.site) - Offers 543 free browser tools for PDFs, images, video, design, code and data, with no sign-up or upload. ([details](https://onesvibe.app/projects/jellykit-site))
-- …and [2,126 more in Utilities](https://onesvibe.app/explore?category=utilities).
+- …and [2,125 more in Utilities](https://onesvibe.app/explore?category=utilities).
 
 ## Other
 
@@ -607,6 +607,7 @@ Every link here is machine-verified: [One's Vibe](https://onesvibe.app) re-check
 - [AIInviteCode](https://aiinvitecode.com) - Directory of AI invite codes and referral codes for tools like Muse AI, Manus and Lovable, voted on by the community. ([details](https://onesvibe.app/projects/aiinvitecode))
 - [八字排盤](https://taijora.com/zh-hant) - Enter birth date, place and local time to generate a BaZi chart with true solar time correction. ([details](https://onesvibe.app/projects/taijora))
 - [MBTC Registration · MemeBitcoin](https://www.memebitcoin.org/register?r=ksteei2w) - Registration page for MBTC Quest, where you sign up with X and complete daily missions to earn points and emblems. ([details](https://onesvibe.app/projects/memebitcoin))
+- [Quran, Hadith & Islamic AI](https://imammahdicivilizition.com) - Portal page for Quran, Hadith and Islamic AI offerings; no usable visitor features could be verified. ([details](https://onesvibe.app/projects/imammahdicivilizition))
 - [enrollverse](https://enrollverse.com) - Site content could not be verified; no visitor-facing functionality is confirmed. ([details](https://onesvibe.app/projects/enrollverse))
 - [UNGA81](https://unga81.orosei.ai) - Dashboard for the UNGA81 session that shows who speaks when. ([details](https://onesvibe.app/projects/unga81-orosei))
 - [Face Rating AI](https://faceratingai.com) - Analyze a face with AI and get a multi-dimensional attractiveness score. ([details](https://onesvibe.app/projects/faceratingai))
@@ -626,8 +627,7 @@ Every link here is machine-verified: [One's Vibe](https://onesvibe.app) re-check
 - [8PC](https://8pc.net/#open=nethood) - Opens a browser-based web OS with 3D gadgets, a doCli command line, Python practice and games. ([details](https://onesvibe.app/projects/8pc))
 - [Cellular Weight-Space Programming · Maze Solver](https://cellular-wsp-maze.onrender.com/) - Live demos let you watch a neural cellular automaton with hand-programmed weights find shortest paths through mazes. ([details](https://onesvibe.app/projects/cellular-wsp-maze-onrender))
 - [猴哥个人网站](https://houge.pw) - @Feljoy_ix 我链接了CF，做了一个网站， 确实方便，全程下命令和确认一下就行。 ([details](https://onesvibe.app/projects/houge-pw))
-- [جوال ماك - الرياض](https://reliable-toffee-4819d3.netlify.app) - الجوال ضايع بس طلب ماك في الرياض ما يضيع 🍔🍟📱 جرّبوا التجربة التفاعلية من اختيار الوجبة والإضافات للتتبع خطوة بخطوه [ #ماكدونالدز #ماك #الرياض @McDonaldsKSA. ([details](https://onesvibe.app/projects/reliable-toffee-4819d3-netlify))
-- …and [2,701 more in Other](https://onesvibe.app/explore?category=other).
+- …and [2,700 more in Other](https://onesvibe.app/explore?category=other).
 
 ## Graveyard
 

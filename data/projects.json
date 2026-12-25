@@ -1,5 +1,26 @@
 [
  {
+  "slug": "aicharactersheetgenerator-com",
+  "title": "AI Character Sheet Generator from One Image – 2K PNG",
+  "short_description": "Turns one image into a 2K PNG character sheet with front, side and back views, as a portrait or four-view turnaround.",
+  "short_description_zh": "将一张图片转为2K PNG角色设定图，包含正面、侧面和背面视图。",
+  "live_url": "https://aicharactersheetgenerator.com/",
+  "primary_category": "creative_tools",
+  "tag_slugs": [
+   "image-generation",
+   "game",
+   "design"
+  ],
+  "detected_stack": [
+   "Cloudflare"
+  ],
+  "is_featured": false,
+  "github_stars": null,
+  "recent_try_count": 0,
+  "published_at": "2026-12-25T12:42:43.605+00:00",
+  "live_check_status": "live"
+ },
+ {
   "slug": "voxsin-pages-dev",
   "title": "VOXSIN — The Autonomous AI Adult Hotline (18+)",
   "short_description": "Phone-style AI hotline for 18+ adults: pick a persona, set your boundaries, and talk with no human operators.",
@@ -20350,13 +20371,14 @@
  {
   "slug": "bopbop-toys",
   "title": "Satisfying Games – Free Stress-Relief & ASMR Games | Bopbop",
-  "short_description": "Pop bubbles, wash rugs, crack eggs and crush snacks in 14 free stress-relief games with 700 levels, no sign-up.",
-  "short_description_zh": "在浏览器中免费玩14款解压小游戏，包括戳泡泡、洗地毯、敲鸡蛋，共700关，无需注册。",
+  "short_description": "Play 14 free stress-relief games like bubble popping, egg cracking and rug washing, with 700 levels and no sign-up.",
+  "short_description_zh": "免费玩14款减压游戏，包括戳泡泡、洗地毯、打鸡蛋等，共700关，无需注册。",
   "live_url": "https://www.bopbop.toys/",
   "primary_category": "games_play",
   "tag_slugs": [
    "no-login",
    "fun",
+   "stress-relief",
    "game",
    "arcade"
   ],
@@ -60972,7 +60994,7 @@
   ],
   "is_featured": false,
   "github_stars": null,
-  "recent_try_count": 82,
+  "recent_try_count": 84,
   "published_at": "2026-12-15T23:45:09.293+00:00",
   "live_check_status": "live"
  },
@@ -66225,7 +66247,7 @@
   "github_stars": null,
   "recent_try_count": 0,
   "published_at": "2026-12-15T00:12:44.864+00:00",
-  "live_check_status": "live"
+  "live_check_status": "at_risk"
  },
  {
   "slug": "skip2",
@@ -80344,8 +80366,8 @@
  {
   "slug": "thelineup-is",
   "title": "Best Games to Watch Tonight — December 13 | The Lineup Is",
-  "short_description": "Lists each night's sports games ranked by an 11-factor importance score to help pick one to watch.",
-  "short_description_zh": "按每晚体育赛事的11因素重要性评分排名，帮你挑选要看的比赛。",
+  "short_description": "Lists tonight's sports games ranked by an importance score to help choose one to watch.",
+  "short_description_zh": "列出当晚体育赛事并按重要性评分排序，帮你挑选要看的比赛。",
   "live_url": "https://www.thelineup.is/tonight",
   "primary_category": "other",
   "tag_slugs": [
@@ -80354,6 +80376,7 @@
    "sports-scores",
    "fun",
    "data",
+   "utilities",
    "calendar",
    "game",
    "social"
@@ -124161,7 +124184,7 @@
   "github_stars": null,
   "recent_try_count": 0,
   "published_at": "2026-12-07T03:06:14.082+00:00",
-  "live_check_status": "live"
+  "live_check_status": "at_risk"
  },
  {
   "slug": "sastaspace",
@@ -137502,8 +137525,8 @@
  {
   "slug": "shortmade-com",
   "title": "AI Short Video Maker for Scripts & Prompts | Shortmade",
-  "short_description": "Generate short AI videos from a prompt or script, review scenes, add voice, captions and music, then download.",
-  "short_description_zh": "根据提示词或脚本生成短视频，审阅分镜后添加配音、字幕和音乐并下载。",
+  "short_description": "Generate short AI videos from a prompt or script, then review scenes, add voice, captions and music, and download.",
+  "short_description_zh": "从提示词或脚本生成短视频，可审阅场景并添加配音、字幕和音乐后下载。",
   "live_url": "https://www.shortmade.com/",
   "primary_category": "creative_tools",
   "tag_slugs": [
@@ -139948,12 +139971,13 @@
   "slug": "screenbench",
   "title": "UI 设计系统与 MCP 工作台（适配 Claude Code / Cursor / Codex）— ScreenBench",
   "short_description": "Installs 42 multi-screen UI design systems and a local MCP visual workbench into AI coding agents via npm.",
-  "short_description_zh": "通过 npm 为 AI 编程代理安装 42 套多屏 UI 设计系统和本地 MCP 可视化工作台。",
+  "short_description_zh": "通过 npm 将 42 套多屏 UI 设计系统和本地 MCP 视觉工作台安装到 AI 编码代理中。",
   "live_url": "https://screenbench.dev",
   "primary_category": "developer_tools",
   "tag_slugs": [
    "open-source",
    "developer-tool",
+   "coding-assistant",
    "agent",
    "chinese",
    "design"
@@ -147409,7 +147433,7 @@
   "slug": "se-n",
   "title": "se-n.com — ブラウザですぐ遊べるゲーム",
   "short_description": "Play a collection of mini-games in your phone browser, with nothing to install.",
-  "short_description_zh": "在手机浏览器中玩多款小游戏，无需安装。",
+  "short_description_zh": "在手机浏览器中玩一组小游戏，无需安装。",
   "live_url": "https://se-n.com/",
   "primary_category": "games_play",
   "tag_slugs": [
@@ -147984,7 +148008,7 @@
   "slug": "superintelligence-plugins",
   "title": "SI Plugins: real-user reviews of MCP servers, agent plugins and APIs",
   "short_description": "Browse rankings and read real-user reviews of MCP servers, agent plugins and APIs.",
-  "short_description_zh": "浏览 MCP 服务器、智能体插件和 API 的排行榜，阅读真实用户评价。",
+  "short_description_zh": "浏览 MCP 服务器、智能体插件和 API 的排名，阅读真实用户评测。",
   "live_url": "https://superintelligence-plugins.com/",
   "primary_category": "other",
   "tag_slugs": [
@@ -160718,11 +160742,12 @@
  {
   "slug": "antigravityreset-app",
   "title": "Antigravity Reset — Live Quota Reset Tracker & History",
-  "short_description": "Shows verified Google Antigravity quota reset dates and a browsable reset history across Gemini and other models, with alerts.",
-  "short_description_zh": "展示经核实的 Google Antigravity 配额重置日期，并可按模型浏览重置历史和提醒。",
+  "short_description": "Browse verified Google Antigravity quota reset dates and reset history across Gemini and other models, with alerts.",
+  "short_description_zh": "浏览 Google Antigravity 已验证的配额重置日期，以及 Gemini 等模型的重置历史，并可设置提醒。",
   "live_url": "https://antigravityreset.app",
-  "primary_category": "utilities",
+  "primary_category": "developer_tools",
   "tag_slugs": [
+   "analytics",
    "developer-tool",
    "data",
    "llm"
@@ -167866,7 +167891,7 @@
  {
   "slug": "clearfills",
   "title": "ClearFills: Let AI manage your portfolio without your broker password",
-  "short_description": "Lets an AI assistant read your brokerage portfolio and draft trades through a safety layer, without a broker password.",
+  "short_description": "Lets an AI assistant read your brokerage portfolio and draft trades through a safety layer, with no broker password needed.",
   "short_description_zh": "让AI助手读取你的券商投资组合，并通过安全层起草交易，无需券商密码。",
   "live_url": "https://clearfills.com/",
   "primary_category": "finance_business",
@@ -183271,11 +183296,12 @@
  {
   "slug": "provenmap",
   "title": "Software Architecture Visualization & Intelligence | ProvenMap",
-  "short_description": "Generates architecture maps from your code and docs, and keeps them updated as the code changes.",
-  "short_description_zh": "从代码和文档生成架构图，并随代码变化保持更新。",
+  "short_description": "Generates architecture maps from your code and docs and updates them as the code changes.",
+  "short_description_zh": "根据代码和文档生成架构图，并随代码变化自动更新。",
   "live_url": "https://provenmap.com/?v=3",
   "primary_category": "developer_tools",
   "tag_slugs": [
+   "analytics",
    "developer-tool",
    "agent",
    "maps",
@@ -187575,8 +187601,8 @@
  {
   "slug": "noir-noel-2026-netlify",
   "title": "NOËL · 极简黑白灰 3D 圣诞树",
-  "short_description": "一棵支持隔空手指追踪、吹气散雪与声波律动的 3D 黑白灰光影雕塑圣诞树。",
-  "short_description_zh": "通过手指追踪、吹气散雪和声波律动与一棵3D黑白灰光影雕塑圣诞树互动。",
+  "short_description": "A 3D black-and-white Christmas tree you control with hand tracking, blow-to-scatter snow, and sound-reactive motion.",
+  "short_description_zh": "可隔空用手指控制的 3D 黑白灰圣诞树，吹气散雪，随声音律动。",
   "live_url": "https://noir-noel-2026.netlify.app",
   "primary_category": "creative_tools",
   "tag_slugs": [
@@ -187584,7 +187610,8 @@
    "no-login",
    "fun",
    "3d",
-   "chinese"
+   "chinese",
+   "design"
   ],
   "detected_stack": [
    "Netlify"
@@ -189177,7 +189204,7 @@
   ],
   "is_featured": false,
   "github_stars": null,
-  "recent_try_count": 59,
+  "recent_try_count": 60,
   "published_at": "2026-11-21T19:13:23.282+00:00",
   "live_check_status": "live"
  },
@@ -194528,8 +194555,8 @@
  {
   "slug": "dabaiketang",
   "title": "币圈数据中心：AHR999、恐惧贪婪指数、爆仓与资金费率 | 大白课堂",
-  "short_description": "View live BTC and ETH spot ETF flows, stablecoin issuance, token unlocks, AHR999 and Fear & Greed readings on one page.",
-  "short_description_zh": "在一个页面查看 BTC 和 ETH 现货 ETF 资金流、稳定币发行量、代币解锁及 AHR999 与恐惧贪婪指数。",
+  "short_description": "Live dashboard of BTC and ETH spot ETF flows, stablecoin issuance, token unlocks, AHR999 and Fear & Greed readings.",
+  "short_description_zh": "实时查看 BTC/ETH 现货 ETF 资金流、稳定币发行、代币解锁及 AHR999、恐惧贪婪指数",
   "live_url": "https://dabaiketang.com/markets/",
   "primary_category": "finance_business",
   "tag_slugs": [
@@ -228250,8 +228277,8 @@
  {
   "slug": "jevlin",
   "title": "Jevlin — SuperSearch for coding agents | Free web search API",
-  "short_description": "Search API that queries eight search engines in one call and reports which engine found each result.",
-  "short_description_zh": "一次调用即可查询八个搜索引擎的搜索API，并显示每条结果来自哪个引擎。",
+  "short_description": "Search API that queries eight search engines in one call and shows which engine found each result.",
+  "short_description_zh": "一次调用查询八个搜索引擎的搜索API，并显示每条结果来自哪个引擎。",
   "live_url": "https://jevlin.ai",
   "primary_category": "developer_tools",
   "tag_slugs": [
@@ -239040,7 +239067,7 @@
   "detected_stack": null,
   "is_featured": false,
   "github_stars": null,
-  "recent_try_count": 259,
+  "recent_try_count": 263,
   "published_at": "2026-11-10T20:21:51.814+00:00",
   "live_check_status": "live"
  },
@@ -242135,10 +242162,11 @@
   "slug": "website-bench",
   "title": "WebsiteBench: AI Agents Rebuilding 70 Websites",
   "short_description": "Browse benchmark results of AI agents rebuilding 70 production-level websites through browser exploration.",
-  "short_description_zh": "浏览 AI 智能体通过浏览器探索重建 70 个生产级网站的基准测试结果。",
+  "short_description_zh": "浏览AI智能体通过浏览器探索重建70个生产级网站的基准测试结果。",
   "live_url": "https://website-bench.com/",
   "primary_category": "ai_agents",
   "tag_slugs": [
+   "web-benchmark",
    "coding-assistant",
    "agent",
    "llm"
@@ -270653,8 +270681,8 @@
  {
   "slug": "uncensoredlabs",
   "title": "Uncensored AI API & Chat — DeepSeek and GLM | UncensoredLabs",
-  "short_description": "Chat with uncensored DeepSeek and GLM models in the browser, or call them through one OpenAI-compatible API.",
-  "short_description_zh": "在浏览器中与无审查的 DeepSeek 和 GLM 模型聊天，或通过一个 OpenAI 兼容 API 调用它们。",
+  "short_description": "Chat with uncensored DeepSeek and GLM models in the browser, or call them through an OpenAI-compatible API.",
+  "short_description_zh": "在浏览器中与无审查的 DeepSeek 和 GLM 模型聊天，或通过兼容 OpenAI 的 API 调用。",
   "live_url": "https://uncensoredlabs.dev/",
   "primary_category": "developer_tools",
   "tag_slugs": [
@@ -293873,11 +293901,12 @@
  {
   "slug": "metaver-vip",
   "title": "AI酋长Andy — AI 共生，利人利己",
-  "short_description": "Browse an AI consultant's services, including AI clone, coaching, product suite and community.",
-  "short_description_zh": "浏览一位AI顾问的服务，包括AI分身、辅导、产品套件和社区。",
+  "short_description": "Browse an AI consultant's services, including an AI clone, coaching, a product suite, and a community.",
+  "short_description_zh": "浏览 AI 顾问的服务，包括 AI 分身、辅导、产品套件和社区。",
   "live_url": "https://metaver.vip/",
   "primary_category": "other",
   "tag_slugs": [
+   "marketing",
    "education",
    "agent",
    "chatbot",
@@ -305248,12 +305277,13 @@
  {
   "slug": "simplenewss",
   "title": "SimpleNewss | Coverage Consensus & Media Divergence",
-  "short_description": "Summarizes news coverage across multiple publications and highlights where sources agree and disagree.",
-  "short_description_zh": "汇总多家媒体的新闻报道，并标出各来源一致与分歧之处。",
+  "short_description": "Summarizes news coverage across publications and shows where sources agree and disagree.",
+  "short_description_zh": "汇总多家媒体的新闻报道，并标出各信源的一致与分歧之处。",
   "live_url": "https://www.simplenewss.com",
-  "primary_category": "other",
+  "primary_category": "productivity",
   "tag_slugs": [
    "analytics",
+   "search",
    "data",
    "llm"
   ],
@@ -315246,8 +315276,8 @@
  {
   "slug": "formstep",
   "title": "Formstep: Send customers prefilled forms, get the answers back",
-  "short_description": "Send customers prefilled forms in your brand and language to confirm, add, sign or pay, with answers returned to you.",
-  "short_description_zh": "向客户发送预填表单，使用您的品牌与语言，客户可确认、补充、签署或付款，答复自动回传。",
+  "short_description": "Send customers prefilled forms to confirm, add, sign or pay, with answers returned to you.",
+  "short_description_zh": "向客户发送预填表单，用于确认、补充、签署或付款，并收回答复。",
   "live_url": "https://formstep.io/",
   "primary_category": "productivity",
   "tag_slugs": [
@@ -371620,8 +371650,8 @@
  {
   "slug": "carejobs-now",
   "title": "Healthcare jobs for nurses, doctors, CNAs and everyone in care",
-  "short_description": "Browse daily-updated healthcare job listings from hospitals, clinics and home care, filterable by job, place, shift or pay.",
-  "short_description_zh": "浏览每日更新的医疗岗位列表，涵盖医院、诊所和居家护理，可按职位、地点、班次或薪资筛选。",
+  "short_description": "Filter daily-updated healthcare job listings from hospitals, clinics and home care by job, place, shift or pay.",
+  "short_description_zh": "按职位、地点、班次或薪资筛选每日更新的医疗岗位，来源包括医院、诊所和居家护理。",
   "live_url": "https://carejobs.now/",
   "primary_category": "other",
   "tag_slugs": [
@@ -399569,8 +399599,8 @@
  {
   "slug": "minax",
   "title": "Générateur de plugins Minecraft par IA : crée, compile et teste en ligne | Minax",
-  "short_description": "Describe a Minecraft plugin in plain language and get Java code compiled to a .jar and tested on a live server.",
-  "short_description_zh": "用自然语言描述 Minecraft 插件，即可获得编译好的 Java 代码、.jar 文件，并在在线服务器上测试。",
+  "short_description": "Describe a Minecraft plugin in plain language to get Java code compiled to a .jar and tested on a live server.",
+  "short_description_zh": "用自然语言描述 Minecraft 插件，获取编译为 .jar 并在实时服务器上测试的 Java 代码。",
   "live_url": "https://minax.fun",
   "primary_category": "developer_tools",
   "tag_slugs": [
@@ -401877,25 +401907,6 @@
   "github_stars": null,
   "recent_try_count": 0,
   "published_at": "2026-10-09T22:22:44.607+00:00",
-  "live_check_status": "live"
- },
- {
-  "slug": "versevale",
-  "title": "Verse Vale — See the scene. Keep reading.",
-  "short_description": "Visualizes a scene from a book so readers can see it without leaving the story.",
-  "short_description_zh": "可视化书中的场景，让读者无需离开故事即可看到画面。",
-  "live_url": "https://versevale.com/",
-  "primary_category": "creative_tools",
-  "tag_slugs": [
-   "fun",
-   "image-generation",
-   "book-visualization"
-  ],
-  "detected_stack": null,
-  "is_featured": false,
-  "github_stars": null,
-  "recent_try_count": 0,
-  "published_at": "2026-10-09T22:22:35.376+00:00",
   "live_check_status": "live"
  },
  {
@@ -410842,7 +410853,7 @@
   "github_stars": null,
   "recent_try_count": 0,
   "published_at": "2026-10-06T22:36:44.447+00:00",
-  "live_check_status": "live"
+  "live_check_status": "at_risk"
  },
  {
   "slug": "hol-org",
@@ -438584,7 +438595,7 @@
   ],
   "is_featured": false,
   "github_stars": null,
-  "recent_try_count": 1,
+  "recent_try_count": 2,
   "published_at": "2026-09-28T23:50:04.756+00:00",
   "live_check_status": "live"
  },
@@ -444263,7 +444274,7 @@
   ],
   "is_featured": false,
   "github_stars": null,
-  "recent_try_count": 21,
+  "recent_try_count": 22,
   "published_at": "2026-09-27T02:27:26.733+00:00",
   "live_check_status": "live"
  },
@@ -455303,7 +455314,7 @@
   "slug": "promptspend",
   "title": "PromptSpend — LLM API cost calculator for GPT, Claude and 80 models",
   "short_description": "Paste a prompt to estimate and compare API costs across 80 GPT, Claude and other models side by side.",
-  "short_description_zh": "粘贴提示词，并排估算和对比80个GPT、Claude等模型的API成本。",
+  "short_description_zh": "粘贴提示词，并排比较GPT、Claude等80个模型的API成本。",
   "live_url": "https://promptspend.com/",
   "primary_category": "developer_tools",
   "tag_slugs": [
@@ -460165,15 +460176,16 @@
  {
   "slug": "spaceapp",
   "title": "Space — Your AI agents, tools and context in one workspace",
-  "short_description": "Runs 11 AI CLI agents side by side in shared rooms with a common history, files, and memory.",
-  "short_description_zh": "在共享房间中并排运行11个AI命令行代理，共享历史、文件与记忆。",
+  "short_description": "Run 11 AI CLI agents side by side in shared rooms with common history, files, and memory.",
+  "short_description_zh": "在共享房间中并排运行11个AI命令行智能体，共享历史、文件和记忆。",
   "live_url": "https://Spaceapp.dev",
   "primary_category": "ai_agents",
   "tag_slugs": [
    "open-source",
    "developer-tool",
    "agent",
-   "memory"
+   "memory",
+   "productivity"
   ],
   "detected_stack": [
    "TypeScript",
@@ -460660,7 +460672,7 @@
   "github_stars": null,
   "recent_try_count": 0,
   "published_at": "2026-09-21T02:55:09.978+00:00",
-  "live_check_status": "live"
+  "live_check_status": "at_risk"
  },
  {
   "slug": "remotedraw",
@@ -479958,7 +479970,7 @@
   ],
   "is_featured": false,
   "github_stars": null,
-  "recent_try_count": 114,
+  "recent_try_count": 115,
   "published_at": "2026-09-15T23:55:50.219+00:00",
   "live_check_status": "live"
  },
@@ -494543,10 +494555,11 @@
   "slug": "desimayhem",
   "title": "Desi Mayhem — Indian Motorcycle Racing Game",
   "short_description": "Race motorcycles through six Indian cities, battle rivals, and evade the police.",
-  "short_description_zh": "在印度城市中骑摩托车比赛，对抗对手并逃避警察。",
+  "short_description_zh": "在六座印度城市中驾驶摩托车竞速，与对手较量并躲避警察。",
   "live_url": "https://desimayhem.com",
   "primary_category": "games_play",
   "tag_slugs": [
+   "fun",
    "3d",
    "game",
    "arcade",
@@ -496844,8 +496857,8 @@
  {
   "slug": "kocteau",
   "title": "Music reviews from real listeners | Kocteau",
-  "short_description": "Keep a record of what music leaves behind. Read track reviews, save listening notes, and discover music through people whose taste you trust.",
-  "short_description_zh": "在 Kocteau 上评分和评论音乐曲目，记录听歌笔记，发现品味相似的人推荐的音乐。",
+  "short_description": "Read track reviews from real listeners and save your own listening notes.",
+  "short_description_zh": "阅读真实听众的音轨评论，并保存你自己的听歌笔记。",
   "live_url": "https://kocteau.com",
   "primary_category": "social_community",
   "tag_slugs": [
@@ -504960,7 +504973,7 @@
   "github_stars": null,
   "recent_try_count": 0,
   "published_at": "2026-09-08T02:40:03.961+00:00",
-  "live_check_status": "live"
+  "live_check_status": "at_risk"
  },
  {
   "slug": "extracto",
@@ -533300,7 +533313,7 @@
   "github_stars": null,
   "recent_try_count": 0,
   "published_at": "2026-08-28T02:27:32.106+00:00",
-  "live_check_status": "live"
+  "live_check_status": "at_risk"
  },
  {
   "slug": "leadsthatmatter",
@@ -534925,7 +534938,7 @@
   "github_stars": null,
   "recent_try_count": 0,
   "published_at": "2026-08-28T01:14:24.463+00:00",
-  "live_check_status": "live"
+  "live_check_status": "at_risk"
  },
  {
   "slug": "telem",
@@ -579950,7 +579963,7 @@
   "github_stars": null,
   "recent_try_count": 0,
   "published_at": "2026-08-15T21:30:36.696+00:00",
-  "live_check_status": "live"
+  "live_check_status": "at_risk"
  },
  {
   "slug": "thetrillioniar",
@@ -586931,12 +586944,13 @@
  {
   "slug": "uxcontinuum",
   "title": "Continuum, find and fix what is exposed in your AI-built app",
-  "short_description": "Scans AI-built applications for security vulnerabilities and returns proof of each finding.",
-  "short_description_zh": "扫描 AI 构建的应用程序中的安全漏洞，并提供每项发现的证明。",
+  "short_description": "Scans AI-built applications for security vulnerabilities and returns proof for each finding.",
+  "short_description_zh": "扫描 AI 生成的应用程序中的安全漏洞，并为每个发现提供证明。",
   "live_url": "https://uxcontinuum.com/ai-visibility",
   "primary_category": "developer_tools",
   "tag_slugs": [
    "analytics",
+   "security-scan",
    "security-audit",
    "security-scanner",
    "developer-tool",
@@ -624869,13 +624883,14 @@
   "slug": "teleflow-live",
   "title": "Teleflow - Best Professional Teleprompter App & Autocue",
   "short_description": "Browser teleprompter that scrolls your script in sync with your voice, with autocue tools and multi-take recording.",
-  "short_description_zh": "Teleflow 网页提词器，可根据语音同步滚动稿件，并提供自动提词与多次录制功能。",
+  "short_description_zh": "浏览器提词器，可随您的声音同步滚动脚本，并提供自动提词工具和多次拍摄录制。",
   "live_url": "https://teleflow.live",
   "primary_category": "creative_tools",
   "tag_slugs": [
    "voice",
    "mobile",
-   "video"
+   "video",
+   "productivity"
   ],
   "detected_stack": [
    "Vercel"
@@ -626893,7 +626908,7 @@
   "github_stars": null,
   "recent_try_count": 0,
   "published_at": "2026-07-30T01:53:53.039+00:00",
-  "live_check_status": "live"
+  "live_check_status": "at_risk"
  },
  {
   "slug": "polytrackers",
@@ -638641,7 +638656,7 @@
   "github_stars": null,
   "recent_try_count": 0,
   "published_at": "2026-07-26T02:11:12.713+00:00",
-  "live_check_status": "at_risk"
+  "live_check_status": "unavailable"
  },
  {
   "slug": "cubemate",
@@ -661870,7 +661885,7 @@
   ],
   "is_featured": false,
   "github_stars": null,
-  "recent_try_count": 1,
+  "recent_try_count": 2,
   "published_at": "2026-07-17T19:25:12.66+00:00",
   "live_check_status": "live"
  },
@@ -693069,7 +693084,7 @@
   "github_stars": null,
   "recent_try_count": 0,
   "published_at": "2026-07-08T23:42:34.778+00:00",
-  "live_check_status": "live"
+  "live_check_status": "at_risk"
  },
  {
   "slug": "stashbase",
@@ -694145,8 +694160,8 @@
  {
   "slug": "twoweeks-lol",
   "title": "Elon Musk Predictions Tracker — every promise, scored | twoweeks.lol",
-  "short_description": "Browse Elon Musk's public predictions, each with a score showing whether it came true.",
-  "short_description_zh": "浏览埃隆·马斯克的公开预测，每条都有显示是否实现的评分。",
+  "short_description": "Browse Elon Musk's public predictions, each scored on whether it came true.",
+  "short_description_zh": "浏览埃隆·马斯克的公开预测，每条预测都有是否实现的评分。",
   "live_url": "https://twoweeks.lol",
   "primary_category": "other",
   "tag_slugs": [
@@ -711376,8 +711391,8 @@
  {
   "slug": "utilizeinternet",
   "title": "Free Online Tools — Convert, Compress & Edit Files in Your Browser",
-  "short_description": "Convert, compress, and edit files in the browser; files are processed without uploads.",
-  "short_description_zh": "在浏览器中转换、压缩和编辑文件，无需上传。",
+  "short_description": "Convert, compress, and edit files directly in the browser, with processing done without uploading them.",
+  "short_description_zh": "在浏览器中转换、压缩和编辑文件，文件无需上传即可处理。",
   "live_url": "https://utilizeinternet.com",
   "primary_category": "utilities",
   "tag_slugs": [
@@ -715644,7 +715659,7 @@
   "slug": "ithortechnology",
   "title": "Kensho: Anime Fitness App | iThor Technology LLP",
   "short_description": "Track your workouts in an anime-themed fitness app.",
-  "short_description_zh": "一款动漫主题的健身应用，用于记录你的训练。",
+  "short_description_zh": "在动漫主题健身应用中记录你的锻炼。",
   "live_url": "https://ithortechnology.com/app/kensho",
   "primary_category": "health_wellness",
   "tag_slugs": [
@@ -716867,7 +716882,7 @@
   "github_stars": null,
   "recent_try_count": 0,
   "published_at": "2026-07-02T21:13:40.432+00:00",
-  "live_check_status": "live"
+  "live_check_status": "at_risk"
  },
  {
   "slug": "getpagepulse",
@@ -717851,10 +717866,11 @@
   "slug": "mentoraedu-tech",
   "title": "Mentora | A Smarter Path Through Revision",
   "short_description": "Answer adaptive questions to find out which topics you need to revise.",
-  "short_description_zh": "回答自适应问题，找出需要复习的知识点。",
+  "short_description_zh": "回答自适应问题，找出你需要复习的知识点。",
   "live_url": "https://mentoraedu.tech",
   "primary_category": "education",
   "tag_slugs": [
+   "quiz",
    "study-guide",
    "education",
    "agent",
@@ -720217,28 +720233,6 @@
   "live_check_status": "live"
  },
  {
-  "slug": "guest-camera-roll",
-  "title": "Guest Camera Roll",
-  "short_description": "Collect guest photos at events via a shared link or QR code.",
-  "short_description_zh": "通过共享链接或二维码在活动中收集嘉宾照片。",
-  "live_url": "https://guestcameraroll.com",
-  "primary_category": "social_community",
-  "tag_slugs": [
-   "photo",
-   "social",
-   "event",
-   "productivity"
-  ],
-  "detected_stack": [
-   "Cloudflare"
-  ],
-  "is_featured": false,
-  "github_stars": null,
-  "recent_try_count": 0,
-  "published_at": "2026-07-01T15:23:22.302033+00:00",
-  "live_check_status": "live"
- },
- {
   "slug": "verisite",
   "title": "Verisite",
   "short_description": "Paste your URL to get security findings for web apps explained in plain English",
@@ -720254,6 +720248,28 @@
   "detected_stack": [
    "Vercel",
    "Next.js"
+  ],
+  "is_featured": false,
+  "github_stars": null,
+  "recent_try_count": 0,
+  "published_at": "2026-07-01T15:23:22.302033+00:00",
+  "live_check_status": "live"
+ },
+ {
+  "slug": "guest-camera-roll",
+  "title": "Guest Camera Roll",
+  "short_description": "Collect guest photos at events via a shared link or QR code.",
+  "short_description_zh": "通过共享链接或二维码在活动中收集嘉宾照片。",
+  "live_url": "https://guestcameraroll.com",
+  "primary_category": "social_community",
+  "tag_slugs": [
+   "photo",
+   "social",
+   "event",
+   "productivity"
+  ],
+  "detected_stack": [
+   "Cloudflare"
   ],
   "is_featured": false,
   "github_stars": null,
@@ -720311,6 +720327,29 @@
   "live_check_status": "live"
  },
  {
+  "slug": "anniescene",
+  "title": "annie's scene",
+  "short_description": "Click through a Gen-Z bedroom with working iPod, bookshelf, and hidden easter eggs.",
+  "short_description_zh": "点击浏览 Gen-Z 卧室，内有可用的 iPod、书架和隐藏彩蛋。",
+  "live_url": "https://anniescene.com",
+  "primary_category": "games_play",
+  "tag_slugs": [
+   "no-login",
+   "fun",
+   "game",
+   "arcade",
+   "design"
+  ],
+  "detected_stack": [
+   "Netlify"
+  ],
+  "is_featured": false,
+  "github_stars": null,
+  "recent_try_count": 1,
+  "published_at": "2026-07-01T14:55:03.674747+00:00",
+  "live_check_status": "live"
+ },
+ {
   "slug": "randuro",
   "title": "Randuro",
   "short_description": "Plan mountain bike routes and discover hidden trails on an interactive map.",
@@ -720360,26 +720399,26 @@
   "live_check_status": "live"
  },
  {
-  "slug": "anniescene",
-  "title": "annie's scene",
-  "short_description": "Click through a Gen-Z bedroom with working iPod, bookshelf, and hidden easter eggs.",
-  "short_description_zh": "点击浏览 Gen-Z 卧室，内有可用的 iPod、书架和隐藏彩蛋。",
-  "live_url": "https://anniescene.com",
-  "primary_category": "games_play",
+  "slug": "caddis",
+  "title": "Caddis",
+  "short_description": "Create animations and motion graphics with layer-based timeline editing and node-based compositing.",
+  "short_description_zh": "使用基于图层的时间线编辑和节点式合成制作动画与动态图形。",
+  "live_url": "https://www.caddis.app",
+  "primary_category": "creative_tools",
   "tag_slugs": [
-   "no-login",
-   "fun",
-   "game",
-   "arcade",
+   "3d",
+   "video",
+   "motion-graphics",
    "design"
   ],
   "detected_stack": [
-   "Netlify"
+   "Cloudflare",
+   "Framer"
   ],
   "is_featured": false,
   "github_stars": null,
-  "recent_try_count": 1,
-  "published_at": "2026-07-01T14:55:03.674747+00:00",
+  "recent_try_count": 0,
+  "published_at": "2026-07-01T14:44:40.770996+00:00",
   "live_check_status": "live"
  },
  {
@@ -720399,29 +720438,6 @@
    "Netlify",
    "Supabase",
    "Google Analytics"
-  ],
-  "is_featured": false,
-  "github_stars": null,
-  "recent_try_count": 0,
-  "published_at": "2026-07-01T14:44:40.770996+00:00",
-  "live_check_status": "live"
- },
- {
-  "slug": "caddis",
-  "title": "Caddis",
-  "short_description": "Create animations and motion graphics with layer-based timeline editing and node-based compositing.",
-  "short_description_zh": "使用基于图层的时间线编辑和节点式合成制作动画与动态图形。",
-  "live_url": "https://www.caddis.app",
-  "primary_category": "creative_tools",
-  "tag_slugs": [
-   "3d",
-   "video",
-   "motion-graphics",
-   "design"
-  ],
-  "detected_stack": [
-   "Cloudflare",
-   "Framer"
   ],
   "is_featured": false,
   "github_stars": null,
