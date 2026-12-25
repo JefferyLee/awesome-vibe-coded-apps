@@ -1,5 +1,101 @@
 [
  {
+  "slug": "slopcop-adriankrebs-ch",
+  "title": "Design Slop Cop: how AI-generated does this website look?",
+  "short_description": "Scan websites for AI design patterns and score how AI-generated their design looks.",
+  "live_url": "https://slopcop.adriankrebs.ch",
+  "published_at": "2026-07-07T19:17:40.2+00:00",
+  "updated_at": "2026-12-24T16:02:07.690684+00:00"
+ },
+ {
+  "slug": "zyva",
+  "title": "ZYVA — AI-powered IDE in the cloud and on your desktop",
+  "short_description": "AI-powered IDE running in browser or desktop with live code editor and design tools.",
+  "live_url": "https://zyva.dev",
+  "published_at": "2026-07-05T19:48:24.614+00:00",
+  "updated_at": "2026-12-24T16:02:00.190067+00:00"
+ },
+ {
+  "slug": "liamghennigan-github",
+  "title": "HyperFurion VK — Your voice is the keyboard",
+  "short_description": "System-wide voice input device that turns speech into text, edits, and terminal commands.",
+  "live_url": "https://liamghennigan.github.io/HyperFurion-VK/",
+  "published_at": "2026-07-05T05:54:42.313+00:00",
+  "updated_at": "2026-12-24T16:01:57.674039+00:00"
+ },
+ {
+  "slug": "evex-sh",
+  "title": "Install eve Agents with One Command · evex",
+  "short_description": "Browse, preview, and install community-built eve agents via npm.",
+  "live_url": "https://evex.sh",
+  "published_at": "2026-07-03T06:54:59.766+00:00",
+  "updated_at": "2026-12-24T16:01:56.919413+00:00"
+ },
+ {
+  "slug": "mcprobe",
+  "title": "MCProbe",
+  "short_description": "Paste a URL to audit an MCP server and get a conformance score with fix recommendations.",
+  "live_url": "https://mcprobe.org",
+  "published_at": "2026-07-01T14:55:03.674747+00:00",
+  "updated_at": "2026-12-24T16:01:52.883757+00:00"
+ },
+ {
+  "slug": "dataspline",
+  "title": "Dataspline — keyword search volume checker",
+  "short_description": "Check monthly search volume, 12-month trends, competition and CPC for up to 1,000 keywords per check, paid per check.",
+  "live_url": "https://dataspline.io",
+  "published_at": "2026-10-15T21:24:31.813+00:00",
+  "updated_at": "2026-12-24T16:01:48.511765+00:00"
+ },
+ {
+  "slug": "stats-hashcats",
+  "title": "Hashcats Stats — the collection in numbers",
+  "short_description": "Every number of the Hashcats collection: mining, difficulty, rent, burns, $HASH and holders — read from the chain.",
+  "live_url": "https://stats.hashcats.fun/",
+  "published_at": "2026-09-15T00:22:05.478+00:00",
+  "updated_at": "2026-12-24T16:01:48.219104+00:00"
+ },
+ {
+  "slug": "fastest-cv",
+  "title": "fastest-cv",
+  "short_description": "上线了一个 100%开源的小项目 fastest.cv [最快简历] https://fastest.cv\r\n\r\n欢迎试用\r\n\r\n网页源码：100%开源",
+  "live_url": "https://fastest.cv",
+  "published_at": "2026-12-10T01:05:19.853+00:00",
+  "updated_at": "2026-12-24T16:01:47.917892+00:00"
+ },
+ {
+  "slug": "vibevigil",
+  "title": "VibeVigil — Watch apps you built with AI tools",
+  "short_description": "VibeVigil scans the public page of an app you built with AI tools. You get plain words and a fix note. The first scan is free and needs no account.",
+  "live_url": "https://vibevigil.com/",
+  "published_at": "2026-11-24T22:56:52.31+00:00",
+  "updated_at": "2026-12-24T16:01:47.61049+00:00"
+ },
+ {
+  "slug": "planetexam2109-vercel",
+  "title": "PLANET #1203 탐사대원 자격 검사",
+  "short_description": "📡 TRANSMISSION 1203 // MED-03 지원서 심사가 끝났습니다. 최종 선발을 위한 자격 검사를 시작합니다. 🧪 PLANET #1203 탐사대원 자격 검사 ⏱ 검사실 6곳 · 약 5분 🎧 이어폰 착용 권장 검사의 쭈일리언이 기다리고 있어요 🛸 👉 https://t.co/k8vZNqpQeB #PLANET120",
+  "live_url": "https://planetexam2109.vercel.app/",
+  "published_at": "2026-11-12T19:10:03.352+00:00",
+  "updated_at": "2026-12-24T16:01:47.313317+00:00"
+ },
+ {
+  "slug": "foundersaleshub",
+  "title": "Foundersaleshub",
+  "short_description": "Content marketing studio for startups, offered as a service rather than a browser tool.",
+  "live_url": "https://Foundersaleshub.com/",
+  "published_at": "2026-10-04T22:13:59.749+00:00",
+  "updated_at": "2026-12-24T16:01:47.002038+00:00"
+ },
+ {
+  "slug": "bitcoinflash",
+  "title": "Flash - Achetez du Bitcoin à partir de 100 FCFA | Mobile Money",
+  "short_description": "Achetez du Bitcoin à partir de 100 FCFA avec MTN Mobile Money, Moov Money, Togocel ou Celtiis. Plateforme rapide et sécurisée pour l'Afrique de l'Ouest. Inscription gratuite.",
+  "live_url": "https://bitcoinflash.xyz",
+  "published_at": "2026-11-24T20:37:33.945+00:00",
+  "updated_at": "2026-12-24T16:01:46.693861+00:00"
+ },
+ {
   "slug": "aistartuphub-win",
   "title": "一人项目志 · AI 创业日报",
   "short_description": "一人项目志，一份写给中文独立开发者的 AI 创业日报。从真实需求里，发现个人也能做的小项目。",
@@ -126,14 +222,6 @@
   "live_url": "https://called.market",
   "published_at": "2026-10-19T23:56:45.401+00:00",
   "updated_at": "2026-12-22T16:01:35.800975+00:00"
- },
- {
-  "slug": "mcprobe",
-  "title": "MCProbe",
-  "short_description": "Paste a URL to audit an MCP server and get a conformance score with fix recommendations.",
-  "live_url": "https://mcprobe.org",
-  "published_at": "2026-07-01T14:55:03.674747+00:00",
-  "updated_at": "2026-12-21T16:01:48.81825+00:00"
  },
  {
   "slug": "footballaipredictionking",
@@ -1312,30 +1400,6 @@
   "updated_at": "2026-12-18T16:01:39.172288+00:00"
  },
  {
-  "slug": "zyva",
-  "title": "ZYVA — AI-powered IDE in the cloud and on your desktop",
-  "short_description": "AI-powered IDE running in browser or desktop with live code editor and design tools.",
-  "live_url": "https://zyva.dev",
-  "published_at": "2026-07-05T19:48:24.614+00:00",
-  "updated_at": "2026-12-17T16:01:43.159134+00:00"
- },
- {
-  "slug": "liamghennigan-github",
-  "title": "HyperFurion VK — Your voice is the keyboard",
-  "short_description": "System-wide voice input device that turns speech into text, edits, and terminal commands.",
-  "live_url": "https://liamghennigan.github.io/HyperFurion-VK/",
-  "published_at": "2026-07-05T05:54:42.313+00:00",
-  "updated_at": "2026-12-17T16:01:41.437855+00:00"
- },
- {
-  "slug": "evex-sh",
-  "title": "Install eve Agents with One Command · evex",
-  "short_description": "Browse, preview, and install community-built eve agents via npm.",
-  "live_url": "https://evex.sh",
-  "published_at": "2026-07-03T06:54:59.766+00:00",
-  "updated_at": "2026-12-17T16:01:40.949218+00:00"
- },
- {
   "slug": "runzora",
   "title": "Runzora — Your Race, Engineered",
   "short_description": "Runzora writes a science-based race plan and coaches you through Telegram. Personalized paces, periodization, daily reminders, Strava sync.",
@@ -1430,14 +1494,6 @@
   "live_url": "https://unmark.grandimam.com/",
   "published_at": "2026-11-21T19:11:29.809+00:00",
   "updated_at": "2026-12-17T16:01:33.794983+00:00"
- },
- {
-  "slug": "slopcop-adriankrebs-ch",
-  "title": "Design Slop Cop: how AI-generated does this website look?",
-  "short_description": "Scan websites for AI design patterns and score how AI-generated their design looks.",
-  "live_url": "https://slopcop.adriankrebs.ch",
-  "published_at": "2026-07-07T19:17:40.2+00:00",
-  "updated_at": "2026-12-16T16:01:44.45336+00:00"
  },
  {
   "slug": "crossstitchpatternmaker",
