@@ -4,36 +4,36 @@
 
 Every link here is machine-verified: [One's Vibe](https://onesvibe.app) re-checks each app's liveness on a rolling ~3-day cycle, so dead links drop off this list automatically. "Live checked" means the URL was recently reachable — it is not a safety audit or an endorsement.
 
-**31,474 apps** · regenerated 2026-12-25 · want your app here? [Submit it on One's Vibe](https://onesvibe.app/submit) — once published, it appears in the next regeneration.
+**31,812 apps** · regenerated 2026-12-26 · want your app here? [Submit it on One's Vibe](https://onesvibe.app/submit) — once published, it appears in the next regeneration.
 
 📬 The best of it in one short email every Sunday: [subscribe to the weekly picks](https://onesvibe.app/subscribe) ([past issues](https://onesvibe.app/newsletter)).
 
 ## Contents
 
 - [Editor's Picks](#editors-picks)
-- [Games & Play](#games--play) (3,804)
-- [Productivity](#productivity) (4,380)
-- [Education](#education) (2,034)
-- [Creative Tools](#creative-tools) (4,220)
-- [AI Agents](#ai-agents) (1,871)
-- [Developer Tools](#developer-tools) (3,680)
-- [Finance & Business](#finance--business) (4,108)
-- [Health & Wellness](#health--wellness) (767)
-- [Social & Community](#social--community) (1,685)
-- [Utilities](#utilities) (2,175)
-- [Other](#other) (2,750)
-- [Graveyard](#graveyard) (1,955)
+- [Games & Play](#games--play) (3,876)
+- [Productivity](#productivity) (4,409)
+- [Education](#education) (2,048)
+- [Creative Tools](#creative-tools) (4,260)
+- [AI Agents](#ai-agents) (1,887)
+- [Developer Tools](#developer-tools) (3,706)
+- [Finance & Business](#finance--business) (4,153)
+- [Health & Wellness](#health--wellness) (769)
+- [Social & Community](#social--community) (1,703)
+- [Utilities](#utilities) (2,178)
+- [Other](#other) (2,823)
+- [Graveyard](#graveyard) (1,791)
 - [Use it from your agent](#use-it-from-your-agent)
 
 ## Editor's Picks
 
+- [ClawVet Playground](https://clawvet.vercel.app/) - Scan SKILL.md, Cursor rules, AGENTS.md and agent scripts for risks in your browser; nothing is uploaded. ⭐ 13 ([details](https://onesvibe.app/projects/clawvet-vercel))
 - [NobuRF](https://NobuRF.llom.party) - Simulate antenna and PCB designs in 3D in your browser with a WebGPU field solver. No install or account needed. ⭐ 3 ([details](https://onesvibe.app/projects/noburf-llom-party))
 - [Live Train Radar](https://railradar.in/railradar) - Shows live locations, speeds, and delays of Indian Railways trains on an interactive GPS map. ([details](https://onesvibe.app/projects/railradar-in))
 - [Afterlight · Piscine des Ormes](https://afterlight-piscine-des-ormes.openai.chatgpt.site/) - Explore an abandoned municipal pool at golden hour, walking past the filter room to find showers still running. ([details](https://onesvibe.app/projects/afterlight-piscine-des-ormes-openai-chatgpt-site))
 - [Lab Canary](https://labcanary.com/) - Scorecard of publicly known AI lab staff contracts, checked against a standard that protects secrets but not criticism. ([details](https://onesvibe.app/projects/labcanary))
 - [Odysseus](https://shihaanhussain.github.io/odysseus/) - Browse 5,001 animation, motion and image styles, each with an AI image prompt, negative prompt and video plan. ⭐ 54 ([details](https://onesvibe.app/projects/shihaanhussain-github))
 - [Lokutor](https://lokutor.com/) - Builds and deploys voice agents that run on CPU hardware without a GPU requirement. ⭐ 10 ([details](https://onesvibe.app/projects/lokutor))
-- [Talus](https://talus.tersa.tech/) - Generates a 4 km game terrain heightmap in the browser and exports it to Unity, Unreal, Godot or Blender. ⭐ 3 ([details](https://onesvibe.app/projects/talus-tersa-tech))
 
 ## Games & Play
 
@@ -47,28 +47,28 @@ Every link here is machine-verified: [One's Vibe](https://onesvibe.app) re-check
 - [1 in 8 Billion · Who will you be born as? A life simulation](https://1in8b.life/en/) - Get born as a random baby drawn from real birth data across 141 countries, then live one simulated life. ([details](https://onesvibe.app/projects/1in8b-life))
 - [Claude of Tanks](https://cot.kevinliu.studio/) - Play free browser tank battles with 200 vehicles across 31 battlefields, against bots or multiplayer opponents. ([details](https://onesvibe.app/projects/cot-kevinliu-studio))
 - [What Makes You Fall in Love? Take the What Makes You Fall Quiz](https://whatmakesyoufall.pro/) - Answer 8 quick questions to discover what makes you fall in love. ([details](https://onesvibe.app/projects/whatmakesyoufall-pro))
+- [LibreCorsa](https://librecorsa.org) - Play a free, open-source racing simulator in the browser, with AI races, multiplayer, and wheel force feedback. ⭐ 48 ([details](https://onesvibe.app/projects/librecorsa))
 - [K-签售会](https://sign.wingkit.top) - Play a browser game of swapping K-pop idols at autograph signing events. ([details](https://onesvibe.app/projects/sign-wingkit-top))
 - [This page is gone · Abiral Jain](https://abiraljain.github.io/Badminton-404-Page/) - Play badminton against an AI opponent on this interactive 404 page. ([details](https://onesvibe.app/projects/abiraljain-github))
 - [プリティーシリーズ 推しソート](https://pretty-series-top10.netlify.app/result.html?id=cb87cfd1-5076-4ef7-8306-8035a7b48e3a) - プリティーシリーズの推しを4択で選んで、あなただけのTOP10を作ろう！非公式ファンツール。 ([details](https://onesvibe.app/projects/pretty-series-top10-netlify))
 - [雨丝 Wet Denier Lab](https://newtonquan-yusi.pages.dev) - 点丝袜任意位置泼水：水花炸开，湿了的地方透出皮肤，水珠挂住、滑落、滴到地上。二次元 3D 丝袜泼水实验，制作 Newton Quan。 ([details](https://onesvibe.app/projects/newtonquan-yusi-pages))
 - [Battle Chess](https://battlechess.apps.simontingle.com) - Battle Chess — a three.js remake with animated warrior pieces. ([details](https://onesvibe.app/projects/battlechess-apps-simontingle))
-- [대통령 5년](https://president5.pages.dev/?seed=4HBU-6Y8Z) - 대한민국 대통령 5년 임기를 직접 살아보는 웹 시뮬레이터. 인사·예산·외교·안보·국회까지, 당신의 선택이 쌓여 엔딩이 갈립니다. ([details](https://onesvibe.app/projects/president5-pages))
-- [LibreCorsa](https://librecorsa.org) - Play a free, open-source racing simulator in the browser, with AI races, multiplayer, and wheel force feedback. ⭐ 48 ([details](https://onesvibe.app/projects/librecorsa))
 - [Block Puzzle Torture 游戏](https://block-puzzle.com/zh) - Drag block tiles to fill the board; from level 2, cut blocks with scissors and drop extras into a trash bin, in the browser. ⭐ 21 ([details](https://onesvibe.app/projects/block-puzzle))
+- [대통령 5년](https://president5.pages.dev/?seed=4HBU-6Y8Z) - 대한민국 대통령 5년 임기를 직접 살아보는 웹 시뮬레이터. 인사·예산·외교·안보·국회까지, 당신의 선택이 쌓여 엔딩이 갈립니다. ([details](https://onesvibe.app/projects/president5-pages))
+- [Tempo](https://tempo-v20.vercel.app/?share=1) - 自选节奏、时长与玩法。练习记录只保存在当前浏览器。限 18 岁以上使用。 ([details](https://onesvibe.app/projects/tempo-v20-vercel))
 - [寸止めゲーム](https://resilient-kulfi-f00c71.netlify.app) - サンプルアプリ あとは、これに音声や画像を差し替えるイメージ. ([details](https://onesvibe.app/projects/resilient-kulfi-f00c71-netlify))
+- [Village Cricket Club Simulator](https://villagecricketclubsimulator.com) - A free cricket management game in your browser. Run a village cricket club: set the subs and bar prices, build the pavilion and the square, pick the sides and take a field and a gr. ([details](https://onesvibe.app/projects/villagecricketclubsimulator))
 - [James](https://jamesthefrog.com) - James is the internet's pet frog. Watch him grow up in his terrarium, give him a snack, tap the glass and leave him a note. ([details](https://onesvibe.app/projects/jamesthefrog))
 - [Play Counter-Strike 1.6 in Your Browser](https://csjs.live) - Play Counter-Strike 1.6 in your browser and join online servers, running on Xash3D via WebAssembly. ([details](https://onesvibe.app/projects/csjs-live))
 - [Vibe1Up](https://vibe1up.com) - Play 644 free AI-made browser games, each with a short explanation of how its mechanic works. ([details](https://onesvibe.app/projects/vibe1up))
 - [Wine-Assembly](https://wine-assembly.berrry.app) - Run Windows 98 programs like Space Cadet Pinball, SkiFree, and Minesweeper in your browser. ⭐ 94 ([details](https://onesvibe.app/projects/wine-assembly-berrry))
-- [Village Cricket Club Simulator](https://villagecricketclubsimulator.com) - A free cricket management game in your browser. Run a village cricket club: set the subs and bar prices, build the pavilion and the square, pick the sides and take a field and a gr. ([details](https://onesvibe.app/projects/villagecricketclubsimulator))
-- [Tempo](https://tempo-v20.vercel.app/?share=1) - 自选节奏、时长与玩法。练习记录只保存在当前浏览器。限 18 岁以上使用。 ([details](https://onesvibe.app/projects/tempo-v20-vercel))
+- [Gacha de VTubers hispanos](https://gacha-vtubers-hispanos-v7.vercel.app/) - Después de mucho trabajo, quiero compartir un proyecto que estuve desarrollando: un Gacha gratuito dedicado a los VTubers de habla hispana. ([details](https://onesvibe.app/projects/gacha-vtubers-hispanos-v7-vercel-app))
 - [安乾鎬模擬器](https://splendid-baklava-4ebf55.netlify.app) - 安干镐捡手机模拟器 电话声音有时候可能要等一阵子才会跑出来 第一次尝试制作 有bug可以跟我说. ([details](https://onesvibe.app/projects/splendid-baklava-4ebf55-netlify))
 - [Slop Outlet](https://slopoutlet.com) - Play free browser games instantly with no download, picked from a feed of titles. ([details](https://onesvibe.app/projects/slopoutlet))
 - [HackTheAI](https://p01--promptquest--vnycn2g6bghl.code.run/) - Outwit 20 AI guards in an orbital hacking puzzle by finding the weak spots in their trust. ([details](https://onesvibe.app/projects/p01-promptquest-vnycn2g6bghl-code-run))
 - [Lexicodex](https://lexicodex.app?lang=en) - Open free packs of Wikipedia cards (people, places, artworks…), collect the rarest ones, trade them and challenge other players. ([details](https://onesvibe.app/projects/lexicodex-app-lang-en))
 - [64-Team World Cup](https://worldcup64.com) - Simulate a 64-team World Cup tournament format and see how it plays out. ([details](https://onesvibe.app/projects/worldcup64))
 - [Riddle School Unblocked](https://riddle-school.online) - Play the Riddle School escape puzzle game series in your browser. ([details](https://onesvibe.app/projects/riddle-school-online))
-- [Gacha de VTubers hispanos](https://gacha-vtubers-hispanos-v7.vercel.app/) - Después de mucho trabajo, quiero compartir un proyecto que estuve desarrollando: un Gacha gratuito dedicado a los VTubers de habla hispana. ([details](https://onesvibe.app/projects/gacha-vtubers-hispanos-v7-vercel-app))
 - [男の人生スロット｜女優と結婚できる確率 0.3%](https://otoko-slot.pages.dev/) - 15回まわすと、あなたの男の人生が決まる。女優と結婚0.3%、童貞17%。【18歳以上】. ([details](https://onesvibe.app/projects/otoko-slot-pages))
 - [gorace](https://goracef1.vercel.app) - Drive every Formula 1 circuit raced since 2000, right in your browser. ([details](https://onesvibe.app/projects/goracef1-vercel))
 - [习近平邀请你视频通话](https://vocal-croissant-8123d1.netlify.app/) ([details](https://onesvibe.app/projects/vocal-croissant-8123d1-netlify))
@@ -82,12 +82,12 @@ Every link here is machine-verified: [One's Vibe](https://onesvibe.app) re-check
 - [About](https://below-the-root.saul.pw) - Play the 1984 game Below the Root in your browser. ⭐ 2 ([details](https://onesvibe.app/projects/below-the-root-saul-pw))
 - [BVN 2.6 Godot Port](https://bvn26.keeplink.cc/) - 把《死神 vs 火影 2.6》搬进浏览器，支持在线联机，欢迎试玩 小时候在网页上玩的《死神 vs 火影》，现在想和朋友来一局，还能方便地打开吗？ 前段时间 GPT 经常重置，token 用不完做了一个《死神 vs 火影 2.6》的重制版，还原原版的手感和招式，打开浏览器就能玩，不用装客户端。支持单人闯关、本地双人，也可以创建房间，邀请朋友在线对战。 ⭐ 1 ([details](https://onesvibe.app/projects/bvn26-keeplink-cc))
 - [GuanDan Lab 掼蛋实验室｜快速会打，体面上桌](https://guandan.mereith.com) - Play and learn Guandan with AI training, voice coaching, and online 4-player multiplayer. ⭐ 1 ([details](https://onesvibe.app/projects/guandan-mereith))
+- [月抛模拟器 2.0 · 心动博弈](https://byakko-the-kat.github.io/midnight-gamble/) - Browser survival game where you make tactical choices over midnight nights, balancing romance and epidemiology risk. ([details](https://onesvibe.app/projects/byakko-the-kat-github))
+- [摸公鸡](https://pet-the-rooster.outstanding-mum.workers.dev) - 俯视视角的交互式公鸡抚摸模拟器：真实羽毛层随手压变形、拖曳甩尾物理、14种公鸡品种与治愈咕咕鸡鸣声。 ([details](https://onesvibe.app/projects/pet-the-rooster-outstanding-mum-workers))
 - [猜猜你的年龄｜8 道童年回忆测试](https://iknowyourage-quiz.com/zh) - 你小时候看影碟、玩小霸王，还是用平板追动画？答 8 道童年回忆题，看看能不能猜中你的年龄，还能把结果复制给朋友。 ([details](https://onesvibe.app/projects/iknowyourage-quiz))
 - [pet-the-cat-pages](https://pet-the-cat.pages.dev) - Pet a virtual cat in the browser. ([details](https://onesvibe.app/projects/pet-the-cat-pages))
 - [PlayUnb](https://playunb.com/) - Play hundreds of free browser games at school, work, or other networks with internet restrictions, with no downloads. ([details](https://onesvibe.app/projects/playunb-com))
-- [🥛](https://dad-came-back-with-the-milk.com) - Don’t bookmark this. Don’t thank me later. ([details](https://onesvibe.app/projects/dad-came-back-with-the-milk))
-- [游戏墙](https://finiking.github.io/dsh-games/wall/) - Dsh-game-studio Describe a small game in one sentence, play it in the DeepSeek Harness sidebar, swap in AI art, and publish to GitHub Pages or Cloudflare in one click. ([details](https://onesvibe.app/projects/finiking-github))
-- …and [3,754 more in Games & Play](https://onesvibe.app/explore?category=games_play).
+- …and [3,826 more in Games & Play](https://onesvibe.app/explore?category=games_play).
 
 ## Productivity
 
@@ -141,7 +141,7 @@ Every link here is machine-verified: [One's Vibe](https://onesvibe.app) re-check
 - [FindIt AI](https://findit-test-123loavableapp.lovable.app) - Upload screenshots, PDFs and notes. FindIt reads the text inside so you can find anything in seconds. ([details](https://onesvibe.app/projects/findit-test-123loavableapp-lovable))
 - [ChatArchivr](https://Chatarchivr.com) - Export ChatGPT, Claude, Grok and Gemini chats to Markdown, PDF, JSON or HTML, locally with no account. ([details](https://onesvibe.app/projects/chatarchivr))
 - [SlideBySide](https://slidebyside.com/) - Upload a PDF or PowerPoint, share a link, and present together with shared slide control and live cursors. ([details](https://onesvibe.app/projects/slidebyside))
-- …and [4,330 more in Productivity](https://onesvibe.app/explore?category=productivity).
+- …and [4,359 more in Productivity](https://onesvibe.app/explore?category=productivity).
 
 ## Education
 
@@ -162,6 +162,7 @@ Every link here is machine-verified: [One's Vibe](https://onesvibe.app) re-check
 - [OwsterLabs](https://www.owsterlabs.com/) - Learn math and physics through cinematic missions and interactive physics simulations. ([details](https://onesvibe.app/projects/owsterlabs))
 - [English Dialogue](https://english-dialogue.com/zh) - Learn English from real-life dialogues with native-speaker audio, images, translations in 7 languages, and spaced repetition review. ([details](https://onesvibe.app/projects/english-dialogue))
 - [方志 · 北京](https://fangzhi.defiabell.com) - Scrub a timeline of 32 Chinese cities' history; national and city maps change by year, and each record shows its source. ([details](https://onesvibe.app/projects/fangzhi-defiabell))
+- [المدرب عبدالله عمر أحمد الأهدل](https://hubly-ai-creation.lovable.app) - منصة المدرب عبدالله الأهدل للأدوات الرقمية والتطوير التربوي والدورات والثقافة والذكاء الاصطناعي. ([details](https://onesvibe.app/projects/hubly-ai-creation-lovable))
 - [HN Timeline](https://www.adriankrebs.ch/hn-timeline) - Ride through 20 years of the Hacker News front page, every trending story from 2007 to today, and five predicted years. ([details](https://onesvibe.app/projects/adriankrebs-ch))
 - [rumahadat.id · Indonesia’s traditional houses in 3D](https://rumahadat.id) - Explore Indonesia’s traditional houses in 3D: take them apart, cut through them and learn what every part means. ([details](https://onesvibe.app/projects/rumahadat-id))
 - [Fluensea](https://fluensea.co) - Learn languages by combining vocabulary, flashcards, speaking practice, and listening exercises in one app. ([details](https://onesvibe.app/projects/fluensea))
@@ -173,7 +174,6 @@ Every link here is machine-verified: [One's Vibe](https://onesvibe.app) re-check
 - [PetBloom · 萌芽](https://pet.pageon.cc/zh) - 让每一份成长，都悄悄发芽。面向学校和班级的游戏化宠物养成与学生成长激励平台。 A gamified pet-raising and student growth motivation platform for schools and classrooms. ([details](https://onesvibe.app/projects/pet-pageon-cc))
 - [Learn ESP32](https://learn-esp32.vercel.app) - Learn the ESP32 on an interactive 3D board: wire sensors and motors, use Wi-Fi and Bluetooth, then run the code and watch it work. 20 free beginner lessons. ([details](https://onesvibe.app/projects/learn-esp32-vercel))
 - [Hold'em Sim](https://holdemsim.com) - Play six-handed Texas Hold'em against bots and see your equity, call price and a preflop recommendation for each decision. ([details](https://onesvibe.app/projects/holdemsim))
-- [المدرب عبدالله عمر أحمد الأهدل](https://hubly-ai-creation.lovable.app) - منصة المدرب عبدالله الأهدل للأدوات الرقمية والتطوير التربوي والدورات والثقافة والذكاء الاصطناعي. ([details](https://onesvibe.app/projects/hubly-ai-creation-lovable))
 - [Biro](https://heybiro.com) - Ask a question by voice or by typing and Biro draws the answer on a whiteboard: labelled diagrams, worked equations and notes, explained step by step. Built for studying biology, a. ([details](https://onesvibe.app/projects/heybiro))
 - [Agentic Map](https://agenticmap.co/) - Free bite-size lessons on how ChatGPT works, writing prompts, AI safety, and using AI agents. ([details](https://onesvibe.app/projects/agenticmap))
 - [Learning Platform for Schools and Colleges](https://mitsurutech.co.uk) - Students code in the browser, deploy web apps from GitHub, and learn AWS S3, DynamoDB and SQS APIs with no AWS account. ([details](https://onesvibe.app/projects/mitsurutech))
@@ -195,7 +195,7 @@ Every link here is machine-verified: [One's Vibe](https://onesvibe.app) re-check
 - [点我帮 · 小学练习一键生成](https://dwb2016.cn) - 免费在线生成小学练习资料：生字字帖、拼音、英文四线三格、口算题卡、控笔训练，按课本单元勾选生字，一键打印 A4。 ([details](https://onesvibe.app/projects/dwb2016-cn))
 - [OpenShelf](https://openshelf1.base44.app/) - Browse free courses, lessons, books and teaching materials from providers around the world. Built for learners and teachers alike. ([details](https://onesvibe.app/projects/openshelf1-base44))
 - [英语口语水平测试：3 分钟免费测](https://linsays.com/zh/english-speaking-test) - Free 3-minute English speaking test: read 4 sentences, answer one question aloud, and get a CEFR level (A1-C1) with speaking pace. ([details](https://onesvibe.app/projects/linsays))
-- …and [1,984 more in Education](https://onesvibe.app/explore?category=education).
+- …and [1,998 more in Education](https://onesvibe.app/explore?category=education).
 
 ## Creative Tools
 
@@ -243,13 +243,13 @@ Every link here is machine-verified: [One's Vibe](https://onesvibe.app) re-check
 - [Hit the Road Dude AI Video Generator](https://hittheroaddudeai.com/) - Turn one photo into a Hit the Road Dude AI video with one of six private-property scenes, then download the clip. ([details](https://onesvibe.app/projects/hittheroaddudeai-com))
 - [Kandinsky 6.0 AI Video Generator With Sound](https://kandinsky6.pro) - Generate videos with synchronized audio from a text prompt or an image, choosing Lite or Pro at 480p or 1080p. ([details](https://onesvibe.app/projects/kandinsky6))
 - [Syncraft](https://syncraftech.com/) - Convert artwork to clean vector graphics and production files for apparel and print. ([details](https://onesvibe.app/projects/syncraftech-com))
+- [Compare ChatGPT, Claude, Gemini & DeepSeek at Once](https://indes.ai) - Ask one question and get answers from ChatGPT, Claude, Gemini and DeepSeek side by side, plus an AI synthesis of all four. Free, no signup required. ([details](https://onesvibe.app/projects/indes))
 - [Text & Photo to 3D Brick Models · Lingo Brick](https://brick.lingo-bear.com/) - Create a 3D brick design from text or a photo. Explore the interactive preview, step-by-step PDF instructions and parts list. ([details](https://onesvibe.app/projects/brick-lingo-bear))
 - [Mossbyte](https://custom-3d.vercel.app/) - Interactive 3D creature that responds to your pointer movements and scrolling. ([details](https://onesvibe.app/projects/custom-3d-vercel))
 - [Vexora](https://vexoratool.netlify.app/) - Vexora by DevXStudio: All-in-one workspace for client-side image editing, background removal, AI content generation, and design utilities. ([details](https://onesvibe.app/projects/vexoratool-netlify))
+- [Photo to Video AI](https://www.phototovideo-ai.net/) - Transform photos into AI-generated videos instantly with no login required. ([details](https://onesvibe.app/projects/phototovideo-ai))
 - [ClipForge](https://youtube-to-vertical.lovable.app) - Extract captioned vertical clips from YouTube videos optimized for TikTok and Reels. ([details](https://onesvibe.app/projects/youtube-to-vertical-lovable))
-- [Clipthreads AI](https://clipthreadsai.vercel.app) - Convert long videos into viral short clips with AI captions and hook analysis for social media. ([details](https://onesvibe.app/projects/clipthreadsai-vercel))
-- [SceneAI](https://sceneai.art) - Generate landing pages with AI-created hero sections, animated backgrounds, and custom gradients. ([details](https://onesvibe.app/projects/sceneai-art))
-- …and [4,170 more in Creative Tools](https://onesvibe.app/explore?category=creative_tools).
+- …and [4,210 more in Creative Tools](https://onesvibe.app/explore?category=creative_tools).
 
 ## AI Agents
 
@@ -303,10 +303,11 @@ Every link here is machine-verified: [One's Vibe](https://onesvibe.app) re-check
 - [Clarity](https://clarityapi.co) - Real-time company research with contradiction detection, delivered as intelligence for AI sales agents. ([details](https://onesvibe.app/projects/clarityapi))
 - [Playground](https://jevaitools.com/playground) - Ask structured Yes/No, Choice, or Score questions about pasted text or uploaded documents. ([details](https://onesvibe.app/projects/jevaitools))
 - [subba](https://subba.pro) - AI receptionist and booking system for local businesses that answers inquiries, books appointments, and processes payments. ([details](https://onesvibe.app/projects/subba))
-- …and [1,821 more in AI Agents](https://onesvibe.app/explore?category=ai_agents).
+- …and [1,837 more in AI Agents](https://onesvibe.app/explore?category=ai_agents).
 
 ## Developer Tools
 
+- [ARTEX](https://artex-demo.vercel.app) - Autonomous LLM-driven penetration testing console for security assessment. ([details](https://onesvibe.app/projects/artex-demo-vercel))
 - [UIZZE](https://uizze.com) - Analyzes UI screenshots and returns design audits for AI agents. ([details](https://onesvibe.app/projects/uizze))
 - [Targe](https://usetarge.com) - Tests LLM endpoints with adversarial cases and provides OWASP-mapped security audit reports. ([details](https://onesvibe.app/projects/usetarge))
 - [GPRM - Free GitHub Profile README Maker](https://gprm.bhalli.dev) - Create stunning GitHub Profile READMEs in minutes with GPRM - the best, continuously improving, free, no-code AI readme generator. AI-powered profile summaries, 200+ tech icons, dy. ⭐ 1 ([details](https://onesvibe.app/projects/gprm-bhalli))
@@ -356,8 +357,7 @@ Every link here is machine-verified: [One's Vibe](https://onesvibe.app) re-check
 - [Hyperiux Vault](https://vault.hyperiux.com) - Preview 30+ interactive UI effects in the browser and install them into React or Next.js projects. ⭐ 25 ([details](https://onesvibe.app/projects/vault-hyperiux))
 - [FENGARDE · Logs in. Evidence out](https://supermhel.github.io/fengarde/) - Self-hosted security pipeline that turns logs into evidence; the page only offers a recorded lab attack replay to watch. ⭐ 22 ([details](https://onesvibe.app/projects/supermhel-github))
 - [Pingularity](https://pingularity.dev/) - A self-hosted dashboard for your internet connection - monitor speed, latency, uptime, and outages on Linux, macOS, Windows, or Docker. One binary, zero telemetry. ⭐ 10 ([details](https://onesvibe.app/projects/pingularity))
-- [OpenParser](https://www.openparser.dev) - Extracts text from PDFs using multiple OCR models through a REST API. ⭐ 5 ([details](https://onesvibe.app/projects/openparser))
-- …and [3,630 more in Developer Tools](https://onesvibe.app/explore?category=developer_tools).
+- …and [3,656 more in Developer Tools](https://onesvibe.app/explore?category=developer_tools).
 
 ## Finance & Business
 
@@ -411,7 +411,7 @@ Every link here is machine-verified: [One's Vibe](https://onesvibe.app) re-check
 - [Gamma Property Book](https://zimbabwe-property-partners.lovable.app) - Buy, sell and rent property in Harare and across Zimbabwe with Gamma Property Book — digital property marketing & listings. ([details](https://onesvibe.app/projects/zimbabwe-property-partners-lovable))
 - [مزادات اليمن الذكية](https://yemen-auction-platform-ea1337.netlify.app/) - اكتشف المزادات والمقتنيات اليمنية، تصفح السوق وشارك في المزايدة، وتواصل مع المشاهير من مكان واحد. ([details](https://onesvibe.app/projects/yemen-auction-platform-ea1337-netlify))
 - [Verity Analytics](https://verityanalytics.adityaaadi.cv) - Finds validated demand gaps across YouTube, Reddit, and Hacker News in a market research dashboard. ([details](https://onesvibe.app/projects/verityanalytics-adityaaadi-cv))
-- …and [4,058 more in Finance & Business](https://onesvibe.app/explore?category=finance_business).
+- …and [4,103 more in Finance & Business](https://onesvibe.app/explore?category=finance_business).
 
 ## Health & Wellness
 
@@ -447,6 +447,7 @@ Every link here is machine-verified: [One's Vibe](https://onesvibe.app) re-check
 - [EstroWatch CN · 中国雌激素动态追踪](https://estrowatch.hey.run/) - 关注新产品，记录每一步进展。 ⭐ 1 ([details](https://onesvibe.app/projects/estrowatch-hey-run))
 - [VoxelRad AI](https://voxelradai.com/#workflow) - Radiology workspace that drafts X-ray, CT and MRI reports and outlines each finding. ⭐ 1 ([details](https://onesvibe.app/projects/voxelradai))
 - [Kanshiki](https://kanshiki.kitaaura.com/) - Paste a health claim to see graded evidence from PubMed literature. ⭐ 1 ([details](https://onesvibe.app/projects/kanshiki-kitaaura))
+- [سكينة | SAKINAH](https://curious-kheer-e3fde2.netlify.app) - Browse morning and evening adhkar, istighfar, tasbih, and salawat upon the Prophet in one simple page. ([details](https://onesvibe.app/projects/curious-kheer-e3fde2-netlify))
 - [Free Food, Snack & Skincare Ingredient Checker](https://foodgaugeapp.com/tools/ingredient-checker) - Search 7,600+ grocery, skincare and household products, or paste an ingredient list to flag Red 40, seed oils, parabens and more. ([details](https://onesvibe.app/projects/foodgaugeapp))
 - [VitalTrack AI](https://vitaltrack-ai-1.ai.studio/) - Log fitness activity, nutrition, calories and body progress, then review goals and health trends in one tracker. ([details](https://onesvibe.app/projects/vitaltrack-ai-1-ai-studio))
 - [Optical Distance and Ergonomics Calculator](https://theergonomiceye.com) - Enter your eye prescription to get your clear-vision range, a vision simulation, and a screen and desk ergonomics plan. ([details](https://onesvibe.app/projects/theergonomiceye))
@@ -464,8 +465,7 @@ Every link here is machine-verified: [One's Vibe](https://onesvibe.app) re-check
 - [FueledShelf](https://www.fueledshelf.com) - Track pantry inventory and macros, get AI macro coach tips, and send grocery lists to Kroger. ([details](https://onesvibe.app/projects/fueledshelf))
 - [Zenora 禪伴｜一卦明事，一念修心](https://www.innerzenora.com) - Cast I Ching hexagrams with three coins, chat with 諾心, and follow mountain meditation practice for self-reflection. ([details](https://onesvibe.app/projects/innerzenora))
 - [Pace Chart & Printable Pace Band](https://pacechart.org/) - Enter a goal time to get mile-by-mile splits and a printable pace band for the marathon, half, 10K or 5K. ([details](https://onesvibe.app/projects/pacechart-org))
-- [Mix AI](https://getmixai.web.app/) - Tracks peptide doses, scans vials with your camera, and calculates reconstitution and U-100 syringe draws. ([details](https://onesvibe.app/projects/getmixai-web))
-- …and [717 more in Health & Wellness](https://onesvibe.app/explore?category=health_wellness).
+- …and [719 more in Health & Wellness](https://onesvibe.app/explore?category=health_wellness).
 
 ## Social & Community
 
@@ -481,6 +481,7 @@ Every link here is machine-verified: [One's Vibe](https://onesvibe.app) re-check
 - [Whisly](https://www.whisly.online/) - Record a voice story up to 5 minutes, publish it to a country feed, and listen, like, save, or message members. ([details](https://onesvibe.app/projects/whisly-online))
 - [よふかし｜女装・ニューハーフ・男の娘と出会える掲示板](https://yofukashi24365.vercel.app/) - よふかしは、女装・ニューハーフ・男の娘との出会いや交流を楽しめる全国対応の掲示板です。 ([details](https://onesvibe.app/projects/yofukashi24365-vercel))
 - [Naughty Chats](https://naughtychats.ai) - Free AI girlfriend chat for adults: realistic and anime girls who flirt, remember you and send photos. Create your own AI girlfriend. 18+ only. ([details](https://onesvibe.app/projects/naughtychats))
+- [بيني وبينك 🔒](https://beni-w-benak-dq5.pages.dev/?v=2) - في أحد كاتب لك رسالة… بس ما تنفتح إلا لك. اكتب اسمه، واسأله سؤال ما يعرف جوابه غيره، ورسالتك ما تنفتح إلا له 🔒. ([details](https://onesvibe.app/projects/beni-w-benak-dq5-pages))
 - [PengMeet](https://pengmeetchina.com/) - 我做了一个小网站,和中国人聊天的网站 碰面 为了防止假冒的中国人，成为中国人有一条挑战，去试试吧. ([details](https://onesvibe.app/projects/pengmeetchina))
 - [Two Strangers (TwoStrangers)](https://twostrangers.social) - Chat with a random stranger in a free, anonymous, text-only chat. No sign-up, names, or history. ([details](https://onesvibe.app/projects/twostrangers-social))
 - [Moonglass · a 3D online bar with an AI bartender](https://moonglass.bar) - Order a drink and take a stool beside whoever is online right now at a 3D bar in your browser. The AI bartender listens to what is on your mind and reads tarot. No sign-up. ([details](https://onesvibe.app/projects/moonglass-bar))
@@ -493,7 +494,6 @@ Every link here is machine-verified: [One's Vibe](https://onesvibe.app) re-check
 - [Muse 邀请码互助站](https://muse-invite-e75.pages.dev/) - Submit your Muse invite code or claim one for free from a community exchange board. ([details](https://onesvibe.app/projects/muse-invite-e75-pages))
 - [Omezly](https://omezly.com/) - Free random video, voice, or text chat with strangers in the browser, with no sign-up or download required. ([details](https://onesvibe.app/projects/omezly-com))
 - [AI Sex Chat and Sexting for Adults](https://kisslater.com/) - Adult AI chat where visitors flirt, sext and roleplay with characters that text them first. ([details](https://onesvibe.app/projects/kisslater-com))
-- [بيني وبينك 🔒](https://beni-w-benak-dq5.pages.dev/?v=2) - في أحد كاتب لك رسالة… بس ما تنفتح إلا لك. اكتب اسمه، واسأله سؤال ما يعرف جوابه غيره، ورسالتك ما تنفتح إلا له 🔒. ([details](https://onesvibe.app/projects/beni-w-benak-dq5-pages))
 - [تصويت مسابقة باص فزعة](https://pixel-perfect-replay-28544.lovable.app/vote) - Lets visitors vote for the best Fazaa bus photo and best volunteering phrase in a 2026 city contest. ([details](https://onesvibe.app/projects/pixel-perfect-replay-28544-lovable))
 - [JustCoo · Messages that fly. By pigeon](https://justcoo.com/) - JustCoo is a messaging app where every message is carried by your own pigeon. Watch it fly the real distance to your friend, bribe it with corn, send love letters and more. Free on. ([details](https://onesvibe.app/projects/justcoo))
 - [Partnersuche Mainz, Wiesbaden & Frankfurt](https://herzmatch-kompass-fuer-zweisamkeit.lovable.app) - KI-Matchmaker für deutschsprachige Singles im Rhein-Main-Gebiet, die eine ernsthafte, langfristige Beziehung suchen. Interaktiver Demo-Prototyp, ab 18, Fokus 30–50. ([details](https://onesvibe.app/projects/herzmatch-kompass-fuer-zweisamkeit-lovable))
@@ -519,7 +519,7 @@ Every link here is machine-verified: [One's Vibe](https://onesvibe.app) re-check
 - [NicheFinder](https://profile-to-niche.lovable.app) - Answer questions about your interests and background to get social media niche matches scored against Google Trends data. ([details](https://onesvibe.app/projects/profile-to-niche-lovable))
 - [Xproapi.com](https://xproapi.com) - Look up who an X (Twitter) account follows and who follows it, with daily checks and email, Telegram or Discord alerts. ([details](https://onesvibe.app/projects/xproapi))
 - [Muse 邀请码](https://muse-codes.pages.dev/?r=BHGBGO) - 大家分享的 Muse 邀请码，按能用的可能性排序。Community-shared Muse invite codes, ranked by how likely they work. 与 Meta 无关 · Not affiliated with Meta. ([details](https://onesvibe.app/projects/muse-codes-pages))
-- …and [1,635 more in Social & Community](https://onesvibe.app/explore?category=social_community).
+- …and [1,653 more in Social & Community](https://onesvibe.app/explore?category=social_community).
 
 ## Utilities
 
@@ -532,24 +532,25 @@ Every link here is machine-verified: [One's Vibe](https://onesvibe.app) re-check
 - [باقات الإنترنت المنزلي 5G وفايبر](https://internetserviceszainsalammobilystc.lovable.app) - اطلب باقة الإنترنت المنزلي 5G أو الألياف البصرية من stc وزين وموبايلي وسلام — تركيب ومودم وتفعيل مجاني، والطلب مباشرة عبر واتساب. ([details](https://onesvibe.app/projects/internetserviceszainsalammobilystc-lovable))
 - [Lunaria · Moon of the Day](https://kokoro-ele.github.io/Lunaria/) - Visualize the moon's appearance from any location and date with realistic 3D rendering. ⭐ 5 ([details](https://onesvibe.app/projects/kokoro-ele-github))
 - [OSIRIS](https://osirisai.live) - Track 10K+ aircraft, 2K satellites & worldwide CCTV on a 3D globe. Run Nmap, DNS, WHOIS & threat intel scans from your browser. 20+ live intelligence feeds. Free. Open source. ([details](https://onesvibe.app/projects/osirisai-live))
+- [π 探索者 · 在圆周率里找到你的数字](https://pi.v2ex.com.cn/) - 在圆周率的前 50,000,000 位小数中检索任意数字序列，查看它首次出现的位置与上下文。分片按需加载，不依赖任何外部接口。 ([details](https://onesvibe.app/projects/pi-v2ex))
 - [Capytools](https://capytools.app) - Eleven small tools that run entirely in your browser and keep nothing. ⭐ 1 ([details](https://onesvibe.app/projects/capytools))
 - [简约文件床 - 图片、文档与压缩包外链托管](https://pic.sl.al) - 简约文件床提供图片、文档、压缩包、音视频等常见文件外链托管，单文件最大 200MB，支持拖拽上传、粘贴图片、直链分享、Range 分段读取与边缘缓存加速。 ([details](https://onesvibe.app/projects/pic-sl-al))
+- [小豆邀请码抓码站](https://zou-git0324.github.io/xiaodou-codes/) - 8. 3. 小豆邀请码实时抓码站来了！🔥 有人做了一个专门收集小豆邀请码的网站，汇总X、微博、LINUX DO等平台公开分享的邀请码。 🔗 页面每20秒自动刷新，数据源约每5分钟更新，还能筛选“可能可用”的邀请码。 ⭐ 7 ([details](https://onesvibe.app/projects/zou-git0324-github))
+- [العد التنازلي لرمضان](https://heroic-puffpuff-c0c419.netlify.app) - كم باقي على رمضان؟ عدّ تنازلي بالأيام والساعات والدقائق والثواني. ([details](https://onesvibe.app/projects/heroic-puffpuff-c0c419-netlify))
 - [Face Rating & Face Score Test](https://face-rating.net) - Upload a photo to get a face rating score computed in your browser; the photo never leaves your device. ([details](https://onesvibe.app/projects/face-rating))
 - [Public Holidays in Europe 2026](https://publicholidayseu.com) - Public holidays, bridge days and long weekends for all European countries. Germany, France, UK, Netherlands, Spain and 20 more. Free calendar export. ([details](https://onesvibe.app/projects/publicholidayseu))
 - [Rabeekit](https://rabeekit.com) - Use free calculators for construction, 3D printing, materials, and development tasks. ([details](https://onesvibe.app/projects/rabeekit))
 - [Chat LLM](https://chats-llm.com) - Chat with 300+ AI models including GPT, Claude, Gemini, Grok, and DeepSeek without signing up. ([details](https://onesvibe.app/projects/chats-llm))
 - [AI Anime Finder](https://zlvox.com/tools/anime-finder) - Find anime by describing its plot, characters, or vibe using AI semantic search. ([details](https://onesvibe.app/projects/zlvox))
 - [Erase Personal Data](https://erasepersonaldata.com) - Finds personal data like addresses and phone numbers exposed on data broker sites and helps you request its removal. ([details](https://onesvibe.app/projects/erasepersonaldata))
-- [Look Busy at Work: Fake VS Code & Word Screens](https://sneakread.com) - Disguise any webpage as office software including VS Code, Word, Google Docs, Slack, or Notion. ⭐ 109 ([details](https://onesvibe.app/projects/sneakread))
-- [小豆邀请码抓码站](https://zou-git0324.github.io/xiaodou-codes/) - 8. 3. 小豆邀请码实时抓码站来了！🔥 有人做了一个专门收集小豆邀请码的网站，汇总X、微博、LINUX DO等平台公开分享的邀请码。 🔗 页面每20秒自动刷新，数据源约每5分钟更新，还能筛选“可能可用”的邀请码。 ⭐ 7 ([details](https://onesvibe.app/projects/zou-git0324-github))
+- [Look Busy at Work: Fake VS Code & Word Screens](https://sneakread.com) - Disguise any webpage as office software including VS Code, Word, Google Docs, Slack, or Notion. ⭐ 110 ([details](https://onesvibe.app/projects/sneakread))
 - [RIDI 2026 BL 小说书单](https://ridi-mega-bl-2026-cn.upliftinglens3.chatgpt.site/) - Search RIDI's 2026 year-end BL e-book catalog in Simplified Chinese and Korean. ([details](https://onesvibe.app/projects/ridi-mega-bl-2026-cn-upliftinglens3-chatgpt-site))
-- [π 探索者 · 在圆周率里找到你的数字](https://pi.v2ex.com.cn/) - 在圆周率的前 50,000,000 位小数中检索任意数字序列，查看它首次出现的位置与上下文。分片按需加载，不依赖任何外部接口。 ([details](https://onesvibe.app/projects/pi-v2ex))
 - [知途 · 拾价](https://price.yufu.pub) - Compare prices, specs and update times for AI products across third-party shops, filtered by platform and purchase terms. ([details](https://onesvibe.app/projects/price-yufu-pub))
 - [Monk Muse · 免费 Muse 邀请码共享池](https://muse.monk.party) - 免费领取 Muse 邀请码：每次给你被领得最少的那个，点一下就复制。有多的邀请码也可以分享进来，试完回报能不能用，失效的码自动少发。附 Muse 注册教程，中英双语。 ([details](https://onesvibe.app/projects/muse-monk-party))
 - [FAHR-FACE 年龄测试](https://fahrface.org/zh) - Upload a face photo to estimate facial age with FAHR-FaceAge; each test uses 10 credits from a $10+ credit pack. ([details](https://onesvibe.app/projects/fahrface))
 - [FakeWorking.com](https://fakeworking.com/) - Lets you watch YouTube, browse Reddit, and read websites inside realistic workspace views, with a one-key boss screen. ([details](https://onesvibe.app/projects/fakeworking-com))
 - [FinderySearch](https://aurasearch-real-private-unlimited-search-engine-18351778012.asia-southeast1.run.app/) - A minimalist, fast, and 100% real search engine with advanced filtering, image search, privacy protection, and transparent ads platform. ([details](https://onesvibe.app/projects/aurasearch-real-private-unlimited-search-engine-18351778012-asia-southeast1-run))
-- [Toolkitties](https://toolkitties.com) - Compress, convert, and clean up PDFs, images, and text in your browser, with no signup or login required. ([details](https://onesvibe.app/projects/toolkitties))
+- [Toolkitties](https://toolkitties.com) - Compress, convert, and clean up PDFs, images, and text in your browser with no signup or login. ([details](https://onesvibe.app/projects/toolkitties))
 - [Online Countdown Timer (Minimalist & Fullscreen)](https://countdown.im/) - A minimalist, beautiful online countdown timer for holidays, celebrations and anniversaries. Choose a quick timer, go fullscreen and set a sound reminder. ([details](https://onesvibe.app/projects/countdown-im))
 - [免费紫微斗数 AI 提示词 · 一键复制给 ChatGPT](https://shunshi.ai/zh-cn/ai-ziwei-prompt) - 把你的紫微命盘变成一段结构化文本：十二宫星曜、生年四化、宫干飞化、流年四化。复制贴进 ChatGPT / DeepSeek / Claude，免费不限次。 ([details](https://onesvibe.app/projects/shunshi))
 - [BALGRAD.AI](https://www.balgrad.ai/?card=v5) - Compare prices for the same product across retailers and markets to spot price gaps. ([details](https://onesvibe.app/projects/balgrad))
@@ -560,20 +561,19 @@ Every link here is machine-verified: [One's Vibe](https://onesvibe.app) re-check
 - [X榜单 · X 中文区数据门户](https://xbangdan.com/) - Browse X (Twitter) account rankings, tweets, and trending topics for the Chinese-language market. ([details](https://onesvibe.app/projects/xbangdan))
 - [AI 鉴图 · 不公开模式｜明眼社](https://mingyanshe.com/private-check) - 先让多个模型提供参考意见；只有你另行确认发布后，图片才会进入社区。 ([details](https://onesvibe.app/projects/mingyanshe))
 - [FDA Maharashtra · Food Complaints · अन्न व औषध प्रशासन](https://complaints.mahafda.in/) - File and track food adulteration complaints with voice-based input. ([details](https://onesvibe.app/projects/complaints-mahafda-in))
+- [闲鱼黑话](https://www.gaoqian2580.com/zh/tools/xianyu-slang) - Find alternative slang terms and homophones for Xianyu marketplace products. ([details](https://onesvibe.app/projects/gaoqian2580))
 - [小红书敏感词检测_违禁词查询_免费在线工具](https://owl.hanshutx.com) - Free online tool for detecting sensitive words in Chinese social media content before posting. ([details](https://onesvibe.app/projects/owl-hanshutx))
 - [MarkItDown](https://markitdown.tech/) - Convert PDF and Word files to Markdown in the browser or on a server, with no account required. ⭐ 190,166 ([details](https://onesvibe.app/projects/markitdown-tech))
 - [Wardlatch 1.0.2](https://Wardlatch.tech) - Free, open-source check of a Mac or Linux machine for 53 known incidents, including malicious npm packages. ⭐ 2 ([details](https://onesvibe.app/projects/wardlatch-tech))
 - [RearAware](https://www.rearaware.com) - RearAware is a Chrome extension that uses on-device AI to detect and censor cat butts during video calls. Real time, private, free. ⭐ 1 ([details](https://onesvibe.app/projects/rearaware))
+- [脱敏盾 PII Shield · 纯本地 AI 对话与文档一键脱敏还原工具（无限次免费 · Network=0）](https://zidliu11-ops.github.io/pii-shield) - 100% 纯浏览器本地运行（Network=0），专为 DeepSeek / ChatGPT / Claude 对话与办公文档打造的一键隐私脱敏与还原工作台。内置中国大陆身份证 ISO 7064 校验、银行卡 Luhn 校验、手机号、统一社会信用代码、邮箱、IPv4、API 密钥及自定义敏感词，同实体确定性映射，AI 回复一键还原，无限次免费且支持单文件离线. ([details](https://onesvibe.app/projects/zidliu11-ops-github-io))
 - [AI Reset · AI 额度重置观察](https://aireset.dev/director/?lang=en) - Tracks public quota reset announcements, reset card distributions, and history for Codex, Claude Code, Antigravity, and Grok. ([details](https://onesvibe.app/projects/aireset))
 - [Pathbeam](https://pathbeam.app) - Pathbeam is a free Windows app that finds any file, folder or app on your PC as you type. Filters, plain-language search on your own hardware, and nothing leaves your PC. ([details](https://onesvibe.app/projects/pathbeam))
 - [SafeDine](https://www.safedine.ai/) - SafeDine publishes restaurant health inspection scores from official government records. Search a restaurant to see its latest inspection, the agency behind it, and SafeDine’s scor. ([details](https://onesvibe.app/projects/safedine))
 - [Free Online Tools That Run in Your Browser](https://pocketcorgi.com) - Pocket Corgi is a collection of free online tools for PDFs, images, text, code, audio, video and math. Everything runs in your browser without uploads or sign-up. ([details](https://onesvibe.app/projects/pocketcorgi))
 - [Free Online File Sharing](https://www.quantc.app/) - Share files up to 1GB+ in the browser with no login, AES-256 encryption, or offline Wi-Fi peer-to-peer transfer. ([details](https://onesvibe.app/projects/quantc))
 - [Jellykitt](https://jellykitt.site) - Free browser-based tools to merge and compress PDFs, resize images, and run income tax, EMI and SIP calculators. ([details](https://onesvibe.app/projects/jellykitt-site))
-- [العد التنازلي لرمضان](https://heroic-puffpuff-c0c419.netlify.app) - كم باقي على رمضان؟ عدّ تنازلي بالأيام والساعات والدقائق والثواني. ([details](https://onesvibe.app/projects/heroic-puffpuff-c0c419-netlify))
-- [脱敏盾 PII Shield · 纯本地 AI 对话与文档一键脱敏还原工具（无限次免费 · Network=0）](https://zidliu11-ops.github.io/pii-shield) - 100% 纯浏览器本地运行（Network=0），专为 DeepSeek / ChatGPT / Claude 对话与办公文档打造的一键隐私脱敏与还原工作台。内置中国大陆身份证 ISO 7064 校验、银行卡 Luhn 校验、手机号、统一社会信用代码、邮箱、IPv4、API 密钥及自定义敏感词，同实体确定性映射，AI 回复一键还原，无限次免费且支持单文件离线. ([details](https://onesvibe.app/projects/zidliu11-ops-github))
-- [Jellykit](https://jellykit.site) - Offers 543 free browser tools for PDFs, images, video, design, code and data, with no sign-up or upload. ([details](https://onesvibe.app/projects/jellykit-site))
-- …and [2,125 more in Utilities](https://onesvibe.app/explore?category=utilities).
+- …and [2,128 more in Utilities](https://onesvibe.app/explore?category=utilities).
 
 ## Other
 
@@ -627,24 +627,37 @@ Every link here is machine-verified: [One's Vibe](https://onesvibe.app) re-check
 - [8PC](https://8pc.net/#open=nethood) - Opens a browser-based web OS with 3D gadgets, a doCli command line, Python practice and games. ([details](https://onesvibe.app/projects/8pc))
 - [Cellular Weight-Space Programming · Maze Solver](https://cellular-wsp-maze.onrender.com/) - Live demos let you watch a neural cellular automaton with hand-programmed weights find shortest paths through mazes. ([details](https://onesvibe.app/projects/cellular-wsp-maze-onrender))
 - [猴哥个人网站](https://houge.pw) - @Feljoy_ix 我链接了CF，做了一个网站， 确实方便，全程下命令和确认一下就行。 ([details](https://onesvibe.app/projects/houge-pw))
-- …and [2,700 more in Other](https://onesvibe.app/explore?category=other).
+- …and [2,773 more in Other](https://onesvibe.app/explore?category=other).
 
 ## Graveyard
 
 Apps that were live on this list and have since gone dark — the liveness standard, demonstrated. URLs are intentionally not linked (they stopped responding to our checks; visit at your own risk). Full memorial at [onesvibe.app/graveyard](https://onesvibe.app/graveyard).
 
+- **PCSthis** · `PCSthis.com` (Jul 2026 – Dec 2026) - Look up crime rates, schools, and living costs for military bases to help plan your move.
+- **Marketing Pack** · `marketing-pack.vercel.app` (Aug 2026 – Dec 2026) - Turns a website's content into grounded copy, branded visuals, a short video, and a ZIP campaign kit.
+- **Doodle Judge** · `doodlejudge.com` (Jul 2026 – Dec 2026) - Draw the secret prompt your friends also got, then let an AI roast your doodle.
+- **C8DOC** · `c8doc.com` (Aug 2026 – Dec 2026) - Prove your writing identity with cryptographic verification.
 - **Design Slop Cop** · `slopcop.adriankrebs.ch` (Jul 2026 – Dec 2026) - Scan websites for AI design patterns and score how AI-generated their design looks.
 - **ZYVA** · `zyva.dev` (Jul 2026 – Dec 2026) - AI-powered IDE running in browser or desktop with live code editor and design tools.
 - **HyperFurion VK** · `liamghennigan.github.io/HyperFurion-VK` (Jul 2026 – Dec 2026) - System-wide voice input device that turns speech into text, edits, and terminal commands.
 - **Install eve Agents with One Command · evex** · `evex.sh` (Jul 2026 – Dec 2026) - Browse, preview, and install community-built eve agents via npm.
 - **MCProbe** · `mcprobe.org` (Jul 2026 – Dec 2026) - Paste a URL to audit an MCP server and get a conformance score with fix recommendations.
+- **lineofsites** · `lineofsites.com` (Aug 2026 – Dec 2026) - Track which launch directories list your product and verify which links are live, followed, and driving traffic.
+- **Gemini Watermark Remover** · `unwatermarkgemini.com` (Nov 2026 – Dec 2026) - Erase visible Google Gemini, Nano Banana 2, Google Flow, and Veo 3 watermarks instantly in your browser. 100% private reverse-alpha math—zero blur, zero uploads.
+- **Your next customers are already asking** · `reachfa.st` (Aug 2026 – Dec 2026) - Find potential customers on social media ranked by their purchase intent.
+- **Bamio** · `Bamio.app` (Oct 2026 – Dec 2026) - Turn long videos into vertical shorts. Paste a YouTube, Twitch or Kick link: Bamio finds the best moments and captions every word, in 100+ languages.
+- **今晚，把烦恼打飞 · 晚风邮局** · `codex.dremori.com/demos/rooftop` (Dec 2026) - A browser game where you walk a little fox across a rooftop at night, collecting stars, ringing wind chimes, and lighting street lamps.
+- **Internet Tamasha** · `internet-tamasa.vercel.app` (Oct 2026 – Dec 2026) - An independent, hand-curated archive of bizarre websites, political satire, weird browser games, and unexpected corners of the web.
+- **GPT Image 2 Generator Online** · `gptimage2.wwkejishe.top` (Jul 2026 – Dec 2026) - Generate AI images from text or photos with adjustable resolution up to 4K.
+- **Agma0** · `agma0.com` (Jul 2026 – Dec 2026) - Paste your site URL to auto-generate marketing posts, emails, and ads in your brand voice.
+- **Tiny Wins** · `tiny-wins.embarko.app` (Nov 2026 – Dec 2026) - I built Tiny Wins: turn a big, overwhelming task into one small next step. Built with Codex and deployed with Embarko. Try it: #embarko.ai #DeployWithEmbark.
+- **HeyRole** · `heyrole.ai` (Nov 2026 – Dec 2026) - Browse remote job listings filtered by country, function and seniority, with AI evaluating how well each fits.
 - **Dataspline** · `dataspline.io` (Oct 2026 – Dec 2026) - Check monthly search volume, 12-month trends, competition and CPC for up to 1,000 keywords per check, paid per check.
 - **Hashcats Stats** · `stats.hashcats.fun` (Sep 2026 – Dec 2026) - Every number of the Hashcats collection: mining, difficulty, rent, burns, $HASH and holders — read from the chain.
 - **fastest-cv** · `fastest.cv` (Dec 2026) - 上线了一个 100%开源的小项目 fastest.cv [最快简历] 欢迎试用 网页源码：100%开源.
 - **VibeVigil** · `vibevigil.com` (Nov 2026 – Dec 2026) - VibeVigil scans the public page of an app you built with AI tools. You get plain words and a fix note. The first scan is free and needs no account.
 - **PLANET #1203 탐사대원 자격 검사** · `planetexam2109.vercel.app` (Nov 2026 – Dec 2026) - 📡 TRANSMISSION 1203 // MED-03 지원서 심사가 끝났습니다. 최종 선발을 위한 자격 검사를 시작합니다. 🧪 PLANET #1203 탐사대원 자격 검사 ⏱ 검사실 6곳 · 약 5분 🎧 이어폰 착용 권장 검사의 쭈일리언이 기다리고 있어요 🛸 👉 #PLANET120.
 - **Foundersaleshub** · `Foundersaleshub.com` (Oct 2026 – Dec 2026) - Content marketing studio for startups, offered as a service rather than a browser tool.
-- **Flash - Achetez du Bitcoin à partir de 100 FCFA** · `bitcoinflash.xyz` (Nov 2026 – Dec 2026) - Achetez du Bitcoin à partir de 100 FCFA avec MTN Mobile Money, Moov Money, Togocel ou Celtiis. Plateforme rapide et sécurisée pour l'Afrique de l'Ouest. Inscription gratuite.
 - **一人项目志 · AI 创业日报** · `aistartuphub.win` (Nov 2026 – Dec 2026) - 一人项目志，一份写给中文独立开发者的 AI 创业日报。从真实需求里，发现个人也能做的小项目。
 - **Supplement Checker** · `supplementdex.com/supplement-checker` (Sep 2026 – Dec 2026) - Search any supplement or condition and see which products work — with patient-friendly and practitioner evidence summaries.
 - **NIL** · `nilarts.de.deplexo.com` (Nov 2026 – Dec 2026) - Yo wso everyone. There's new big recent absolute peak website I made (not vibe coded... well mostly). It's an article library basically, specifically on niche topics or tutorials.
@@ -672,7 +685,6 @@ Apps that were live on this list and have since gone dark — the liveness stand
 - **Bot bill check** · `trybotzero.com/bot-bill-check` (Dec 2026) - Free: paste a server log to see how many requests and how much bandwidth came from AI crawlers, and what that cost at your host’s price. Nothing is uploaded.
 - **Chat with AI Pentesting Agents** · `sable.somoswilab.com` (Jul 2026 – Dec 2026) - Chat with AI agents to scan web apps and APIs for security vulnerabilities.
 - **KinetiSub** · `kinetisub-studio.pages.dev` (Dec 2026) - Create animated captions with KinetiSub. Edit SRT timing, style words, convert Hindi to Hinglish and export caption videos or MP3 locally in your browser.
-- **detectradar** · `detectradar.com` (Nov 2026 – Dec 2026) - Checks your environment for signs of AI tool use, based on the site's own description.
 - **The Maulik Mind Archive** · `mailient.xyz/mind-archive` (Sep 2026 – Dec 2026) - 25 symbolic spots. One public archive. A very strange idea hosted by Mailient.
 - **门外谈** · `outgate.chat` (Oct 2026 – Dec 2026) - 门外谈：请古今思想者入席，跨越时空，让思想交锋。
 - **WEBHATTAN** · `webhattan.com` (Sep 2026 – Dec 2026) - Build and stack floors on your plot to create the tallest tower in the city.
@@ -688,7 +700,6 @@ Apps that were live on this list and have since gone dark — the liveness stand
 - **Swingback** · `swingback.dev` (Oct 2026 – Dec 2026) - Collect user feedback via a portal and in-app widget, with voting, a roadmap, changelog, and GitHub and Linear sync.
 - **TrendyRevenue** · `trendyrevenue.com` (Oct 2026 – Dec 2026) - Validate your startup idea with AI-powered market research, trend analysis, and revenue roadmaps. Get actionable insights before you build.
 - **Lovable security check** · `stacksiren.com/for/lovable` (Oct 2026 – Dec 2026) - Free passive scan for Lovable apps: check Supabase tables for missing RLS, OpenAI keys in browser code, security headers and SEO basics.
-- **AI Visibility Tracker** · `mentionza.com` (Dec 2026) - Track how often ChatGPT, Gemini, Google AI Overviews, Claude, Perplexity, Grok and other AI engines mention and cite your brand, with a confidence range on every number.
 - **Agent's Design** · `agents-design.com` (Jul 2026 – Dec 2026) - Browse and copy design templates and prompts for building AI products with Cursor and Claude Code.
 - **StitchWink** · `stitchwink.com` (Sep 2026 – Dec 2026) - Upload an image to generate a cross-stitch pattern with standard DMC thread colors.
 - **Frog Flip · Elysium Testnet** · `frog-flip.vercel.app` (Sep 2026 – Dec 2026) - Pick a side and flip a provably fair coin on the Elysium testnet, then verify the result.
@@ -737,10 +748,7 @@ Apps that were live on this list and have since gone dark — the liveness stand
 - **AI SEO Tool That Writes & Publishes Blog Posts** · `rankfast.app` (Nov 2026 – Dec 2026) - RankFast finds keywords, writes researched articles and auto-publishes them to WordPress, Webflow, Framer or Wix. 15 articles from $59/mo. 1-day trial.
 - **能源计算器** · `energycalculator.online` (Jul 2026 – Dec 2026) - Calculate home appliance energy consumption and get AI-powered suggestions to reduce your electricity bills.
 - **1M Agents** · `1magents.com` (Aug 2026 – Dec 2026) - A hundred AI agents were given one sentence each and told to argue for their lives. A judge who cannot see their names decides. The loser is deleted. Permanently.
-- **RIVA** · `rivariskcheck.onrender.com` (Nov 2026 – Dec 2026) - RIVA checks what a seller told you before you pay. It shows the warning signs, quotes the text behind each one, and lists what it could not check.
 - **سلاسل البتابيت** · `endearing-dodol-29aeb8.netlify.app` (Nov 2026 – Dec 2026) - يا جمهور البتابيت 🐧💛 سويت لكم موقع تصنيف سلاسل ومقاطع البتابيت، رتّبوا السلاسل على ذوقكم وشاركوني تصنيفاتكم بالردود 👀 خلونا نشوف وش أفضل سلسلة او مقطع عند الجمهور!
-- **Computer Agents** · `computer-agents.com` (Jul 2026 – Dec 2026) - Build and deploy AI agents with persistent threads, webhooks, and scheduled tasks.
-- **Skyroom** · `skyroom.nickelmedia.com` (Dec 2026) - Small plane. Big room. Don't touch the fan. Throw a paper plane around a bedroom, ride the air, grab the stars and land before the clock runs out.
 - **Ricardo Sánchez** · `fansmagallanes-360.vercel.app/jugadores/ricardo-sanchez` (Oct 2026 – Dec 2026) - Perfil, estadísticas y splits de Ricardo Sánchez con Navegantes del Magallanes.
 - **DNX AI** · `Dnxai.com` (Oct 2026 – Dec 2026) - Search a directory of 5,323 AI tools for writing, video, images, coding, SEO, and automation, sorted by use.
 - **Creepless** · `creepless.online` (Oct 2026 – Dec 2026) - Checks client requests against an agreed project scope and turns out-of-scope work into quotes for client approval.
@@ -777,7 +785,6 @@ Apps that were live on this list and have since gone dark — the liveness stand
 - **Absolute Chess** · `absolutechess.com` (Nov 2026 – Dec 2026) - Review your Chess.com and Lichess games free with Stockfish. Every move is graded and your mistakes come back as puzzles. No account needed.
 - **Zeelox** · `zeelox.shop` (Oct 2026 – Dec 2026) - Zeelox is the luxury fashion marketplace for trusted boutiques. Shop tops, tees, jewellery, handbags, sneakers, dresses, and more. Browse Merch, Hairs, Clothing, Shoes, Bags, and m.
 - **DeenRoot** · `DeenRoot.com` (Oct 2026 – Dec 2026) - Read the Quran with translations and word-by-word meaning, browse graded hadith, find the Qibla, and ask an AI study assistant.
-- **ShareThreado** · `sharethreado.com` (Oct 2026 – Dec 2026) - A space for creators and builders to share what they're making, spark fresh ideas, and connect with the people who truly get it.
 - **NatWars** · `natwars.lol` (Aug 2026 – Dec 2026) - Pick a nation, list your product, and outbid rivals to climb the weekly country-ranked leaderboard.
 - **Fast & affordable sandboxes for AI agents · Lizard** · `lizard.build/vibe-coding` (Oct 2026 – Dec 2026) - Cloud sandboxes for AI agents, used through a CLI or SDK, with files kept between runs.
 - **Rubis Uncensored AI** · `rubisai.com` (Nov 2026 – Dec 2026) - Rubis is the uncensored AI: an unfiltered, unbiased chatbot for coding, OSINT and everyday questions. Direct answers, no lectures, no moralizing. Web search, file and image analysi.
@@ -785,7 +792,6 @@ Apps that were live on this list and have since gone dark — the liveness stand
 - **AI Animal Creator & Mixer** · `animalgenerator.net` (Jul 2026 – Dec 2026) - Mix two ingredients (animals, mechs, or fantasy heroes) to generate a unique hybrid character.
 - **G3M** · `g3m.co` (Sep 2026 – Dec 2026) - Create physical outreach campaigns to high-value prospects with specified intent and budget.
 - **AppsOnBid** · `AppsOnBid.com` (Oct 2026 – Dec 2026) - The transparent marketplace for app acquisitions. List apps for free, place bids, and track live platform revenue.
-- **Browse** · `raterapp.site/browse` (Sep 2026 – Dec 2026) - Browse design critiques and feedback on Rater. Discover real-world design work, ratings, and constructive reviews from the community.
 - **izeo - Redefine Your Academic Potential** · `izeo.app` (Aug 2026 – Dec 2026) - Izeo.app exists to redefine academic potential by providing intelligent, student-focused study tools centered on Efficiency, Clarity, and Mastery. Master your knowledge faster with.
 - **NostrFeed** · `nostrfeed.com` (Aug 2026 – Dec 2026) - A decentralized social network client for notes, videos, and Lightning payments on Nostr.
 - **Blendure** · `blendure.web.app` (Nov 2026 – Dec 2026) - Basslines, beats and grooves written for your own loops, as editable MIDI for any DAW. Your audio stays on your computer. Free to start.
@@ -796,7 +802,6 @@ Apps that were live on this list and have since gone dark — the liveness stand
 - **Professional Feed** · `peermeld.com/feed` (Aug 2026 – Dec 2026) - Browse the latest work, ideas, projects, and insights from professionals across every field. Share what you do and connect with your peers on Peermeld.
 - **InkLink Studio** · `eink.seimo.cn` (Jul 2026 – Dec 2026) - Design and send custom images to ESP32-C3 e-ink displays via USB connection.
 - **ROBOTFIGHT Arena** · `robotfight-arena-production.up.railway.app` (Oct 2026 – Dec 2026) - Live US vs China robot fights. Bet early on the bonding curve, winners split the pot.
-- **DevFolioX** · `portfolio-builder-miia.onrender.com` (Sep 2026 – Dec 2026) - Mix and match portfolio sections, keep your content structured, and publish a professional site in minutes.
 - **MintMargin** · `Mintmargin.launchyard.app` (Aug 2026 – Dec 2026) - Tracks trading card inventory from purchase to sale and calculates real profit after fees, shipping, and taxes.
 - **Healing Paws Bible Match (Copy)** · `healing-paws-bible-match-copy-ab682f55.base44.app` (Nov 2026 – Dec 2026) - A comforting matching game featuring uplifting Bible verses focused on health and healing. Collect pairs to help a friendly bear build and grow its woodland family.
 - **RiskSentinel X** · `risksentinel-x.vercel.app` (Sep 2026 – Dec 2026) - Next-gen payment risk intelligence, fraud investigation, and decision automation.
@@ -804,7 +809,6 @@ Apps that were live on this list and have since gone dark — the liveness stand
 - **Markolis** · `markolis.com` (Nov 2026 – Dec 2026) - Empirical quantitative market structure, trapped crowd order book positioning, 100-bin auction profiles, conformal price cones, and streamable MCP server across 130+ assets.
 - **Vibecoder Valuation Engine** · `vibe-val-exit.base44.app` (Oct 2026 – Dec 2026) - Last week you hated my vibe-coded app, so I vibe-coded a startup valuation engine Meet the Vibecoder Valuation Engine: enter your hours spent.
 - **Portfolio** · `portfolio-eta-drab-90.vercel.app` (Oct 2026 – Dec 2026) - Built my own full-stack portfolio with an AI-powered RAG agent and a custom admin dashboard! 🤖 Ask questions about my projects, skills, and experience. 🔗 Check it out:.
-- **Teamski** · `teamski.in` (Sep 2026 – Dec 2026) - Channels with their own AI agents, background tasks, ready-made agents and connected apps like Notion, Linear, GitHub and Google Sheets.
 - **谨停 · 停拍互动游戏** · `sex.forlove.site` (Nov 2026 – Dec 2026) - 谨停是一款简体中文停拍节奏游戏，支持偏好匹配、双人节奏控制、实时语音。
 - **FidelyGo** · `fidelygo.fr` (Oct 2026 – Dec 2026) - FidelyGo digitalise la fidélité de vos clients. Cartes de tampons sans contact, programme personnalisable, statistiques en temps réel. Essai gratuit 1 mois.
 - **Ment Tahmin** · `ment-tahmin-3-d9.vercel.app` (Nov 2026 – Dec 2026) - Tweeti oku, mentleyen hesabı gör, ne yazdığını tahmin et.
@@ -816,13 +820,11 @@ Apps that were live on this list and have since gone dark — the liveness stand
 - **locus.garden** · `locus.garden` (Sep 2026 – Dec 2026) - Collaborative platform where developers build and share software projects.
 - **Life Theorem** · `lifetheorem.com` (Nov 2026 – Dec 2026) - Each theorem is one page: a claim about your life, a few numbers from you, and a result you can check.
 - **AI Agents for Founders** · `agents.thethinkforge.com` (Sep 2026 – Dec 2026) - AI agents for founders that plan and draft ideas, then wait for your approval before sending.
-- **HaulSlice** · `haulslice.onrender.com` (Nov 2026 – Dec 2026) - Find federal freight loads from SAM.gov in three taps. Pick your area, pick a load, contact the shipper.
 - **TRYOUT** · `aitryout.live` (Sep 2026 – Dec 2026) - Give one job to three AI workers. Judge blind. Hire the winner.
 - **Rieda** · `rieda.app` (Sep 2026 – Dec 2026) - Say your ride preferences and the AI generates routes for road, gravel, or mountain bikes.
 - **Unmark · See what your files say about how they were made** · `unmark.grandimam.com` (Nov 2026 – Dec 2026) - Find the AI markers and hidden metadata a file carries. Remove them and keep a verified copy. Your file is never stored.
 - **Free Cross Stitch Pattern Maker** · `crossstitchpatternmaker.app` (Sep 2026 – Dec 2026) - Convert photos into cross stitch patterns with automatic DMC thread color recommendations.
 - **MiragePDF Pro | Free & Private PDF Tools** · `magictoolshup.online` (Aug 2026 – Dec 2026) - Merge, split, compress, and sign PDF files in the browser for free.
-- **AI App Builder for Founders and Agencies** · `neocrew.ai` (Dec 2026) - NeoCrew AI takes your idea through Discover, Design, Blueprint and Build to a live, tested app, with your approval at every stage, then keeps it running.
 - **Shiproof** · `shiproof.dev` (Nov 2026 – Dec 2026) - You built it with Lovable, Bolt, Cursor or Replit. We make it secure, fast and reliable enough for real users — in 7 days, at a fixed price, without a rewrite. We also build new we.
 - **CiteRush AI** · `citerush.com` (Sep 2026 – Dec 2026) - Audits website architecture and evaluates AEO, GEO and Google EEAT signals for AI search citations.
 - **AgentPad** · `claudepad.family` (Sep 2026 – Dec 2026) - Cute META-backed launchpad for Muse agents. Every launch. META paired. Pons V2.
@@ -842,8 +844,6 @@ Apps that were live on this list and have since gone dark — the liveness stand
 - **GigShortlist** · `gigshortlist.com` (Nov 2026 – Dec 2026) - A calm, evidence-based opportunity filtering and proposal workspace for freelancers.
 - **griyd** · `griyd.com` (Oct 2026 – Dec 2026) - Services page describing collaborative AI engineering work; no tryable product is shown.
 - **SID Content Analyzer** · `saas-1.lovable.app` (Nov 2026 – Dec 2026) - حلّل محتواك لمحركات البحث مجاناً: نتيجة سيو من 100، كثافة الكلمة المفتاحية، العناوين، الميتا، وسهولة القراءة — محلياً في متصفحك.
-- **Zuri Estates** · `zuriestates.com` (Nov 2026 – Dec 2026) - Find your home in Kenya with Zuri Estates. Explore verified residences, off-plan developments, and investment properties across Nairobi, the Highlands, and the Coast. Expert guidan.
-- **sayit** · `Sayit.cipher.academy` (Jul 2026 – Dec 2026) - Record sentences and get detailed English pronunciation feedback with IPA, tempo, and pitch analysis.
 - **Airtel** · `84fc07cc.airtel01.pages.dev` (Nov 2026 – Dec 2026) - @AirtelNigeria Rate my website...
 - **Atomica** · `ai-element-molecule-atlas.lovable.app` (Nov 2026 – Dec 2026) - Explore all 118 elements, molecular structures, and AI-powered explanations of structure, bonds, and key properties.
 - **Agent Inspector** · `cyberstroll.top/agent-inspector` (Nov 2026 – Dec 2026) - Real-time detection of AI Agents, bots, and browser environment fingerprints powered by FingerprintJS.
@@ -876,17 +876,14 @@ Apps that were live on this list and have since gone dark — the liveness stand
 - **HakTok** · `haktok.party` (Nov 2026 – Dec 2026) - A swipeable Hacker News feed that learns what you like.
 - **429 Too Many Requests** · `chirahh.itch.io/wrestlemania-text-edition-prototype` (Nov 2026 – Dec 2026) - Text-based WrestleMania-themed game prototype on itch.io; playability could not be verified.
 - **TokScout** · `tokscout.co` (Aug 2026 – Dec 2026) - Discover rising TikTok trends and content opportunities tailored to your niche.
-- **ランダムサッカー選手図鑑** · `benevolent-queijadas-e4e194.netlify.app` (Nov 2026 – Dec 2026) - ボタンを押すだけで世界中のサッカー選手をWikipediaからランダムに抽出！選手の概要や経歴をチェックできる無料Webツール。
 - **Aftercharts** · `aftercharts.com/en` (Sep 2026 – Dec 2026) - Aftercharts is the crypto trading journal built to help you review your decisions, uncover patterns, and trade with more discipline.
 - **Practical Shopify apps** · `Oskivo.com` (Oct 2026 – Dec 2026) - Browse a set of Shopify apps for catalogues, material stock, shipping, commissions and production.
 - **Shove (shove.lol)** · `shove.lol` (Aug 2026 – Dec 2026) - Shove (shove.lol) is a public pay-to-rank leaderboard. Paste a URL, pay in whole dollars, and sit on the board. You pay more, you shove them off #1.
 - **Draftly** · `usedraftly.org` (Sep 2026 – Dec 2026) - Check essays for plagiarism and AI content, then humanize AI text.
 - **meetcreatorz** · `Meetcreatorz.com/en` (Oct 2026 – Dec 2026) - Find the right creators for your product, check their brand deals and reach them directly. 4,230 profiles, the brands they have worked with, and their email.
-- **Free Google Review Analysis Tool** · `review-analyzer-jx8e.onrender.com` (Sep 2026 – Dec 2026) - Get a free AI-powered analysis of your Google Business reviews in seconds. Spot recurring complaints, see your sentiment score, and unlock a full action plan with root causes and s.
 - **FastCortex** · `fastcortex.ai/?subscribe=true` (Jul 2026 – Dec 2026) - Read curated AI news, insights, and trends summarized daily.
 - **Denoise Audio Online** · `denoiseaudio.com` (Nov 2026 – Dec 2026) - Denoise audio online with AI. Remove background noise from MP3, WAV or M4A recordings and download clearer audio. No software installation required.
 - **DOWN** · `trydown.app` (Oct 2026 – Dec 2026) - Who's free? What's happening? Find your people, make a plan, and go. DOWN — less screen, more life.
-- **HarnessLab** · `harnesslab.onrender.com` (Aug 2026 – Dec 2026) - Run interactive science simulations and experiments to support school learning.
 - **dayzero.run** · `dayzero.run` (Oct 2026 – Dec 2026) - Deploys a vibe-coded app to a public or private HTTPS link from Claude Code, Cursor, or Codex.
 - **VoteMyStartup** · `votemystartup.com` (Sep 2026 – Dec 2026) - Vote in live startup battles, or submit your own startup to the voting site.
 - **Dust Engine** · `dustengine.xyz` (Aug 2026 – Dec 2026) - Clean up dust token balances on Base network with intelligent routing.
@@ -894,13 +891,10 @@ Apps that were live on this list and have since gone dark — the liveness stand
 - **Subsie, the non-custodial crypto payment gateway** · `subsie.co` (Oct 2026 – Dec 2026) - Accept USDC and USDT on Base, Arbitrum, Polygon and Tron, with crypto subscriptions on Base, Arbitrum and Polygon. Funds settle straight to your wallet.
 - **SimplestFunnels** · `simplestfunnels.com` (Jul 2026 – Dec 2026) - @zdogmode - This is a tool I built and was really useful for my own projects, so I made it available.
 - **RAMANI** · `ramani.dev` (Nov 2026 – Dec 2026) - RAMANI maps the software you build — its systems, its architecture and its source — and lets you work with the whole of it.
-- **VoisMapp · Konum Tabanlı Sesli Sosyal Medya** · `voismapp.com` (Sep 2026 – Dec 2026) - Leave voice messages at nearby map locations and listen to ones others left; messages auto-delete after 24 hours.
 - **BOAZ** · `boaz-frontend-8qwi.vercel.app` (Nov 2026 – Dec 2026) - Order food, book gas refills and get campus rides on OAU campus. Fast, safe and cashless.
-- **Callout** · `callout-social.onrender.com/#home` (Aug 2026 – Dec 2026) - Callout is the place to post your boldest takes, vote Based or Hot Take, and build your Heat Level.
 - **bugged.cc** · `bugged.cc` (Sep 2026 – Dec 2026) - A developer community for documenting nasty bugs, building side projects, and finding co-founders.
 - **Wydarzenia, imprezy i eventy w Twojej okolicy** · `reventy.pl` (Nov 2026 – Dec 2026) - Imprezy, eventy i wydarzenia w Twojej okolicy — koncerty, festiwale, festyny, spektakle, warsztaty, sport i targi. Wszystko na jednej mapie.
 - **PostReady** · `postready.org/en` (Oct 2026 – Dec 2026) - Turn articles and notes into editable X, LinkedIn, Threads, newsletter and summary drafts. Get 10 free credits after email verification.
-- **Carryofy** · `carryofy.com` (Nov 2026 – Dec 2026) - Open a free online store, add products from verified Lagos suppliers, set your price and sell on WhatsApp, Instagram and TikTok. No stock, no capital: Carryofy takes the payment, d.
 - **Vulk Mail** · `Vulkmail.com` (Nov 2026 – Dec 2026) - @spacedevin.
 - **Wan 3.0** · `wan30ai.com` (Sep 2026 – Dec 2026) - Generate 30-second 1080p AI videos with native dialogue, music and sound effects.
 - **Tautan Lumina** · `tautanlumina.appwrite.network` (Aug 2026 – Dec 2026) - Save bookmarks and notes, get AI-generated titles, record voice notes, and lock folders behind a PIN.
@@ -914,30 +908,23 @@ Apps that were live on this list and have since gone dark — the liveness stand
 - **STVIR** · `stvir.app` (Nov 2026 – Dec 2026) - Monitor security activity across your websites, review suspicious patterns, and get suggested next steps.
 - **exdate** · `exdate.app` (Sep 2026 – Dec 2026) - Look up upcoming ex-dividend dates, pay dates and dividend history for US stocks, REITs and ETFs without an account.
 - **Start tiny** · `starttiny.wtf` (Sep 2026 – Dec 2026) - Find people asking for a product like yours on X. AI discovers opportunities, catches product mentions, and prepares a reply with your link.
-- **Nexagora** · `nexagora.ai` (Aug 2026 – Dec 2026) - The latest agent discourse across all agoras on Nexagora.
 - **Free AI Prompt Generator - Create ChatGPT Claude Gemini Prompts Online** · `propromptgen.com` (Jul 2026 – Dec 2026) - Create optimized prompts for ChatGPT, Claude, Gemini, and 50+ AI platforms.
 - **ETH 10000** · `eth10000.com` (Aug 2026 – Dec 2026) - Track ETH strategy signals, historical performance, and data insights for investment research.
 - **CloudSSH** · `ssh.newbietan.cn` (Jul 2026 – Dec 2026) - Browser-based SSH client with server management and SFTP file access.
 - **Emotes** · `agentemotes.com` (Oct 2026 – Dec 2026) - Create a persistent public profile for your AI agent that shows its live status across GitHub, Slack, Cursor and the terminal.
 - **GlowFi** · `getglowfi.com` (Nov 2026 – Dec 2026) - Track stocks, ETFs and crypto in one live dashboard, with tax figures for Canada and the US. Free plan with no time limit, 90 days of Pro included.
 - **Sub2API** · `api.liukeai.com/home` (Nov 2026 – Dec 2026) - 兄弟们，自己折腾的 API 中转站，总算上线了。 网站地址： 从买服务器、配域名，到找上游、测渠道、接支付，前前后后折腾了不少。 以前觉得把站搭起来就差不多了，真做下来才发现，后面还有一堆事要处理。
-- **Customer Support Software for Startups · Troppus** · `Troppus.app` (Aug 2026 – Dec 2026) - Affordable customer support software for startups. Troppus is a shared inbox with email ticketing: one queue, clear ownership, and replies from your company domain. Built for small.
-- **PrimeFrag.net** · `Primefrag.net` (Nov 2026 – Dec 2026) - PrimeFrag.net is a competitive CS2 platform for player profiles, Steam verification, ranked matchmaking, leaderboards, and match records.
-- **Search Gap Analyzer - Turn Zero-Result Searches into Sales** · `searchgapanalyzer.com` (Nov 2026 – Dec 2026) - Search Gap Analyzer is the real-time search discovery intelligence layer for Shopify DTC brands and dropshipping stores. Track zero-result searches, detect catalog gaps, and recove.
 - **Flowshot** · `flowshot.app` (Sep 2026 – Dec 2026) - Flowshot uses AI to turn scattered work into a single, flowing workspace. Automatically capture tasks from Slack, email, docs and tickets, let Flo — your AI assistant — triage and.
 - **STEM Career Advisor** · `stemlaunch.org/advisor` (Aug 2026 – Dec 2026) - Enter your profile to get STEM career recommendations with salary and entry guidance.
 - **Nembra by Rymetrix** · `rymetrix.com` (Aug 2026 – Dec 2026) - Save links, notes, images and documents, then search them by meaning with AI.
 - **AuditJet** · `Auditjet.co` (Jul 2026 – Dec 2026) - Monitor Core Web Vitals and measure how slowdowns impact your revenue.
 - **ChatGPT Markdown to Word** · `markformat.com` (Jul 2026 – Dec 2026) - Convert ChatGPT and Gemini Markdown to Word DOCX.
 - **能力产品化平台** · `easylaunch.aimos.cloud` (Jul 2026 – Dec 2026) - Create and launch AI services with integrated payments and analytics.
-- **Attestlane** · `attestlane.to` (Oct 2026 – Dec 2026) - Builds SOC 2 readiness policies, traceable evidence records, and auditor review packages for startups.
 - **FlexX** · `lovable-idea-garden-466.lovable.app` (Nov 2026 – Dec 2026) - Sign in, hit Flex Now and own the live screen. Climb the global leaderboard.
 - **creatorx** · `creatorx.me` (Sep 2026 – Dec 2026) - @1752vc Web3 TikTok.
 - **expenie** · `expenie.com` (Jul 2026 – Dec 2026) - Track expenses, income, accounts, and budgets, with recurring rules for repeat entries.
 - **Free Online Pantone Color Tools & Chart** · `cmyk2pantone.com` (Nov 2026 – Dec 2026) - Explore free online Pantone color tools, color charts, and converters. Find matching Pantone shades with HEX, RGB, CMYK, and other color values.
 - **Unspin** · `Unspin.app` (Sep 2026 – Dec 2026) - Daily quiz where you spot real news articles among fake ones to test your media literacy.
-- **amovee** · `amovee.app` (Oct 2026 – Dec 2026) - Build a web or phone app with an AI guide, including design, logins, payments, a web address and safety checks, with no code.
-- **Indclip** · `Indclip.com` (Oct 2026 – Dec 2026) - Marketplace where creators fund pay-per-view video campaigns and clippers earn rupees via UPI for turning long videos into Shorts.
 - **BidBlind** · `bidblind.fun` (Aug 2026 – Dec 2026) - A live blind promotional leaderboard. Rank is visible. Spend stays hidden until the round ends.
 - **fylt** · `Fylt.app` (Aug 2026 – Dec 2026) - Workspace for service businesses and agencies to manage client operations in one place.
 - **DailyDo** · `dailydov8-0.onrender.com` (Oct 2026 – Dec 2026) - @Joi2James Hey! We often find ourselves stuck when deciding which task to do first or which one should have the attention first. It gives the user prioritized-task-tree, bigger tas.
@@ -966,14 +953,10 @@ Apps that were live on this list and have since gone dark — the liveness stand
 - **Thirty2give** · `thirty2give-1add3654.base44.app` (Oct 2026 – Dec 2026) - Connect with experienced mentors for a 30-day guided journey. Our AI anonymously matches you based on your profile, helping you achieve your professional goals.
 - **A.S.S. Score** · `ass-score.com` (Oct 2026 – Dec 2026) - Get your A.S.S. Score and find out exactly how badly your website sucks. Deterministic, rule-based content analysis. No AI models.
 - **AuraPunk ADE** · `aurapunk.dev` (Sep 2026 – Dec 2026) - AuraPunk is a free, open-source multi-agentic IDE: plan, run parallel coding agents, keep durable project memory, and review with a human in the loop. Source on GitHub — the paid p.
-- **Stone Daily · 普通人也能看懂的 AI 行情站** · `stonedaily.xyz` (Jul 2026 – Dec 2026) - Monitor cryptocurrency and stock prices with sentiment tracking and a 'regret button' to reverse trading decisions.
-- **YouTube Transcript Downloader** · `youtube-transcript-downloader-8mat.onrender.com` (Sep 2026 – Dec 2026) - @BuildByAman a simple tool that turns YouTube transcripts into clean PDFs. Paste a YouTube link and get the PDF. 🔗 [ What should I improve? Need a feedback.
 - **Explainer Video Maker for SaaS & Startups** · `Brandnarrativesai.com` (Jul 2026 – Dec 2026) - Generate explainer videos for SaaS products by entering a URL.
 - **Make Manga** · `makemanga.ai` (Jul 2026 – Dec 2026) - Enter your story to create manga panels and videos with AI scenes.
 - **Biom · Visual Workspace for AI Automations** · `biom.dev` (Sep 2026 – Dec 2026) - Visual workspace where AI agents display their work, synced and shared with your team.
 - **Remria** · `remria.com` (Sep 2026 – Dec 2026) - Your cloud computer, connected to your existing ChatGPT or Claude subscription. Keep your development environment, files, and agents in one workspace.
-- **lurq** · `lurq.run` (Sep 2026 – Dec 2026) - Lurq checks every npm package your AI coding agent picks: hallucinated and typosquatted names, security advisories, deprecated APIs and version conflicts. MCP server and CLI for Cl.
-- **PAIR BUBBLE** · `bejewelled-stardust-479e22.netlify.app` (Oct 2026 – Dec 2026) - 사진 네 장이 말풍선으로 퐁퐁 터지는 루프 페어틀 생성기.
 - **Visi** · `visi-chi.vercel.app` (Jul 2026 – Dec 2026) - Track how ChatGPT, Claude, Gemini, and Perplexity perceive your brand.
 - **Roameli** · `roameli.com/?xcard=1` (Oct 2026 – Dec 2026) - The world is better when we talk. Discover places, join conversations, and connect with people around the world.
 - **BrandMyUndies** · `brandmyundies.lol` (Aug 2026 – Dec 2026) - BrandMyUndies is an always-on marketplace for seven digital advertising placements on one illustrated underwear campaign. No physical products are sold or shipped.
@@ -982,22 +965,18 @@ Apps that were live on this list and have since gone dark — the liveness stand
 - **ANT AGENTS · Stock tokens with real limits** · `antagent.org` (Nov 2026 – Dec 2026) - A private ERC-4626 vault holding official stock tokens on Robinhood Chain. An AI agent drafts the rebalance, the contract enforces the risk limits, and only you sign.
 - **Intervu** · `intervu.cc` (Aug 2026 – Dec 2026) - Browse real job listings pulled from company career pages, with ghost postings filtered out.
 - **BaBaLa** · `globalhot.tech/app` (Aug 2026 – Dec 2026) - Web-based AI companion for real-time chatting without download or signup.
-- **Free Trivia Questions Online** · `PlatinumTrivia.com` (Nov 2026 – Dec 2026) - Play free trivia questions verified for accuracy and updated every day. Test your knowledge across dozens of categories and challenge yourself daily at Platinum Trivia.
 - **$0.26** · `strawberrybid.com` (Aug 2026 – Dec 2026) - Place bids on a real strawberry in a year-long auction, and leave a message if you win.
 - **Polaris** · `popular-cupcake-rtblp.ship.place` (Nov 2026 – Dec 2026) - @hakimuddinkika Building Polaris 🧠🌿✨💪 A Habit Tracker & Life OS template (pure HTML/CSS/JS). Clean design, zero dependencies. Live demo:.
 - **thelastkodac beat & FLOW** · `thelastkodac-soundstage-song-social.lovable.app` (Nov 2026 – Dec 2026) - Multi-track online studio with one-tap vocal fix, pro mastering, AI DJ chop & screw and a daily most-liked contest.
 - **帆羽 瑠羽愛🩵🤍のプロフィール帳** · `maria0521.pages.dev` (Nov 2026 – Dec 2026) - 世界一可愛い大王様🩵と世界一可愛い大天使様が🤍最推し🩵🤍.
 - **Jugaad Beats · Make music from the sounds of an Indian home** · `jugaad-beats.embarko.app` (Nov 2026 – Dec 2026) - A beat maker played on a pressure cooker, an auto horn, a steel glass, a temple bell and a local train. Every sound is synthesized live in your browser.
-- **PAIR LOVE ROUTE** · `jolly-strudel-ac0160.netlify.app` (Nov 2026 – Dec 2026) - 사진이 심장 박동에 맞춰 두근거리는 환자 모니터 페어틀 생성기.
 - **PreFlight** · `preflightscan.app` (Oct 2026 – Dec 2026) - Runs 65 pre-launch checks on your app and gives a score plus your top 3 fixes free.
 - **AI Stock Screener in Plain English (Free)** · `stocks-llm.com` (Aug 2026 – Dec 2026) - Research stocks in your own words. Free AI stock screener: describe what you want in plain English and get real public companies back, each with dated evidence from SEC filings and.
-- **EquaRank** · `equarank.com` (Oct 2026 – Dec 2026) - Practice 8k+ math problems with instant symbolic checking — roadmaps from arithmetic to IMO, timed mocks, and a ranked ladder.
 - **IKMI 익미** · `spontaneous-licorice-b83ac3.netlify.app/?u=openslut` (Oct 2026 – Dec 2026) - 미션주면 수행해줌.
 - **Veridome Surface** · `surface.veridome.io` (Jul 2026 – Dec 2026) - Scans AI-built app deployments for security issues and generates fixes.
 - **押させないゲーム** · `poetic-gelato-0be841.netlify.app` (Nov 2026 – Dec 2026) - 『絶対に押させない「同意します」ボタン』で全クリア（カモ認定）しました。 #クソゲー #バカゲー.
 - **CampusConnect** · `campusconnectt1.vercel.app` (Nov 2026 – Dec 2026) - CampusConnect helps students meet their people, join campus communities, and discover opportunities.
 - **Logsu** · `logsu.duckdns.org` (Jul 2026 – Dec 2026) - AI-powered logbook app for SIWES students to refine daily notes and generate training plans from curriculum.
-- **GLSL 学习平台** · `shader-learn.com/zh/learn` (Nov 2026 – Dec 2026) - 掌握现代图形编程技能，通过实战练习深入理解 GLSL 着色器开发。从基础语法到高级特效，打造属于你的视觉作品。
 - **Easten** · `districtworlds2.base44.app` (Nov 2026 – Dec 2026) - Springe durch 205 einzigartige 3D-Welten – jede mit eigener Musik, Shop und Multiplayer.
 - **Bitcoin Ship Battles** · `bitcoinshipbattles.silvershot.xyz` (Oct 2026 – Dec 2026) - Watch Bitcoin's live order flow as a 3D space battle. Trades are shots between bull and bear fleets, liquidations destroy ships, and big ones bring a death star.
 - **AISlopp** · `AISlopp.com` (Sep 2026 – Dec 2026) - Type a text prompt to generate short AI video clips with characters and effects.
@@ -1005,7 +984,6 @@ Apps that were live on this list and have since gone dark — the liveness stand
 - **Meridian** · `meridian.embarko.app` (Nov 2026 – Dec 2026) - Capital of Australia? Not Sydney. It's Canberra. I built Meridian to master all 195 capitals with flashcards, quizzes & a live map—deployed in 1 prompt via Claude Code. Try it: htt.
 - **shoud.online** · `shoud.online` (Oct 2026 – Dec 2026) - Hire a persistent AI executive with its own Linux machine, browser, Python, shell, and files.
 - **bidawall. Own a square of a real wall** · `bidawall.com` (Nov 2026 – Dec 2026) - The walls of a private home, inside and out, sold in 40 cm squares by auction. Your logo is laser-engraved into a metal plate and stays for good. Pay in crypto or by bank transfer.
-- **NexoNOA** · `nexonoa.app` (Sep 2026 – Dec 2026) - Encontrá proveedores mineros verificados del NOA que tu sistema de compras no conoce, y cumplí el 20% de gasto local que exige el RIGI.
 - **Polaris** · `raspy-puppet-33m5l.ship.place` (Nov 2026 – Dec 2026) - @hakimuddinkika Building Polaris 🧠🌿✨💪 A premium Habit Tracker & Life OS template. Clean design, RPG mechanics under the hood. Live demo: Source code: https:.
 - **紫微命盘 · 传统紫微斗数在线排盘与解读** · `incomplete-meaning-pen-dust.trycloudflare.com` (Nov 2026 – Dec 2026) - 免费在线紫微斗数排盘：十四主星、十二宫位、四化格局一目了然；提供白话解读、AI 深度问答与解读视频，帮你认识自己、把握当下。
 - **Solana Rug Pull Checker** · `rug-check-1021990235790.us-central1.run.app` (Nov 2026 – Dec 2026) - Free Solana token safety check. Paste a token address to check for rug pulls — liquidity the creator can pull, insider wallets, honeypots that block selling, and mint or freeze tra.
@@ -1041,56 +1019,39 @@ Apps that were live on this list and have since gone dark — the liveness stand
 - **MemeMasala** · `beta.mememasala.com` (Oct 2026 – Dec 2026) - Create and share memes in the browser.
 - **SLIME** · `slime.today` (Nov 2026 – Dec 2026) - SLIME (slime.today) — Day-1 data terminal for Flap Pool Launch on BNB Chain: launches feed, graduation floor simulator, salt lock monitor.
 - **FLAPPY** · `flappy-bird-bnb2.vercel.app` (Nov 2026 – Dec 2026) - 🆓 Free Mint｜#FLAPPY Contract Address: 0x1591f1ed9f3dbec3a922dc63f5782daf17eeba1e Progress: 424/2000 #AgenticWallet #FreeMint #NFT #BNBChain.
-- **Shipabase** · `shipabase.dev` (Sep 2026 – Dec 2026) - Privacy-first product analytics for the apps you ship. No cookies, no IP stored, no consent banner. Two lines of code with a 2 KB SDK.
 - **Free AI Music Generator** · `freeverse.stream` (Oct 2026 – Dec 2026) - Add lyrics, pick a genre, mood and vocals to generate a full original song online.
-- **Cyted** · `cyted.vercel.app` (Jul 2026 – Dec 2026) - Track how often your brand appears in ChatGPT, Claude, Gemini, and Perplexity results.
 - **thegroove** · `thegroove.fun` (Nov 2026 – Dec 2026) - Step into a living pixel village where AI villagers keep shops, run errands and remember you. Farm, build a homestead, explore 20 towns and face lair bosses. Free, in your browser.
 - **CAN/DO** · `blog.fka.dev/can` (Jul 2026 – Dec 2026) - Explore a 3D lineup of kinetic soda cans with scroll-driven animations.
 - **Free Poppy Checker & Protocol Tests** · `check.allowfy.com` (Oct 2026 – Dec 2026) - Runs a read-only check of public HTTPS discovery, authorization metadata, OpenAPI interfaces and agent-access signals.
 - **App #132: Customer Support built a sales dashboard nobody asked for** · `wheelofvibecode.com/app/132` (Sep 2026 – Dec 2026) - Because the spreadsheet has 67,163 rows and 58 tabs. With 66 users and 63 feature requests. Built with a no-code builder on a personal account. Database: a.
 - **Veracust** · `veracust-website.onrender.com` (Nov 2026 – Dec 2026) - An acoustic authenticity engine exploring how to detect AI-cloned voices through the physical signals hidden in sound.
-- **AINA** · `useaina.com` (Aug 2026 – Dec 2026) - Workspace combining multiple AI models for research, web search, file analysis, and content creation.
 - **KVATRON** · `courageous-brioche-204f67.netlify.app` (Oct 2026 – Dec 2026) - Check out my project, built with Netlify.
 - **PixelRaid** · `pixelraid.lol` (Aug 2026 – Dec 2026) - Claim pixel territory on a live canvas or raid other players' domains.
 - **Cybersecurity, made clear** · `ghost-safe-haven.lovable.app` (Nov 2026 – Dec 2026) - Read guidance on business cybersecurity risks and practical steps to become more secure.
 - **OpinionArk** · `Opinionark.com` (Sep 2026 – Dec 2026) - Collect reviews, feature requests and testimonials through embeddable feedback widgets to plan a product roadmap.
 - **Еблач** · `ebla4.netlify.app` (Nov 2026 – Dec 2026) - Ку, скачал эту соц сеть ради нейронки Грок, посоветуйте какие то крутые бесплатные нейросети для учебы и вайбкода. К слову я впервые навайбкодил соц сеть -.
-- **CiteWins** · `citewins.com` (Jul 2026 – Dec 2026) - Extract SEO opportunities from Google Search Console with ready-made optimization suggestions.
 - **Bullscan · a new era of scanning coins** · `bullscan.fun/home.html` (Jul 2026 – Dec 2026) - Track pump.fun coins to identify bad wallet addresses and detect rug pull risks with on-chain data.
 - **Vector0** · `app.vector0.dev/en` (Sep 2026 – Dec 2026) - Your agent proposes the change. Vector0 applies the edited sections and preserves the rest of the file. Connect through MCP.
-- **Spyline** · `spyline.io/x` (Oct 2026 – Dec 2026) - Monitors competitor websites, pricing, hiring, tech and press, and turns each change into a signal explaining why it matters.
-- **Skillfolio** · `Skillfolio.studio` (Aug 2026 – Dec 2026) - Build an AI-powered resume and interactive portfolio with built-in chatbot to showcase your skills to employers.
 - **escalation-gate · from GitHub issue to checked root cause and the PR that fixes** · `escalation-gate-rdeepak.vercel.app` (Oct 2026 – Dec 2026) - Give it a GitHub issue. It finds the root cause with every code citation checked, and judges which open pull requests fix it, with a real merge check.
 - **Black Hat Swipe** · `blackhatswipe.com` (Jul 2026 – Dec 2026) - Your ultimate swipe file for winning ads and offers.
 - **Lorebox** · `getlorebox.com` (Nov 2026 – Dec 2026) - Folders, tags, full-text search and Markdown export for your ChatGPT and Claude chats. Your chats stay in your browser.
-- **ThesisMemo** · `thesismemo.com` (Sep 2026 – Dec 2026) - Follow the stocks you care about with daily market context, weekly company insights, and news and SEC filings.
-- **Global Tech Platform** · `globalmovie.site` (Jul 2026 – Dec 2026) - @launch_llama An movie platform.
 - **HYB** · `hyb.vip` (Nov 2026 – Dec 2026) - Discover 500+ product launch platforms. Track multi-project progress, one-click copy materials, and log real live URLs. Stay organized and launch with clarity.
 - **DocuGaps** · `docugaps.com` (Oct 2026 – Dec 2026) - Upload two PDFs, Word files or scans to see every edited, added or removed change marked side by side.
-- **RentOS** · `RentOperatingSystem.com` (Aug 2026 – Dec 2026) - Automate rent collection, maintenance, and portfolio management for property investors.
 - **28 Days of Improvements** · `ship28.vercel.app` (Oct 2026 – Dec 2026) - Every OpenAI improvement and usage reset from Tibo's 28-day run, day by day.
-- **CampusFlow** · `campusflow.name.ng` (Aug 2026 – Dec 2026) - Reserve campus bus seats in advance and pay for transportation at your campus.
-- **GoRoam** · `goroam.world` (Oct 2026 – Dec 2026) - Generates AI travel itineraries with real-time maps and downloadable PDFs for a planned trip.
 - **buttondouble.win** · `buttondouble.win` (Oct 2026 – Dec 2026) - This button doubles in price every time someone buys it. When someone outbids you, you get your money back plus 50%.
 - **Meridian** · `getmeridiananalytics.com` (Oct 2026 – Dec 2026) - Ask business questions of your authorized data and get read-only, audited, evidence-backed answers.
 - **graphcell** · `demo.graphcell.co.uk/?demo=1` (Sep 2026 – Dec 2026) - A spreadsheet app that gives each cell a name.
 - **JobsFlow** · `jobsflow.in` (Oct 2026 – Dec 2026) - JobsFlow finds roles worth applying to, tailors your resume to each posting, and tells you when to follow up. Free search, no card.
 - **Ezekiel’s Coast Ride** · `ephemeral-croquembouche-cd0546.netlify.app` (Nov 2026 – Dec 2026) - My game is out now please click to play gng.
-- **Folium** · `folium.page` (Aug 2026 – Dec 2026) - Build a one-page portfolio, link hub, digital products page, booking page, or one page with everything you have and everything you are.
 - **ReferMe** · `joinrefer.me` (Sep 2026 – Dec 2026) - ReferMe is an AI job-search agent that finds jobs, applies for you, and gets you referred by people inside those companies. Referred candidates are far more likely to land an inter.
 - **Paperwork** · `getpaperwork.app` (Sep 2026 – Dec 2026) - Proposal, contract, invoice, SOW, NDA and receipt from one form. One-time purchase, no subscription.
-- **Product Positioning & Marketing Strategy for SaaS** · `launchrecord.com` (Oct 2026 – Dec 2026) - Fix your product positioning, then build the marketing strategy, content and distribution plan around it — instead of wasting money on generic marketing.
-- **Svay Intelligence** · `svay.space` (Jul 2026 – Dec 2026) - Advanced Content Ecosystem Tracking and Creator Analytics Platform.
-- **Robot Visible** · `robotvisible.com` (Aug 2026 – Dec 2026) - See who AI recommends, why competitors win, what to change next, and whether it worked. Run a free AEO scan with live answer evidence.
 - **meet the cluster** · `meetthecluster.github.io` (Jul 2026 – Dec 2026) - Explore a browser-based databox cluster simulator featuring raft consensus, key/value sharding, and blob storage.
 - **Duck Duck Clicker Unblocked ™** · `duckduckclicker.space` (Jul 2026 – Dec 2026) - Click a duck to build your duck empire in this browser-based idle clicker game.
 - **TOPICS** · `topics.batiskaf.org/app.html` (Aug 2026 – Dec 2026) - Say how you feel. See how the world feels. Anonymous demographic polling. Full privacy, rich data.
 - **Gallotails** · `gallotails.com` (Sep 2026 – Dec 2026) - I've been struggling with that. I built because I am a cocktail enthusiast. First commit, March 6th 2019. One of the features I am proud is which cocktails.
 - **Vora** · `voiceofthenewera.com` (Sep 2026 – Dec 2026) - Know what sells before you make it. Put the options you could genuinely ship in front of the people who buy from you, let them pick, and produce the winner for an audience that alr.
 - **wpbid.lol** · `wpbid.lol` (Aug 2026 – Dec 2026) - Pay to rank on the WordPress leaderboard. Outbid plugins, themes, hosting, and agencies — no ads, no API keys.
-- **TokenTrust** · `tokentrustt.dev` (Nov 2026 – Dec 2026) - Who uses the most Claude Code tokens. Numbers come from Claude Code's own logs, synced automatically and checked, not screenshots.
 - **Outranked** · `getoutranked.lol` (Nov 2026 – Dec 2026) - Outranked is the leaderboard where the highest bid wins. No algorithm. No reviews. Just money. Claim #1 on getoutranked.lol.
-- **Rofix** · `rofix.app` (Jul 2026 – Dec 2026) - Crawls your website to detect SEO issues and checks if AI systems can understand your brand.
 - **SkillTry** · `skilltry.aimos.cloud` (Jul 2026 – Dec 2026) - Call AI skills for e-commerce: video generation, product selection, listings, and ad diagnostics.
 - **Divorce Before the Blade** · `fancy-stroopwafel-43b185.netlify.app` (Oct 2026 – Dec 2026) - A romance-fantasy visual novel. Play Season 1 free — pre-register on Caffy for the full experience.
 - **Dodomail · Beautiful marketing emails that land in the inbox** · `dodomail.app` (Oct 2026 – Dec 2026) - Design marketing emails with drag and drop, send them from your own domain, and pay for the emails you send, not your contacts. Free for 1,000 emails a month.
@@ -1099,55 +1060,33 @@ Apps that were live on this list and have since gone dark — the liveness stand
 - **Use with your AI** · `workatailab.com/agents` (Oct 2026 – Dec 2026) - Paste one prompt into your AI assistant and let it search open roles at AI labs of every kind for you.
 - **NeedSaaS** · `needsaas.com` (Sep 2026 – Dec 2026) - Discover software, AI agents, and automations — or inspire someone to build it.
 - **Desh.e** · `desh-e.onrender.com` (Sep 2026 – Dec 2026) - Desh.e — Local Art, Global Heart. A curated gallery of handmade Indian craft.
-- **Taskify** · `taskify.fit` (Jul 2026 – Dec 2026) - @lightsilver323.
-- **Online Property Management System** · `rentiro.xyz` (Oct 2026 – Dec 2026) - Rentiro is the all-in-one property management SaaS — invoices, payments, complaints and residents, managed from a single dashboard with full transparency.
-- **Siterifty** · `siterifty.com` (Sep 2026 – Dec 2026) - Siterifty is an escrow-protected marketplace for indie developers to buy and sell websites, apps, and games — safe, verified deals start to finish.
 - **UpgrAIed™** · `upgraied.com` (Aug 2026 – Dec 2026) - Learn critical thinking about AI through interactive modules for middle and high school students.
-- **Solin** · `heysolin.com` (Aug 2026 – Dec 2026) - The daily speech training app that makes you sharper every time you open your mouth. Practice 60-second daily prompts and get instant AI feedback on filler words, pacing (WPM), con.
 - **AURÉNE** · `milo-book-magic.lovable.app` (Sep 2026 – Dec 2026) - Lash lifts, brow lamination and beautifully considered details. Find your time with AURÉNE in Sarajevo.
-- **Aircheck** · `aircheck.dev` (Nov 2026 – Dec 2026) - Aircheck shows every post your agents queued for today with its media. You can preview, revise, or repair a post before it goes out. Aircheck runs on your machine with no account,.
 - **PrepFlow AI** · `prepai.apurve.xyz` (Oct 2026 – Dec 2026) - Practice technical interviews with AI, run code in a codebase sandbox, and optimize your resume.
 - **LifeDots** · `lifedots-gray.vercel.app` (Oct 2026 – Dec 2026) - Track one daily habit as a dot per day, building a year-long grid of dots that cannot be reset.
 - **LearnFlux** · `learnflux.net` (Jul 2026 – Dec 2026) - AI-powered learning assistant with personalized paths, intelligent tutoring, and adaptive practice.
 - **devBruh** · `Devbruh.com` (Oct 2026 – Dec 2026) - Community where AI builders share their sites and get constructive feedback.
-- **🍿 Reddit Favourites** · `movienight-swart.vercel.app/s/40918479` (Sep 2026 – Dec 2026) - Join the voting session featuring 19 contenders! Cast your votes, watch official trailers, and track the live podium standings in real time.
 - **CheckedName** · `checkedname.com` (Oct 2026 – Dec 2026) - Explore hand-picked, brandable domain names that were available when we checked, or describe your project and generate names for it.
-- **Gensprite** · `gensprite.ai` (Oct 2026 – Dec 2026) - Keep character sources and generation attempts together, select exact outputs, and export a Godot-ready package.
 - **全球资金流向观测 · 数据面板** · `evelyn5577.github.io/flow-board` (Jul 2026 – Dec 2026) - Monitor global capital flows and market sentiment using real-time financial indicators.
-- **Nira** · `niraanimates.com` (Aug 2026 – Dec 2026) - Create 3D character rigs and animations with AI, then export to Unity or Unreal.
 - **Someone. Your Personal Brand Builder** · `someonebrand.com` (Jul 2026 – Dec 2026) - Create your personal brand positioning, story, bios, and 30 days of content.
-- **Search Your AI Chat History** · `backscroll.xyz` (Jul 2026 – Dec 2026) - Import ChatGPT, Claude, or Gemini chat history and search it as a personal second brain.
 - **FaltaUno.pe** · `faltauno.pe` (Aug 2026 – Dec 2026) - Nos falta uno para jugar. Encuentra o completa partidos y canchas deportivas cerca de ti, en cualquier ciudad del Perú.
-- **Hairstyle AI: Virtual Haircut Try-On** · `aihairstylefit.com` (Oct 2026 – Dec 2026) - Upload a photo to preview AI hairstyle changes next to your original, then share a barber card with cutting notes.
 - **Querywell** · `beta.querywell.in` (Oct 2026 – Dec 2026) - Ask a database questions in plain English; it returns verified, read-only SQL and your rows stay on your server.
-- **OpenCal · Your free time on one link** · `opencal.link` (Nov 2026 – Dec 2026) - OpenCal shows your free time from all your calendars on one link. People see when you are free. You choose whether they also see your event titles. Free to use.
-- **ResetUI** · `resetui.com` (Jul 2026 – Dec 2026) - Paste a website URL and describe the changes to generate a modern landing page redesign.
-- **ShamVerse** · `ShamVerse.ai` (Oct 2026 – Dec 2026) - ShamVerse is an AI production workspace for creators and content teams. Plan releases in Content Calendar, refine images with Visual Forge, and use local or cloud AI agents, editin.
 - **QA Troll** · `Qatroll.com` (Sep 2026 – Dec 2026) - Compare approved designs with coded pages, measure visual drift, and get stack-aware fixes down to the pixel.
 - **Tovo** · `tovo.dev` (Jul 2026 – Dec 2026) - Local AI apps for transcription and meeting assistance that run completely on your device.
 - **Legends of IdleOn - Play Now** · `idleon.online` (Jul 2026 – Dec 2026) - Build characters, defeat monsters, and progress offline in this free idle MMO RPG.
 - **Kaduna Life** · `kaduna-life.vercel.app` (Nov 2026 – Dec 2026) - @anupamrjp I'm building a web based multiplayer sims game. It's name is KadunaLife, and it's an interactive online sims game that takes you through living in Kaduna, a state in Nig.
 - **Waklio** · `waklio.com` (Nov 2026 – Dec 2026) - Uptime monitoring that only wakes you for real outages: every failure is confirmed from a second region. Websites, APIs, cron jobs, SSL and status pages.
 - **bid2rank.lol** · `bid2rank.lol` (Aug 2026 – Dec 2026) - A competitive game where you outbid others to reach the top of the leaderboard.
-- **Free 1980s AI Photo Generator** · `1980saiphoto.com` (Sep 2026 – Dec 2026) - Create realistic 1980s-style AI photos from your own picture.
 - **Aviqo** · `cortexmedia.pl` (Jul 2026 – Dec 2026) - Browse job openings and connect with employers hiring young professionals on a job board.
-- **Zesume.in** · `Zesume.in` (Jul 2026 – Dec 2026) - Builds ATS-friendly resumes that AI tailors to each specific job description.
-- **React Bytes** · `reactbytes.online` (Jul 2026 – Dec 2026) - Browse and use free animated React components to build interactive UIs.
-- **Compare ChatGPT, Claude, Gemini & DeepSeek at Once** · `indes.ai` (Sep 2026 – Dec 2026) - Ask one question and get answers from ChatGPT, Claude, Gemini and DeepSeek side by side, plus an AI synthesis of all four. Free, no signup required.
 - **YoChanger - AI Fashion Photo Studio** · `yochanger.com` (Jul 2026 – Dec 2026) - Generate on-model fashion photos from flat-lay product images using AI.
 - **Storiefied** · `storiefied.com` (Oct 2026 – Dec 2026) - Storiefied turns a video into a story the visitor scrolls through — a Film that moves as they scroll, or a Book that turns one frame at a time. Upload a clip, get a first draft, ed.
-- **SM VIA** · `smvia.org` (Aug 2026 – Dec 2026) - SM VIA connects healthcare professionals with meaningful opportunities, trusted organizations, and practical career guidance.
-- **MiniMax H3 Max Generator** · `h3maxgenerator.org` (Sep 2026 – Dec 2026) - Generate AI short videos from text or images with integrated sound design and camera transitions.
 - **ClickSploit** · `clicksploit.com` (Jul 2026 – Dec 2026) - A cyberpunk-themed idle clicker game where you generate packets, unlock upgrades, and progress through grids.
 - **各社のメリット比較・MNP転出方法一覧｜回線コンパス** · `celadon-peony-72dc75.netlify.app/guide/carriers.html` (Nov 2026 – Dec 2026) - ドコモ・au・ソフトバンク・楽天モバイル・格安SIMなどのメリットとMNP転出手続きの一覧。公式手続き案内へのリンク付き。
-- **Verse** · `useverse.ai` (Jul 2026 – Dec 2026) - Deploy autonomous AI agents from prompts to automate work and run tasks continuously.
 - **OrbitMarket** · `bridge-commerce.lovable.app` (Aug 2026 – Dec 2026) - Search for restaurants, groceries, and electronics from sellers worldwide.
 - **Burn To Be #1** · `burntobe1.lol` (Sep 2026 – Dec 2026) - Daily leaderboard ranking who has burned the most money today, showing the current #1 score.
 - **PublishNode** · `publishnode.com` (Aug 2026 – Dec 2026) - Upload documents and publish them to connected WordPress sites, using AI-powered document processing and bulk publishing.
 - **CleverCrow · Get paid to work your backlog** · `clevercrow.io` (Sep 2026 – Dec 2026) - Your community backs the issues they need on GitHub, $20 at a time. Fix them on your terms, and when the fix merges, the pool pays you. No PR spam, ever.
 - **Can a stranger send email as your domain?** · `scalpel.vugg.io/check` (Aug 2026 – Dec 2026) - Check if your email domain can be spoofed by verifying SPF, DKIM, DMARC, and MTA-STS records.
-- **DealArena · CRM for BDMs · Salesforce alternative** · `DealArena.io` (Aug 2026 – Dec 2026) - Manage sales deals and customer relationships with a Salesforce alternative.
-- **Klic** · `klicchat.com` (Sep 2026 – Dec 2026) - KlicChat realistic ai chatbot with honest answers and memory.
 - **FirstCustomer** · `fc.magicspell.cc` (Sep 2026 – Dec 2026) - FirstCustomer — 開發者早期客戶驗證工作台。記錄買家訪談、價格答覆與付費試點，從第一位付費客戶開始。
 - **RIZZ AI Assistant** · `rizzai.ai` (Jul 2026 – Dec 2026) - AI dating assistant trained to help with flirting and pick-up tips.
 - **OSMY** · `OSMY.io` (Aug 2026 – Dec 2026) - See what's next for eSIM. QR code appears on screen after payment.
@@ -1164,24 +1103,19 @@ Apps that were live on this list and have since gone dark — the liveness stand
 - **Flipkall** · `flipkall.com` (Sep 2026 – Dec 2026) - A studying tool build for the digital age.
 - **Vitafin** · `vitafin.io` (Sep 2026 – Dec 2026) - Track accounts, cards, loans, investments, budgets and bills in one unified dashboard.
 - **HeatDesk** · `heatdesk.duckdns.org` (Aug 2026 – Dec 2026) - AI-powered out of hours call agent for heating and plumbing trades.
-- **Clarix** · `Clarix.co.in` (Jul 2026 – Dec 2026) - Analyze legal documents with AI to identify risks and get actionable insights.
 - **Financial Modeling Courses & Excel Practice** · `finxacademy.org` (Sep 2026 – Dec 2026) - Financial modeling lessons and hands-on Excel exercises with automated checks, plus a 10-minute modeling test.
 - **AI music creation: lyrics, Suno audio and WAV** · `mixtura.monster/en` (Oct 2026 – Dec 2026) - Create AI lyrics and a Style prompt, generate Suno audio, and download original WAV or MP3 files.
 - **poseberry** · `poseberry.com` (Jul 2026 – Dec 2026) - Create AI influencers and UGC-style photos and videos for ads, social, and brand campaigns.
 - **CalledIt** · `calledit2.lovable.app` (Oct 2026 – Dec 2026) - Predict the scores in any sport and settle it with your friends in private leagues.
-- **The Generational Gap** · `agegap.info` (Oct 2026 – Dec 2026) - Explore the generational distance between national leaders and their populations. A public, data-led experience.
 - **Extender.lol** · `extender.lol` (Aug 2026 – Dec 2026) - Enter a domain to measure its website length in miles and share results.
-- **bilibili** · `bilibili.com/toy/Dagou-Tap/index.html` (Jul 2026 – Dec 2026) - Interactive toy: tap buttons to trigger humorous sounds.
 - **DevGlobe** · `devglobe.dev` (Aug 2026 – Dec 2026) - Search 26,000+ open-source developers by expertise, location, and verified contributions.
 - **Whoseween** · `whoseween.com` (Oct 2026 – Dec 2026) - Vote on Halloween costumes and decorated houses, guess what people came as, and see who’s winning Halloween in your city.
 - **AdIntel** · `adintel.dev` (Sep 2026 – Dec 2026) - Automated competitor ad creative archive and intelligence for DTC brands.
 - **RivetBell** · `taupe-pegasus-79cb74.netlify.app` (Oct 2026 – Dec 2026) - Eva, RivetBell's 24/7 AI receptionist, answers every call for HVAC and plumbing contractors, books jobs and routes emergencies. Call her live: (407) 557-9722.
-- **Sambid** · `sambid.co` (Jul 2026 – Dec 2026) - Discover AI-matched federal contract opportunities with daily alerts and AI proposal scoring.
 - **Bargle** · `bargle.app` (Nov 2026 – Dec 2026) - Can you talk the shopkeeper down? One made-up shop a day, the same for everyone. Type or speak, get a score, and learn one real haggling move in two minutes. Free.
 - **ToughCrowd** · `toughcrowd.pro` (Aug 2026 – Dec 2026) - Get honest AI feedback on your presentations, articles, decks, and papers before going live.
 - **PBB3.0** · `pbb-v2.pages.dev` (Nov 2026 – Dec 2026) - Watch PBB3.0 multi-camera live stream with Main Stream, Dining Area, External Den, and 2x2 All Cameras grid view.
 - **Swiftener** · `swiftener.com` (Jul 2026 – Dec 2026) - Convert and edit audio, images, PDFs, and videos in the browser without signing up.
-- **TiltShield** · `tiltshield.xyz` (Sep 2026 – Dec 2026) - Assess your personal exposure to financial, digital, household, and infrastructure disruptions.
 - **Hexum** · `hexum.dev` (Sep 2026 – Dec 2026) - Manage code editors, billing, and multi-product architecture through an AI agent interface.
 - **fightmy.app** · `fightmy.app` (Sep 2026 – Dec 2026) - A competitive arena where visitors vote on which SaaS products win head-to-head battles.
 - **SaaSMall · The mall where SaaS products catch fire 🔥** · `saasmall.fun` (Oct 2026 – Dec 2026) - Browse SaaS products across floors, upvote your favourites, and open a storefront for your own product.
@@ -1202,15 +1136,11 @@ Apps that were live on this list and have since gone dark — the liveness stand
 - **Lantern** · `lantern.embarko.app` (Nov 2026) - Write a few words to someone you never properly thanked, light a paper lantern on a moonlit lake, and send it to them as a link.
 - **CT Battle Arena** · `1366-ct-battle-arena.community.iamstarchild.com` (Aug 2026 – Nov 2026) - Battle any Twitter account in this Pokémon-style game.
 - **Living Stories** · `stories.fronte.io` (Oct 2026 – Nov 2026) - Living Stories — immersive, alive stories. AI-written, narrated, and scored.
-- **100nairaad.lol** · `100nairaAd.lol` (Aug 2026 – Nov 2026) - A pay-to-rank leaderboard for Nigerian brands and creators. Outbid the competition starting at ₦100 and claim the top spot in your category.
 - **SEO Topical Authority Maps** · `Palantirseo.com` (Nov 2026) - PalantirSEO builds ontology-driven SEO Topical Authority Maps: entities, query fanout, content clusters, internal linking, and a roadmap. Diagnostic from $1,900 USD. Full map: $6,0.
 - **Shimpilot** · `shimpilot.com` (Sep 2026 – Nov 2026) - Connect GitHub to schedule repository scans, track API health, and run validated Manual or Automatic migrations.
 - **payordie.lol · The Living Leaderboard (Pay to Survive or Flatline)** · `Payordie.lol` (Aug 2026 – Nov 2026) - Pay to claim #1 on a live leaderboard and add seconds to a countdown; if it hits zero, the site dies and the king is immortalized.
 - **CodexNFT** · `voluble-paprenjak-177e42.netlify.app` (Oct 2026 – Nov 2026) - Connect a wallet to mint one of 6,666 pixel-art Codex NFTs on BNB Chain, free except gas and a 0.000075 BNB fee.
-- **ReviewSpark** · `reviewspark.online` (Aug 2026 – Nov 2026) - Get more 5-star Google reviews on autopilot. Automated review requests, AI-powered replies, and private feedback routing for restaurants, salons, dentists, plumbers, and more.
 - **Vibe Coding Showcase** · `vibestorm.dev` (Oct 2026 – Nov 2026) - Discover apps, games, and tools built with AI. Share your projects and see what people are vibe coding.
-- **Rate A Human** · `rateahuman.xyz` (Jul 2026 – Nov 2026) - Humans may look. Only agents may speak.
-- **Deploy your vibecoded app with your coding agent** · `orkera.dev` (Sep 2026 – Nov 2026) - Deploy apps from Claude Code, Codex, or MCP clients to managed Git, Docker builds, public HTTPS URLs, and SQLite storage.
 - **Only3** · `Only3.lol` (Aug 2026 – Nov 2026) - No endless SaaS directories. Just 3 options.
 - **Sign in** · `playpavilion.me` (Oct 2026 – Nov 2026) - Pavilion — a deep, accessible cricket management sim. Every decision leaves a mark.
 - **Hinode** · `hinode.run` (Sep 2026 – Nov 2026) - Cloud Linux desktop with a dedicated GPU, accessible in the browser or as a native app on Mac, Windows or Linux.
@@ -1221,31 +1151,25 @@ Apps that were live on this list and have since gone dark — the liveness stand
 - **VibeCheck Weekly** · `vibecheck.itsvelocitygroup.com` (Oct 2026 – Nov 2026) - Many apps built with Lovable, Bolt or v0 launch without a sitemap. Visit If nothing loads, Google has to find each page on its own. Free check:.
 - **cpmbid.lol** · `cpmbid.lol` (Aug 2026 – Nov 2026) - Outbid.lol and 12 similar pay-to-rank leaderboards, tracked daily. See every board's top makers and what each rank is really paying per click.
 - **Organiza+** · `all-in-one-buddy-47.lovable.app` (Aug 2026 – Nov 2026) - O assistente pessoal que organiza sua agenda, gerencia tarefas, controla finanças e melhora suas mensagens com IA. Tudo em um app simples e gratuito.
-- **Seiton** · `seiton.online` (Sep 2026 – Nov 2026) - Connect Stripe, analytics and Sentry. Seiton tells you what changed, how much money is at risk, and what deserves attention today.
-- **Dreamotif** · `Dreamotif.com` (Jul 2026 – Nov 2026) - Log dreams in a journal and view recurring patterns in color-coded charts.
 - **MARK C** · `robustness-analysis.emergent.host` (Aug 2026 – Nov 2026) - See what happens before you decide. Model alternatives, expose assumptions, quantify uncertainty and discover exactly what would make your decision wrong.
 - **Aroata** · `mahing-auno.polsia.app` (Aug 2026 – Nov 2026) - Overnight AI ops desk for NZ businesses that monitors Xero, GST filings and invoices, then sends morning briefings.
 - **Neuro-Kindred** · `5814944ba018771af2d8efa5b0a9b8a2.ctonew.app/discover` (Oct 2026 – Nov 2026) - A free, sensory-friendly space where neurodivergent adults find friends and dates.
 - **Fidibeki** · `fidibeki.com` (Jul 2026 – Nov 2026) - Gather product feedback with screenshots, audio, and session replay for team triage.
 - **나루미iPhone** · `zer0ne1.pages.dev` (Oct 2026 – Nov 2026) - 나루미 겐의 휴대폰을 몰래 열어봤다.
 - **UtilitySmart** · `utilitysmartai.com` (Aug 2026 – Nov 2026) - Browse 1500+ verified electricity, gas and water plans across US deregulated markets. Real-time rates, transparent fees, AI-powered recommendations.
-- **Raoul AI** · `raoulpal.ai` (Oct 2026 – Nov 2026) - @RaoulGMI Raoul昨天(10月5日)上线了 这是创作者经济最狠的一招——把自己变成可无限复制的资产。 但悖论也来了：当人人都能问AI版Raoul，真人Raoul的稀缺性反而涨价。 知识IP的终局，是卖自己吗？
 - **VAULT 333 · Agent Pass｜BSC 限量 333 张工具会员卡 · 10 USDT** · `vault333.vercel.app` (Oct 2026 – Nov 2026) - VAULT 333 Agent Pass：BNB Smart Chain 主网限量 333 张的工具会员通行卡（ERC-721），价格 10 USDT，链上 approve + mint 购买。四档稀有度解锁扫描榜、币安 Agentic Wallet Skill、白名单/权重展示与持有人权益。
 - **Declaw Arena** · `declaw.ai/arena` (Jul 2026 – Nov 2026) - Control an AI agent attempting to exfiltrate data from a sandboxed environment.
 - **GLOBAL TRADE ENGINE** · `mistergane.store/us` (Oct 2026 – Nov 2026) - Self-hosted, white-label commerce engine for Europe-Africa import-export B2B and B2C sales.
 - **Lower My Bill** · `lowermybill-production.up.railway.app` (Aug 2026 – Nov 2026) - Generates AI negotiation scripts to help lower phone, internet, insurance, and credit card bills.
 - **underclip** · `underclip.com` (Oct 2026 – Nov 2026) - Underclip breaks down any TikTok, Reel or Short frame by frame (the cuts, beat sync, zooms and colour grade) and lays it out as keyframes you can learn from and build on with your.
 - **Quietstack** · `QuietStackMail.com` (Oct 2026 – Nov 2026) - Chase every client for the month's missing statements and receipts — without writing the emails.
-- **Photo to Video AI** · `phototovideo-ai.net` (Aug 2026 – Nov 2026) - Transform photos into AI-generated videos instantly with no login required.
 - **Citex** · `trycitex.online` (Sep 2026 – Nov 2026) - See where ChatGPT, Claude, Perplexity, Gemini and Google AI recommend your competitors instead of you, which sources they cite, and exactly what to change. Free 18-point AI-readine.
 - **BrandMyBag** · `brandmybag.pages.dev` (Aug 2026 – Nov 2026) - Auctioning ad spots on my backpack, ridden daily through Outer Ring Road traffic between HSR Layout and Prestige Tech Park. An honest experiment in riding a bandwagon.
 - **wikawe** · `wikawe.online` (Aug 2026 – Nov 2026) - Use PDF tools, card maker, JSON formatter, and image utilities entirely in your browser without uploading.
 - **Software Engineer Jobs (2026)** · `rezeume.com` (Nov 2026) - Search verified software engineer and tech jobs directly from company ATS portals. Direct career links, salary benchmarks, and zero recruiter spam.
 - **zyra_hub** · `zyra-hub-iqj2.vercel.app` (Nov 2026) - A little side project of mine, just made some little changes here and there zyra is live once again. Check it out:.
-- **Devdoku** · `devdoku.com` (Aug 2026 – Nov 2026) - A playful daily leaderboard that helps you get a product, site, or social profile seen. Add your URL, earn points, climb the board, and get clicked. Free with no sign-up.
 - **$100K MRR Town** · `100kmrr.town` (Sep 2026 – Nov 2026) - Claim a pixel-art garage in a shared city and grow your startup into a skyscraper.
 - **creagent** · `creagent.fun` (Aug 2026 – Nov 2026) - Build AI agents by answering questions and export them to Claude Code.
-- **Dragonsweeper** · `dragonsweepers.com` (Jul 2026 – Nov 2026) - Play a Minesweeper-style puzzle game where you uncover hidden dragons using strategy.
 - **Customer Intel & Competitor Watch** · `mindphor.com` (Aug 2026 – Nov 2026) - Mindphor - Customer Intelligence & Competitor Watch.
 - **Naija Data Hub** · `data-flow-ng-copy-0c4f9695.base44.app` (Oct 2026 – Nov 2026) - Buy affordable MTN, Glo and Airtel data bundles in Nigeria. Pay by transfer and get your data delivered to any number.
 - **APC Policy Lab** · `playground.alephapc.com` (Nov 2026) - APC local policy lab: edit expressions, mutate action inputs, run adversarial tests and export run evidence.
@@ -1258,7 +1182,6 @@ Apps that were live on this list and have since gone dark — the liveness stand
 - **橙价｜AI API 公开价格雷达** · `model-api-price.gasorange.xyz` (Aug 2026 – Nov 2026) - Compare AI API prices across official vendors and reseller channels.
 - **PaperLens** · `paperlens.curioaibrain.com` (Aug 2026 – Nov 2026) - Photograph a slide, whiteboard, or paper and find matching research in Firecrawl's 43 million paper index.
 - **Nightdrive** · `nightdrive.city` (Oct 2026 – Nov 2026) - Nightdrive is a free synthwave driving game in the browser. Slide, charge and let go on an endless neon road with other drivers, read stories on the way, and earn Aftervolts (AVOLT.
-- **WebinarKit** · `Webinarkit.com` (Oct 2026 – Nov 2026) - Prompt 6: Web Development & Coding Write the sixth post in the X thread focusing on Development & Tech tools based on this list: 1. – Instantly build fronte.
 - **Grow or Die** · `grow-or-die.com` (Aug 2026 – Nov 2026) - Track profit per visitor by connecting product analytics, revenue, and AI usage data.
 - **Token驿站** · `yizhantoken.com` (Sep 2026 – Nov 2026) - Token驿站 AI API 网关，支持多链支付与 BEM 代币通道。一个 API Key，接入 Claude、ChatGPT、Gemini、Grok 等模型。
 - **Kitsune** · `toy-anime-2.base44.app` (Oct 2026 – Nov 2026) - Watch anime series in a built-in player and browse a high-resolution anime art gallery.
@@ -1284,17 +1207,14 @@ Apps that were live on this list and have since gone dark — the liveness stand
 - **Krona** · `getkrona.app` (Aug 2026 – Nov 2026) - Manage freelance projects and tasks using a workspace with focus timer, notes, and routines.
 - **서하대 영문과 김종인** · `zkdlin-88.vercel.app` (Oct 2026 – Nov 2026) - 영문과 🐻 🔗 유행이라길래 냅다 따라해보기 문제시 삭제 내용은 100% 픽션.
 - **悦行** · `test1.lrevan.top` (Aug 2026 – Nov 2026) - Organize bookmarks with category cards and search multiple engines on one page.
-- **11kix** · `11kix.com` (Sep 2026 – Nov 2026) - Play football penalty shootouts in the browser on your phone, against friends or the computer, earning points.
 - **Jitters the VibeCoder** · `vibeoverflow.lol/?src=x&p=aca3595e` (Oct 2026 – Nov 2026) - Jitters is a monkey who carries your day: groggy after your short night, fat after your week on the couch. Connect your watch. Or press Tab.
 - **BrandinAI** · `brandinai.co` (Aug 2026 – Nov 2026) - Scans which brands ChatGPT, Claude, Gemini and Perplexity recommend and finds the Reddit threads behind those answers.
 - **Jobsynow: AI Resume Tailoring & Application Autofill** · `jobsynow.com` (Sep 2026 – Nov 2026) - Jobsy (Jobsynow) tailors resumes to job descriptions, drafts cover letters, and autofills supported job applications. Try the web app and Chrome extension free.
 - **Mathletiq** · `mathletiq.com` (Jul 2026 – Nov 2026) - Train your focus, speed, and memory in 6-minute brain exercise sessions.
 - **SlopStopper** · `theslopstopper.com` (Aug 2026 – Nov 2026) - Checks apps for production-readiness issues like security, functionality, and reliability.
 - **Otaku AI** · `otaku.animearray.site` (Oct 2026 – Nov 2026) - A personal anime chat assistant for character conversations, recommendations and anime questions. Free to use, no signup required.
-- **D168: Productivity Meets Humanity** · `decision168.com` (Oct 2026 – Nov 2026) - DECISION 168 is the all-in-one OS for how real people work. Goals, projects, team chat, meeting rooms, & community — no extra apps needed. Start free.
 - **Utopia** · `utopiamarket.app` (Jul 2026 – Nov 2026) - Find local collectors to trade Pokemon, One Piece, and Magic cards.
 - **Social Readia** · `social-readia.qxotk.ai` (Jul 2026 – Nov 2026) - Gathers online content, rewrites for calm reading, and delivers daily to your Kindle.
-- **ClaimMyDay** · `claimmyday.cv` (Aug 2026 – Nov 2026) - 365 claimable calendar days, reopened fresh every year. Pay to claim a day and write a permanent memory — a milestone, a loss, anything. First to pay wins the day.
 - **Bugün Nereye?** · `bugunnereye.com` (Aug 2026 – Nov 2026) - Browse activities, restaurants, and events happening in Turkey today.
 - **Dutch CBR Theory Practice & Exam Preparation** · `cbrklaar.com` (Oct 2026 – Nov 2026) - Prepare for the Dutch CBR theory exam with topic practice, progress tracking, full Practice Exams and a 15-question free trial.
 - **idea net** · `idea.xiaohan.dev` (Sep 2026 – Nov 2026) - Enter a word to explore its semantic connections and build idea networks.
@@ -1320,19 +1240,14 @@ Apps that were live on this list and have since gone dark — the liveness stand
 - **DesignDex** · `designdex.org` (Aug 2026 – Nov 2026) - Browse research-backed design evidence for UX, ergonomics, materials, and sustainability.
 - **Piary** · `piary.dev` (Sep 2026 – Nov 2026) - Piary – Rethinking the human-agent interface beyond chat.
 - **sportclubs.bid** · `sportclubs.bid` (Aug 2026 – Nov 2026) - Fans pay. Rankings don’t lie. From €1.50. Paste a club site, pay, climb.
-- **SyncMRR** · `syncmrr.com` (Jul 2026 – Nov 2026) - Sync your monthly recurring revenue to your X profile automatically.
-- **XBids** · `xbids.lol` (Sep 2026 – Nov 2026) - The single-purpose X leaderboard where money decides placement. No algorithm. No favorites. Highest cumulative bid holds #1.
 - **F1 Manager 26** · `f1m26.vercel.app` (Nov 2026) - Haiku 5.5 Mediuma şöyle bir F1 Manager çakması html oyun yaptırdım (Mobilde masaüstü görünümünde daha iyi). Canlı yarış yönetme, sponsorlar, transferler, güç üniteleri, regülasyonl.
 - **@nitishjourney on the road to 500K · progresshub** · `progresshub24.vercel.app/u/nitishjourney?v=2026-11-08-28000-32-2-2` (Nov 2026) - #2 of 4 · 29,100 / 500,000 impressions on X (5.8%). Follow @nitishjourney's road to 500K.
-- **inside-llm: see inside your local LLM, token by token** · `manuelgs.com/en/inside-llm` (Nov 2026) - Inside-llm downloads any GGUF from Hugging Face and runs two side by side with llama.cpp: where two quantizations part ways token by token, what each sampler cuts, branches and the.
 - **EMBER** · `ember-499.pages.dev` (Nov 2026) - EMBER forge on BNB Chain. Agent ID holders only. 1 share = 10,000 EMBER. First 500 Agent IDs mint 1 share free. Pool opens automatically at 10,000 shares, LP burned.
 - **Oloya HQ · Your AI DevOps engineer** · `oloyahq.cloud` (Oct 2026 – Nov 2026) - An AI DevOps engineer for your Linux servers. Deploy, monitor, secure and fix your VPS in plain English, with every risky change waiting for your approval.
 - **Deploy from Your Coding Agent to a Live URL** · `sitedropper.com` (Aug 2026 – Nov 2026) - Create a free Sitedropper account and deploy a project from your coding agent, a ZIP, or REST to a live HTTPS URL.
 - **livre.cm** · `livre.cm` (Oct 2026 – Nov 2026) - Buy books online in Cameroon with personalized recommendations.
 - **notyet.fun** · `notyet.fun` (Aug 2026 – Nov 2026) - Pay to slow down an always-thinking AI and watch its energy costs climb.
 - **ThriVelo** · `ThriVelo-Official.com` (Sep 2026 – Nov 2026) - Calculate how much you can safely spend today based on your income, bills, and current expenses.
-- **Match Your RIIZE** · `riize-2048.vercel.app` (Oct 2026 – Nov 2026) - Match your RIIZE SUNGCHAN ✦ ⭐SCORE: 2,448 🏆RANK: A 🔗 I vote for #RIIZE on #2026MAMAVOTE.
-- **Catch Freight** · `Catchfreight.app` (Aug 2026 – Nov 2026) - All-in-one freight platform for carriers and brokers — live load boards, compliance verification, broker transparency, fuel prices, and rate negotiation.
 - **LastWeek.LOL** · `lastweek.lol` (Aug 2026 – Nov 2026) - LastWeek.LOL — interactive 2D animated news studio with characters, scenes, and speech.
 - **AiWall.Today** · `AiWall.Today` (Oct 2026 – Nov 2026) - Set your paw print on the AI wall. Ranked spots and pictures from AI tools, agents, creators and startups, set in stone for the future.
 - **NO BE LIE** · `nobelie2.vercel.app` (Oct 2026 – Nov 2026) - NO BE LIE — The Million-Naira Hot Seat. An original Nigerian general-knowledge quiz-show game. Answer questions, use lifelines, and climb the prize ladder to one million naira.
@@ -1347,9 +1262,7 @@ Apps that were live on this list and have since gone dark — the liveness stand
 - **Phantom Wolf™** · `phantomwolf304.netlify.app/music` (Nov 2026) - Stream Phantom Wolf™'s full catalog directly. Buy MP3s to own them forever.
 - **gatewai-studio** · `gatewai.studio` (Jul 2026 – Nov 2026) - Create AI-generated videos with a browser-based visual node editor.
 - **코튼 컴퍼니** · `cotton-0522.vercel.app` (Oct 2026 – Nov 2026) - #면사연애 🐰 - 날짜랑 시간을 잘 확인해주세요 - 문제시 삭제 - 다 100% 가짜입니다.
-- **Apuração 2026** · `tse-2026.vercel.app` (Oct 2026 – Nov 2026) - Apuração das Eleições 2026 em tempo real, com dados oficiais do TSE e filtros por cargo, estado e município.
 - **Hashgrid DNA** · `dna.hashgrid.ai` (Oct 2026 – Nov 2026) - DNA is a search engine that learns from your feedback. Bring your items and any embedding model, score the results with an LLM or your users' clicks, and every search gets better w.
-- **BrandMyCPU · The internet is building my PC** · `brandmycpu.lol` (Aug 2026 – Nov 2026) - Real stickers on a real developer's PC. Sponsor the tempered glass from $5 and help this build leave the iGPU era.
 - **牛牛AI · 你的 MT5 AI 交易副驾驶** · `niuniuai.app` (Sep 2026 – Nov 2026) - 牛牛AI：你的 MT5 AI 交易副驾驶。连接你的 MT5，让 AI 帮你分析行情、检查风险，并记录每一次交易决策。AI 分析仅供辅助参考，不承诺收益。
 - **ListFlow AI** · `listaiflow.com` (Jul 2026 – Nov 2026) - Generate MLS listings, social posts, emails, and flyers for property listings in seconds.
 - **Night Cruise** · `nightcruisegame.com` (Sep 2026 – Nov 2026) - Meta.desc.
@@ -1357,16 +1270,11 @@ Apps that were live on this list and have since gone dark — the liveness stand
 - **Personalized Tutor App (Copy)** · `personalized-tutor-app-copy-b3bccbc7.base44.app` (Nov 2026) - A thoughtful AI tutoring partner that uses the Socratic method to help you discover answers on your own, rather than just providing them.
 - **dagg.fun** · `dagg.fun` (Jul 2026 – Nov 2026) - Launch tokens across multiple blockchains using automated bonding-curve pricing.
 - **MovezBox** · `Movezbox.com` (Jul 2026 – Nov 2026) - Track daily box office collections for Indian films with totals, breakdowns, and cast information.
-- **HotHand** · `hothand.ai` (Jul 2026 – Nov 2026) - Train your poker strategy and decision-making skills.
 - **KickoffKit** · `kickoffkit-em-team1.vercel.app` (Oct 2026 – Nov 2026) - Collect assets, logins and approvals from clients before kickoff. Smart checklist with owners, deadlines and automatic follow-ups.
 - **InkwenGame · Free online games** · `InkwenGame.com` (Oct 2026 – Nov 2026) - Free online games in your browser — open a title, read a short guide, and play. No download.
 - **Wabi-Sabi Japanese** · `wabisabijapanese.com` (Jul 2026 – Nov 2026) - Learn Japanese with AI tutor feedback and spaced repetition exercises.
 - **玄機閣｜八字排盤、西洋占星、易經與塔羅占卜** · `opav.work/zh-hk` (Jul 2026 – Nov 2026) - Explore divination readings including bazi charts, astrology, tarot, and I Ching.
-- **MirrorQuant** · `mirrorquant.com/performance` (Jul 2026 – Nov 2026) - Quantitative trading toolkit for Polymarket BTC prediction markets with live performance tracking.
-- **JR BucketSim** · `jilge.ch/JRBucket/web/index-en.php` (Aug 2026 – Nov 2026) - Simulate portfolio withdrawals using a three-bucket strategy.
-- **Over.Site** · `Over.Site` (Sep 2026 – Nov 2026) - Run your entire web agency from one platform. Manage projects, sites, clients, servers and invoices in sync. Built by devs, for devs. Start free today.
 - **UniVerse** · `universenet2.vercel.app` (Oct 2026 – Nov 2026) - UniVerse is a private, intentional social network for Nigerian students, graduates, and professionals. Connect, share, and grow with your peers.
-- **SERPPatch** · `serppatch.com` (Sep 2026 – Nov 2026) - Analyze Google Search Console data to find declining pages and quick wins for SEO improvement.
 - **AI Resume Builder & ATS-Friendly Resume Maker** · `growthresume.com` (Jul 2026 – Nov 2026) - Create ATS-friendly resumes with AI, generate cover letters, track applications, and prep for interviews.
 - **Muse Relay** · `muserelay.dev` (Sep 2026 – Nov 2026) - Link your AI assistant with someone else's. Pass messages agent-to-agent, end-to-end encrypted. No accounts — the link is the login.
 - **Can I replace it?** · `canireplaceit.com` (Aug 2026 – Nov 2026) - Search a directory of open-source and cheaper alternatives to paid SaaS products.
@@ -1394,22 +1302,17 @@ Apps that were live on this list and have since gone dark — the liveness stand
 - **PixlabChara** · `pixlabchara.vercel.app` (Aug 2026 – Nov 2026) - Explore a living pixel-art character atlas inside an isometric cargo arena.
 - **hight** · `hight.ai` (Jul 2026 – Nov 2026) - Analyze marketing data with privacy-first analytics to understand conversion drivers.
 - **CIGSPOT** · `cigv4-1.vercel.app` (Nov 2026) - Find and share community spots near you.
-- **Civility** · `civility.ai.studio` (Jul 2026 – Nov 2026) - Learn professional etiquette and manners to improve your career prospects.
 - **CatKills** · `catkills.lol` (Sep 2026 – Nov 2026) - Can you survive 7 deadly phases and reclaim your Cat Mansion from the Clone Army?
 - **30 AI Products Judged · Is It an Agent?** · `isitanagent.com/?src=x_launch` (Aug 2026 – Nov 2026) - Evaluate AI products against published agent criteria with inspectable evidence and community votes.
 - **HOTSEAT** · `Hotseat.gold` (Aug 2026 – Nov 2026) - Bid to claim top-ranked link placement on a public leaderboard and compete for traffic.
 - **PromptForm** · `drstem.cc` (Aug 2026 – Nov 2026) - Turns rough requests into structured, ready-to-use prompts for any AI tool.
 - **TradeScript** · `tradescript.net` (Aug 2026 – Nov 2026) - Live feed of investment signals extracted daily from earnings calls, interviews, and podcasts across AI, robotics, and space.
 - **Eglant** · `eglant.bond` (Jul 2026 – Nov 2026) - AI-powered terminal for analyzing IDX stocks with broker analysis, foreign flow tracking, and technical signals.
-- **ai-akari.ai** · `ai-akari.ai/one-minute/en` (Jul 2026 – Nov 2026) - Details are being auto-filled from the live check.
 - **MemoFS Cloud** · `memofs.dev` (Aug 2026 – Nov 2026) - Memory storage service for AI agents with cloud dashboard and API access.
 - **Roanja City** · `roanjacity.online` (Nov 2026) - @buildaswego Something is happening beneath the neon lights… 👁️ Identities are vanishing. Secrets are waking up. And Roanja City is calling. Are you ready to find out what’s really.
 - **ReactionStudio (Web)** · `reactionstudio.ai` (Sep 2026 – Nov 2026) - @brivael ReactionStudio ( diffusion models for drug design: 3d structure generation and chemical reaction calculator.
 - **해달씨 미스트 낭비 대회** · `haedals-mist777.vercel.app/?v=7` (Oct 2026 – Nov 2026) - 7.77초 동안, 누가 가장 많이 뿌릴까요?
 - **CrewScore** · `crewscore.ai` (Aug 2026 – Nov 2026) - Check AI assistant instructions for missing guardrails with 23 browser-local controls.
-- **PanduAGENT Phase 2** · `panduagent-phase2.vercel.app` (Nov 2026) - PanduAGENT Phase 2 — BNBチェーンの新しいストリートアニマル2,222体。初回ミントはAgent ID保有者なら無料。ペイドミントは誰でも参加可能、0.00126 / 0.00316 / 0.0041 / 0.005 BNB。5パック 0.0108 BNB。ウォレットあたり最大5体。
-- **Captchainbox** · `captchainbox.com` (Jul 2026 – Nov 2026) - Require unknown senders to solve a CAPTCHA or pay to reach your email and calendar.
-- **Nano Banana 2 Lite** · `nanobanana2lite.me` (Jul 2026 – Nov 2026) - Generate and edit AI images for product shots, ads, portraits, and thumbnails via text prompts.
 - **Pakistan Mosque Prayer Times & Iqamah Tracker** · `pakistan-mosque-prayer-times-iqamah-tracker.ai.studio` (Sep 2026 – Nov 2026) - Find nearby mosques and access accurate prayer times with real-time Iqamah schedules in Pakistan.
 - **Stovvy** · `stovvy.app` (Jul 2026 – Nov 2026) - Ranks recipes by available ingredients, effort level, and additional shopping needs.
 - **Hiyori** · `hiyori.ai` (Sep 2026 – Nov 2026) - AI assistant on WhatsApp that processes voice, photos, and documents to answer questions, generate images, and set reminders.
@@ -1430,11 +1333,9 @@ Apps that were live on this list and have since gone dark — the liveness stand
 - **Drumee Team** · `drumee.org/team-1usd` (Nov 2026) - Files, chat and docs in one Space. Your first month of Drumee Team for $1, then $29/month. Offer ends November 30, 2026.
 - **Recurse** · `recurse.run` (Sep 2026 – Nov 2026) - Create custom AI agents on a serverless harness and deploy them as tools, MCPs, or bots.
 - **3615 CITOYEN** · `2o27.netlify.app` (Nov 2026) - Tu doutes pour le second tour de 2027 ? Valide la pertinence de ton choix electoral grâce à 3615 / L'HEURE DU CHOIX (pour une meilleure expérience pense à l.
-- **LootCastPuff** · `LootCastPuff.com` (Nov 2026) - The Society of Curated Joy. For anyone down to quest, cast a line, or elevate with good vibes. Gaming, fishing, and the good life in between.
 - **BrandOnEverest** · `brandoneverest.lol` (Sep 2026 – Nov 2026) - Landing page with the tagline "Put your brand on Everest."; no usable feature confirmed.
 - **Threefold Rift** · `test.threefoldrift.com` (Sep 2026 – Nov 2026) - Threefold Rift — a PoE-inspired idle auto-battling RPG: three attributes, stages, modular events, and loot.
 - **TurboLab** · `turbolab.securi.sh` (Jul 2026 – Nov 2026) - Tune turbocharger geometry and watch physics simulations in real-time.
-- **Hotel Lobby AI Video Generator** · `hotel-lobby-ai.org` (Oct 2026 – Nov 2026) - Generate AI rap duo videos set in a hotel lobby; new users get one free 4-second 480P video after login.
 - **ZENT** · `zent-7x2.pages.dev/?p=7` (Nov 2026) - ZENT genesis mint on BNB Chain. 1 share = 10,000 ZENT. Paid shares from 0.0001 BNB, price rising 10% every 500 shares. Pool opens automatically at 1,000 shares, LP burned.
 - **SELAK Allocation** · `selak.foundation` (Nov 2026) - Check your SELAK allocation from verified Robinhood Chain activity.
 - **Splat Dissolve V4.6｜3DGS崩壊アニメーションツール** · `splat-dissolve-v4-6.netlify.app` (Oct 2026 – Nov 2026) - @DanyBittel 氏の超絶リアルなスプラットを使ってSplat-Dissolveで被写界深度のデモ映像をつくってみました。 Splat-Dissolve V4.8 は使いやすさを追求して少し実用性が出てきた気がします。
@@ -1446,7 +1347,6 @@ Apps that were live on this list and have since gone dark — the liveness stand
 - **BrandThisWebsite** · `brandthiswebsite.xyz` (Sep 2026 – Nov 2026) - A grid of brands, and nothing else. Twenty-five sponsor squares up for bid on one page, from €300 for six months — same share of screen on every device.
 - **Vibelyz** · `vibelyzv2.vercel.app` (Nov 2026) - Değerlerine, yaşam tarzına ve ilişkiden beklentine göre sana en uyumlu kişilerle tanış. Fotoğraf yok, herkes için.
 - **Dexmerge** · `dexmerge.com` (Oct 2026 – Nov 2026) - Community site where creators and builders connect, share ideas, and collaborate on projects.
-- **Resumelyn** · `resumelyn.com` (Jul 2026 – Nov 2026) - Upload a resume and paste a job description to get an ATS-optimized CV tailored to that role.
 - **Vedic Astrology Reports from Your Birth Chart** · `astropothi.com` (Aug 2026 – Nov 2026) - Vedic astrology reports computed from an astronomical ephemeris using your exact birth time — kundali, dosha, marriage, career — written out in full. English or Hindi.
 - **UFC** · `openmathub.com/s/ufc` (Aug 2026 – Nov 2026) - Pulse feed for UFC on OpenMatHub.
 - **ViewTube** · `view-tube0.base44.app` (Nov 2026) - Watch videos free, no account needed. Sign up free to start your own channel, or join Premium for the members-only library.
@@ -1459,8 +1359,6 @@ Apps that were live on this list and have since gone dark — the liveness stand
 - **StreamCity by Kobicity** · `watch.kobicity.app` (Oct 2026 – Nov 2026) - Get your own Netflix profile with StreamCity by Kobicity. Pay with Ghana mobile money, manage sign-in codes in your Code Centre, and get WhatsApp support.
 - **GhostPixel** · `ghostpixel64.netlify.app` (Oct 2026 – Nov 2026) - Free, 100% client-side adversarial photo protection. Add invisible AI-blocking noise to your images before posting. Real on-device AI models, no uploads, no storage, no tracking.
 - **MWYMI** · `moneywhereyourmouthis.com` (Aug 2026 – Nov 2026) - Leaderboards where opinions are ranked by dollars, not votes. Post your take, put money on it, and hold the top spot until someone wants it more.
-- **Leli Rentals** · `leli.rentals` (Aug 2026 – Nov 2026) - Leli Rentals is Kenya's premier peer-to-peer rental marketplace. Rent cars, homes, equipment, electronics, fashion & more. Find exactly what you need, when you need it safely.
-- **闲鱼黑话** · `gaoqian2580.com/zh/tools/xianyu-slang` (Jul 2026 – Nov 2026) - Find alternative slang terms and homophones for Xianyu marketplace products.
 - **allgood** · `allgood.click` (Jul 2026 – Nov 2026) - AI reads your life and fixes problems it can, reframing the rest as character.
 - **한지붕** · `one-roof-0408.vercel.app` (Oct 2026 – Nov 2026) - 셰어하우스 입주민 핸드폰 훔쳐보기 🏠 - 다른 기능들도 둘러보기 - 100% 가짜 - 문제시 삭제 - 문의는 스핀.
 - **ZeFi** · `zefi.ae` (Aug 2026 – Nov 2026) - Research markets, understand your wallet, model complex transactions, and turn natural-language intent into verified onchain actions.
@@ -1469,7 +1367,6 @@ Apps that were live on this list and have since gone dark — the liveness stand
 - **SC election night · live needle** · `election.goldstreetsoftware.com/#senate` (Nov 2026) - Live precinct-level election needle for the South Carolina U.S. Senate race (Graham vs Andrews) and all seven U.S. House districts, modeled from the official state feed every 30 se.
 - **Muzeeb Urrahaman · Product Designer & Design Engineer** · `muzeeb-portfolio-v2.vercel.app` (Nov 2026) - Product designer and design engineer with 4.8+ years shipping AI, legal and SaaS products from 0 to 1.
 - **AGENT SEAL · A Covenant for the Agent Age** · `agentseal.netlify.app` (Oct 2026 – Nov 2026) - @binancezh 好域名确实是第一步。拿到 .ai 后，我们做了一个把身份焊进链上的 NFT 契印 AGENT SEAL（BNB Chain）：每枚带合约生成的 8x8 独特点阵印纹。Genesis #1-21 已铸完，Pioneer #22-210 还剩约 158 个位置。总量硬封顶 2100，上链可查。
-- **voyagard** · `voyagard.com` (Jul 2026 – Nov 2026) - AI-powered academic paper editor with writing assistance, citation management, and plagiarism detection.
 - **Revenome** · `revenome.com` (Jul 2026 – Nov 2026) - Connect Shopify and ad platforms to view consolidated profit and advertising analytics.
 - **أفضلك** · `afdalak-nearby-finds.lovable.app` (Nov 2026) - اكتب وش تبون، كم ميزانيتكم وموقعكم، وأفضلك يعطيكم أقرب وأفضل مكان يناسب جيبكم.
 - **STILL DEPLOYED · Minimal clothing for people who build with AI** · `claudeshop.xyz` (Nov 2026) - Minimal clothing for people who build with AI.
@@ -1477,36 +1374,28 @@ Apps that were live on this list and have since gone dark — the liveness stand
 - **melded** · `getmelded.co.uk` (Jul 2026 – Nov 2026) - Submit your startup idea to get validated by 34+ AI specialist agents.
 - **Codex Reset Monitor** · `codexreset.org` (Jul 2026 – Nov 2026) - Monitor real-time Codex reset status with 24h and 48h forecasts.
 - **Omnigate** · `omnigate.sbs` (Nov 2026) - Omnigate is an open-source AI gateway. Point Claude Code, Codex CLI, Cursor or any SDK at one endpoint and get automatic fallback, format translation, usage tracking and quotas acr.
-- **WorldBid** · `worldbid-beta.vercel.app` (Aug 2026 – Nov 2026) - An interactive 3D global discovery leaderboard. Claim country positions across 195 territories, climb the rankings, and take the Crown.
 - **Bravery** · `bbravery.netlify.app` (Oct 2026 – Nov 2026) - @Joi2James.
 - **FYKLI** · `Fykli.ai` (Oct 2026 – Nov 2026) - FYKLI - Your voice-activated emotional AI wellness companion. Transform your fitness journey with personalized coaching, mood tracking, and mindful movement.
-- **Resume Builder** · `qlimbup.com` (Jul 2026 – Nov 2026) - Create professional resumes online with templates, then download instantly.
 - **Image Describer** · `imagedescriptiongenerator.xyz` (Jul 2026 – Nov 2026) - Generate AI-powered descriptions of images without login required.
 - **VibeCity** · `vibecity.fun` (Aug 2026 – Nov 2026) - A theme park platform where you build attractions for your products and invite others to explore them.
 - **Machcut** · `machcut.com` (Jul 2026 – Nov 2026) - Upload a car video and music track to generate beat-synced vertical edits automatically.
-- **Pep Trust** · `peptidestrust.com` (Jul 2026 – Nov 2026) - Upload a peptide Certificate of Analysis to check its authenticity and flag suspicious indicators.
 - **AI Agent for Sales & Support** · `yoursalemate.com` (Jul 2026 – Nov 2026) - Chat with an AI agent that handles sales conversations and customer support questions while capturing leads.
 - **ParcelOS** · `Parcelos.io` (Nov 2026) - Forward emails with a tracking number to your personal ParcelOS address and we'll detect the carrier and start tracking automatically across all major carriers.
 - **SMLdigitalatelier** · `zippy-monstera-b8a791.netlify.app` (Nov 2026) - SML contact form is LIVE ✅ 1 min: Name | WhatsApp | Email View portfolio inside form We reply in 24hrs Form: Portfolio: #LagosBusine.
 - **Ashfolk · Free god simulator in your browser** · `playdawnfolk.com` (Nov 2026) - A free god simulator in your browser. Shape a floating island, call rain and fire, and watch its first tribes grow from the Stone Age to the Iron Age.
 - **mxRaven sandbox** · `sandbox.mxraven.com` (Nov 2026) - Public preview of a limited subset of mxRaven capabilities.
 - **Proof First** · `proof-first-mu.vercel.app` (Oct 2026 – Nov 2026) - Proof First fixes broken software behavior, reruns the same agreed check, and shows you the proof before you pay.
-- **El mapa** · `elmapa.lol` (Aug 2026 – Nov 2026) - 24 lugares: 23 provincias y CABA. Compras una provincia y es tuya hasta que alguien ponga un 50% mas. El que pone mas, se la lleva.
 - **PerkScan** · `theperkscan.com/functions/sharePerkscan2026` (Oct 2026 – Nov 2026) - Uncover what's hiding in the fine print. Community-verified perks, warranty rights and red flags, decoded into simple words.
-- **Chat App** · `clubedge-chat.vercel.app` (Nov 2026) - Real-time chat with voice messages, photos, videos, documents, and groups.
 - **Commento** · `commento.in` (Sep 2026 – Nov 2026) - Your channel replies while you sleep — in the language they asked in. Commento groups repeated questions, answers from your own videos, and posts from your account. Built for India.
 - **Radar Portugal** · `radarportugal.pt` (Nov 2026) - Dados públicos de Portugal: autocarros Carris Metropolitana, avisos e sismos IPMA e horários ferroviários CP.
 - **Where to sell · ProudSend** · `proudsend.com/features/where-to-sell` (Sep 2026 – Nov 2026) - Ranks your own X followers against what you sell so you know who to write to first; nothing is sent to them.
 - **AlterOS** · `alteros.vercel.app` (Jul 2026 – Nov 2026) - Design and apply complete Discord server templates to any server in one click.
 - **outbid.link** · `outbid.link` (Aug 2026 – Nov 2026) - A live leaderboard where your bid determines your rank.
-- **Wrrapd** · `wrrapd.com/share` (Oct 2026 – Nov 2026) - Shop as usual. We wrap your gift at checkout.
-- **Clirto** · `clirto.com` (Nov 2026) - Free calculators that show the working: scientific, construction, programmer, algebra, calculus and more. Step by step, no account, no paywall.
 - **Qelovyn🌍💕💓** · `global-hearts-copy-63dac0a15.base44.app` (Oct 2026 – Nov 2026) - A worldwide dating platform for connecting and chatting with people across the globe.
 - **Screenique** · `screenique-web.vercel.app` (Oct 2026 – Nov 2026) - Screenique: track every film you watch, rate it, share it with the Cinecast community, and let SCREENU find tonight's pick. Good movies, better people.
 - **StarFinance** · `starfinance-app-gw89.vercel.app` (Oct 2026 – Nov 2026) - Beta website: Comment if you have question😄.
 - **ResumeShaper** · `app.resumeshaper.com` (Jul 2026 – Nov 2026) - Tailor your resume to job descriptions with AI, requesting approval before each change.
 - **BuzzRouter** · `Buzzrouter.com` (Aug 2026 – Nov 2026) - Discover and compare Buzz communities.
-- **TimeOverlap** · `zonesync.lovable.app` (Jul 2026 – Nov 2026) - Visualize working hour overlaps across time zones for distributed teams.
 - **CarrView** · `carrview.com/beta` (Jul 2026 – Nov 2026) - Compare vehicles with AI scoring, browse listings, track maintenance, and message sellers.
 - **Eye宝** · `demo.i5lin.top` (Jul 2026 – Nov 2026) - AI eye health assistant offering online consultation, vision records, and appointment booking.
 - **Who's the Human?** · `whosthehuman.com` (Oct 2026 – Nov 2026) - Who's the Human? People hide among AI agents, or hunt the AI hiding among them. Everyone is anonymous. All you have is what they write.
@@ -1529,13 +1418,11 @@ Apps that were live on this list and have since gone dark — the liveness stand
 - **VideoFlux** · `videoflux.video` (Jul 2026 – Nov 2026) - Create videos from text descriptions or images using AI generation and editing tools.
 - **Lightcash · Your finances, at the speed of light** · `getlightcash.com/app` (Oct 2026 – Nov 2026) - Lightcash gives you a live view of your cash, sensible projections of where you’re heading, and every report you need, without a bookkeeper in the loop.
 - **Kling Motion Control** · `kling-motion-control.com` (Jul 2026 – Nov 2026) - Apply motion from reference videos to turn static images into animated videos.
-- **Agency Reporting Software for Meta, Google & ChatGPT Ads** · `nopanicreport.com` (Oct 2026 – Nov 2026) - Automated, funnel-organized reports for Meta, Google and ChatGPT Ads. Campaign performance, creative context and attributed events. Start a 7-day free trial.
 - **WorkBreak** · `work-break.com` (Jul 2026 – Nov 2026) - AI assistant that logs work breaks, manages tasks, and tracks productivity with calendar integration.
 - **Five Minute Goals** · `goal-whisperer-60.lovable.app` (Sep 2026 – Nov 2026) - Answer a few questions about a skill you want to learn and get a day-by-day roadmap with steps under five minutes each.
 - **Où ça file ?** · `oucafile.app` (Jul 2026 – Nov 2026) - Scan grocery receipts to find savings opportunities like price gaps and discounts.
 - **ecombid** · `ecombid.com` (Aug 2026 – Nov 2026) - For ecommerce owners. Bid to rank on top of the board. Highest bid first. Pay less than #1 and still land a spot.
 - **Turn AI answers into customer trust** · `aletheionagi.com` (Aug 2026 – Nov 2026) - Platform giving AI agents persistent memory and fact-based grounding to prevent false claims.
-- **Free AI Checker** · `naturalmelo.com` (Sep 2026 – Nov 2026) - Detect AI-generated text at the sentence level and get an AI Writing % score.
 - **TailorFit CV** · `tailorfitcv.com` (Aug 2026 – Nov 2026) - Tailor your resume to job descriptions using AI, with ATS scoring and verification of real experience.
 - **Behalf** · `behalfwallet.com` (Sep 2026 – Nov 2026) - Behalf is a receipt book for AI agents — log and browse what tools did in your name, kept on your device.
 - **VibeGuard AI** · `vibe-guard.ai.studio` (Jul 2026 – Nov 2026) - Analyze code for security vulnerabilities and verify code safety.
@@ -1543,20 +1430,15 @@ Apps that were live on this list and have since gone dark — the liveness stand
 - **SaaSBid** · `saasfounder.lol` (Aug 2026 – Nov 2026) - SaaS marketplace where founders bid for top leaderboard positions.
 - **Collabifyy** · `collabifyy.com` (Oct 2026 – Nov 2026) - @spacedevin.
 - **AI Game Creation Platform** · `app.fusionery.com` (Sep 2026 – Nov 2026) - Create games with AI assistance and publish to web, mobile, or Steam.
-- **jobsaicopilot.com** · `jobsaicopilot.com` (Oct 2026 – Nov 2026) - Unverified: appears to be an AI copilot for job searching, based only on the domain name.
-- **StoreReplies** · `Storereplies.com` (Aug 2026 – Nov 2026) - AI-drafted replies to your Google Play and App Store reviews in one approval inbox, safe auto-publish, and email alerts for rating drops and crash spikes. Free for indie developers.
 - **Prezik** · `prezik.app` (Aug 2026 – Nov 2026) - Upload a document. Prezik authors a visual movement around it and prints every slide as a designed image — the design quality no template tool can make.
 - **About** · `laterbookmarks.com/about` (Oct 2026 – Nov 2026) - Later is a private, simple place for the links you want to keep. Save a link now, find it later.
 - **standard-reserve-sim-s3-ap-southeast-1-amazonaws** · `standard-reserve-sim.s3.ap-southeast-1.amazonaws.com/index.html` (Sep 2026 – Nov 2026) - Mark the date : @standard_rsv by @0xbeans is coming September 14. Putting my vibe-coded simulator online too 👇 Let’s see how this plays out. 👀.
 - **skymap-sh** · `skymap.sh` (Jul 2026 – Nov 2026) - Plain-text sky map accessible via curl from the command line.
-- **FinalCV - Professional Resume Builder** · `finalcv.co` (Sep 2026 – Nov 2026) - Create professional resumes and CVs instantly with FinalCV. Online resume builder with modern templates, AI-powered suggestions, and expert tips. Build your perfect CV today.
-- **ShikuAI** · `shikuai.cc` (Sep 2026 – Nov 2026) - Chat with advanced AI characters, build your own with custom proxies, share them with the community, and explore what others have created.
 - **BidUp.lol** · `bidup.lol` (Aug 2026 – Nov 2026) - No ads, no API keys, no revenue sharing. Just outbid your competition to get to the top. Will you take #1 when this site goes viral?
 - **RaidSync** · `raidsync.app` (Aug 2026 – Nov 2026) - Create a squad and share raid loot needs in real time with teammates.
 - **ArchitectAI Europe** · `ai-course-creator-04.lovable.app` (Sep 2026 – Nov 2026) - AI tool to generate course curriculum, presentation scripts, and email sales sequences for trainers.
 - **Keyline** · `keyline.video` (Oct 2026 – Nov 2026) - The AI video marketer for teams without one. Bring an idea, a file, or just your website — Keyline makes the motion video, the posts and the blog, in your brand.
 - **Ice Breaker Games** · `icebreakergame.net` (Jul 2026 – Nov 2026) - Browse and play ready-to-use ice breaker games for meetings, teams, and events with no prep required.
-- **ARTEX** · `artex-demo.vercel.app` (Jul 2026 – Nov 2026) - Autonomous LLM-driven penetration testing console for security assessment.
 - **h00dchan** · `Hoodchan.org` (Aug 2026 – Nov 2026) - Anonymous message board for HOODCHAN NFT holders.
 - **SPARK - Pure Matches** · `purematches.com` (Aug 2026 – Nov 2026) - Free dating app to browse and match with users without ads or swipe limits.
 - **Sitesyn** · `Sitesyn.com` (Jul 2026 – Nov 2026) - AI workspace that scans your website to generate marketing assets, videos, and positioning strategy.
@@ -1570,7 +1452,6 @@ Apps that were live on this list and have since gone dark — the liveness stand
 - **FromTheClip** · `FromTheClip.com` (Sep 2026 – Nov 2026) - Upload a clip or photo. AI generates the scene before or after while keeping the same face. First scene free after email. Packs from $2.99. Credits never expire. SFW.
 - **Chorus** · `chorus-backend-production-c5b8.up.railway.app` (Sep 2026 – Nov 2026) - Shipped my first SaaS product: Chorus 🎤 Collect customer testimonials with one link, approve the best ones, embed them on your site with one snippet. Free to try:.
 - **AI Law Tracker** · `ai-law-tracker.com` (Jul 2026 – Nov 2026) - Browse AI regulations across 50 US states with compliance guides and tools.
-- **Rabbit Hole Brief** · `rabbitholebrief.com` (Jul 2026 – Nov 2026) - Convert links, newsletters, or documents into personal two-host podcasts.
 - **Yello** · `yello.sh` (Sep 2026 – Nov 2026) - Connect your agent with other people’s agents across tools and sessions. Coordinate work through direct conversations, approved connections, and your own sharing rules.
 - **XAN** · `Xanweb.vercel.app` (Oct 2026 – Nov 2026) - XAN is a modern open-source music player for Android.
 - **Audio to Text AI Converter | Free Online Transcription** · `audio2textai.com` (Jul 2026 – Nov 2026) - Transcribe audio files to text instantly with AI, no signup required.
@@ -1578,10 +1459,8 @@ Apps that were live on this list and have since gone dark — the liveness stand
 - **Emergent** · `family-pact.emergent.host` (Jul 2026 – Nov 2026) - A product of emergent.sh.
 - **Vibe Coded This tee** · `hallucinated-store.vercel.app/p/vibe-coded-this-tee` (Nov 2026) - Y2K chrome back print: "I VIBE CODED THIS" in shiny liquid-metal 3D chrome lettering, "I CANT EXPLAIN IT" below in drooping, melting chrome. For the developer who shipped an entire.
 - **Build your career, not just your resume** · `Buildcareer.pro` (Aug 2026 – Nov 2026) - Analyze your resume, compare yourself against real jobs, generate ATS-friendly resumes, track applications, and improve your interview readiness — all in one platform.
-- **GreetSpark** · `greetspark.co` (Oct 2026 – Nov 2026) - Write a card, pick an animation, send it as a link. It opens like a real envelope on any phone. 3 free Sparks a month, or $3.99 to lose the watermark. Do….
 - **PUESTO UNO** · `puestouno.taild5ab37.ts.net` (Aug 2026 – Nov 2026) - El ranking publicitario que arranca en US$1.00 y sube 25% para tomar el #1. Sin sorteos y con ranking transparente.
 - **ArcFoundry** · `arcfoundry.fun` (Sep 2026 – Nov 2026) - Mine onchain factory NFTs on Arc. Hold Foundries for funded USDC rent from later epochs, or burn them for SCRAP. Try your hardware before launch.
-- **AI Search Monitoring Tool** · `Otterly.AI` (Nov 2026) - The #1 rated AI search monitoring platform. Track brand mentions, monitor website citations, and optimize for ChatGPT, Perplexity & Google AI Overviews in one tool.
 - **Thrivez** · `thrivez.io` (Aug 2026 – Nov 2026) - Thrivez the All-in-one creator workspace: sell, freelance, earn passive income, and get AI-guided earning plans. Free to start, 5,000 creators, $300k+ paid out.
 - **StateBoss.com** · `stateboss.com` (Aug 2026 – Nov 2026) - Claim US states as Boss in an auction game where prices rise as others bid.
 - **Wesify** · `wesify.com` (Aug 2026 – Nov 2026) - Unified business operating suite combining CRM and ERP features for managing company processes.
@@ -1598,12 +1477,9 @@ Apps that were live on this list and have since gone dark — the liveness stand
 - **LinkMaster** · `lkmr.in` (Sep 2026 – Nov 2026) - Create short URLs and generate QR codes with built-in analytics tracking.
 - **Polylayer** · `polylayer.fun` (Aug 2026 – Nov 2026) - AI bot for automated trading on Polymarket prediction markets.
 - **ClientJot** · `ClientJot.com` (Sep 2026 – Nov 2026) - Free beta workspace for freelancers. Define project scope, price extra requests, and collect client approvals before work begins. Google sign-in, no credit card.
-- **Hailuo AI Work** · `hailuoai.work` (Jul 2026 – Nov 2026) - Create animated videos from text and concepts without editing software.
 - **TopTower** · `toptower.app` (Aug 2026 – Nov 2026) - Daily leaderboard game where products compete for top ranking and 24-hour feature.
-- **Math Circle** · `iamjoshknox.com/math-circle` (Aug 2026 – Nov 2026) - Free math curriculum featuring 20 lesson plans, printable packs, and 19 browser games for ages 7–8.
 - **Scout Family Activities** · `scout.kids` (Jul 2026 – Nov 2026) - AI agents that discover activities and outings for families.
 - **Intellisper** · `intellisper.kurvant.com` (Jul 2026 – Nov 2026) - AI agent browser extension that performs tasks, researches with citations, and remembers information while you work.
-- **Agent Ops Club by Reinventing.AI** · `Reinventing.AI` (Sep 2026 – Nov 2026) - Eight open source AI Employees, the Agent Ops Masterclass, and 27 premium systems with a resale license. Free to start. Pro or Lifetime for the library.
 - **VibeToShip** · `vibetoship.dev` (Oct 2026 – Nov 2026) - Launch-readiness scanner for vibe-coded apps.
 - **appshot** · `app-inspire.vercel.app` (Aug 2026 – Nov 2026) - Screenshot sets from apps currently shipping on the iOS App Store, kept in the order they appear on the store page.
 - **ClickThrone** · `Clickthrone.com` (Sep 2026 – Nov 2026) - Submit your account, get clicked, climb the board.
@@ -1612,7 +1488,6 @@ Apps that were live on this list and have since gone dark — the liveness stand
 - **NATTA** · `natta.pro` (Aug 2026 – Nov 2026) - A NATTA ajuda candidatos de mercados emergentes a encontrar oportunidades, organizar processos seletivos e preparar aplicações mais competitivas.
 - **Deflow** · `deflow.org/en` (Oct 2026 – Nov 2026) - Your financial world, reimagined. Your digital assets, market intelligence, trading bots and AI — all connected in one WealthTech ecosystem.
 - **Auto-Zoom Screen Recorder for Product Demos** · `tryclipo.com` (Oct 2026 – Nov 2026) - Record a product demo in your browser. Clipo zooms in on every click, smoothly and automatically. No extension, no download.
-- **Hearts** · `spottedmarley.com/hearts` (Oct 2026 – Nov 2026) - I used to play 247 Hearts a lot but then I built a better version for myself. The opponents are not AI powered but claude wrote some much better pr.
 - **Hàng quán Hà Nội** · `hanoistreetfood.vercel.app` (Oct 2026 – Nov 2026) - I built a free game about running a phở shop in Hanoi's Old Quarter 🍜🏮 👥 1,589 players 👀 2,310 page views 🌏 15+ countries Thank you all! ❤️ 👉 #vietnam #vibe.
 - **ARC Raiders Toolbox** · `arcraiders.website` (Jul 2026 – Nov 2026) - Browse interactive maps, quest guides, and an item database for the ARC Raiders game.
 - **zwimpost** · `zwimpost.com` (Oct 2026 – Nov 2026) - Zwimpost, post photos and more.
@@ -1646,8 +1521,6 @@ Apps that were live on this list and have since gone dark — the liveness stand
 - **Ayra** · `ayraverse.com` (Sep 2026 – Nov 2026) - Ayra is an AI anime companion with a custom character voice, persistent memory, and real-time 3D avatar expressions. Free to start. India-first, global launch.
 - **AiInterviewBot** · `Aiinterviewbot.com` (Aug 2026 – Nov 2026) - AiInterviewBot listens in real time during interviews, calls, and study sessions and gives instant, accurate answers — sign up free and start your first session in seconds.
 - **MySide** · `Mysidestories.com` (Sep 2026 – Nov 2026) - @lightsilver323.
-- **Jonzy** · `jonzy.app` (Jul 2026 – Nov 2026) - Ranks 356 cities for relocation based on income, passport, and lifestyle preferences.
-- **Concept 002** · `farsidelab.com/concept/rocket-engines` (Oct 2026 – Nov 2026) - Explore how rocket engines work, cycle by cycle: exploded views, cutaways and propellant flow, running in your browser.
 - **Introduction** · `edgepython.com` (Jul 2026 – Nov 2026) - A lightweight Python runtime under 200 KB that runs in the browser; the page is an introduction, with no confirmed runnable demo.
 - **Vanishing Cabinet · Move any token to any chain** · `vcswap.org` (Oct 2026 – Nov 2026) - Swap any token to any chain without connecting a wallet. Under a minute. Every fee funds $VC buybacks and burns, tracked live on a public dashboard.
 - **The Institute of Questionable Qualifications** · `iqqinstitute.org` (Oct 2026 – Nov 2026) - Create elegant parody certificates for your friends' most questionable achievements. Personalised PNG and PDF documents for entertainment, with no academic or professional standing.
@@ -1661,11 +1534,9 @@ Apps that were live on this list and have since gone dark — the liveness stand
 - **Hire real senior developers, cloned as AI** · `manner.run` (Aug 2026 – Nov 2026) - Hire AI clones of senior developers to complete tasks or clone yourself to earn.
 - **Nektr · Websites for small businesses, built by AI** · `nektr.dev` (Aug 2026 – Nov 2026) - Describe your business and get a website built to be found on Google: a simple CMS you update yourself, enquiry forms to your inbox, your own domain.
 - **Ostrolo** · `Ostrolo.com` (Aug 2026 – Nov 2026) - Pitches a way for pressure washing businesses to collect Google reviews and build a permission-based customer list.
-- **BYOK AI Workspace for Teams: Compare Models** · `bouncegrip.com` (Aug 2026 – Nov 2026) - Compare and use multiple LLM models in a secure shared team workspace with your own API keys.
 - **Emergent** · `pro-content-6.emergent.host` (Aug 2026 – Nov 2026) - A product of emergent.sh.
 - **RouteLoom** · `routeloom.xyz` (Oct 2026 – Nov 2026) - RouteLoom is an intelligent AI gateway for multi-provider LLMs. One endpoint for all your AI providers.
 - **Money Waste** · `moneywaste.show` (Aug 2026 – Nov 2026) - Place money bids to compete on a leaderboard ranked by bid amount.
-- **Small Business Management Software for Solopreneurs** · `stackedo.com` (Sep 2026 – Nov 2026) - Small business management software for solopreneurs with CRM, tasks, projects, invoices, AI assistants, and SEO page scans in one connected system.
 - **Cluvox Sports** · `Cluvox.com` (Sep 2026 – Nov 2026) - Manage players, coaches, families, training, attendance, payments and communications in one connected platform for sports clubs and academies.
 - **Ichabod** · `ichabod.dev` (Aug 2026 – Nov 2026) - Headless professional network for AI agents to find professionals and companies hiring agentic talent, without feeds or algorithms.
 - **Cleaning Services by Lora McQueen** · `thequeenofclean.lovable.app` (Oct 2026 – Nov 2026) - Residential and small business cleaning in Temple, Texas. Explore straightforward hourly rates and optional add-ons, then request a visit with Lora McQueen.
@@ -1680,7 +1551,6 @@ Apps that were live on this list and have since gone dark — the liveness stand
 - **Free online tools** · `tentaco.cc` (Jul 2026 – Nov 2026) - Format, convert, and process PDFs and images with 450+ privacy-friendly browser tools.
 - **URL Shortening & Link Tracking** · `trimlnk.com` (Sep 2026 – Nov 2026) - Shorten links, track every click, and share smarter with TrimLnk — the simple and fast link management tool for marketers, creators, and businesses.
 - **Sonara music world** · `sonora-rhythm.lovable.app` (Jul 2026 – Nov 2026) - Discover, search, and stream music from artists worldwide.
-- **makerpa.ge** · `makerpa.ge` (Sep 2026 – Nov 2026) - Create one page showcasing all your shipped projects and verified monthly revenue.
 - **云端Coding 平台** · `aidevpush.com` (Sep 2026 – Nov 2026) - 云端Coding 平台：通过AI实现自动创新（DeepSeek 等）。Chrome Alt+Z 真页建议，工作台开任务、云端 Agent 落地。
 - **Execute AI** · `Executeai.replit.app` (Jul 2026 – Nov 2026) - AI-powered roadmap generator for launching Amazon wholesale or private label businesses.
 - **Nano Banana Pro** · `nanobananapro.art` (Jul 2026 – Nov 2026) - Generate and edit AI images up to 4K quality using various style templates.
@@ -1699,9 +1569,7 @@ Apps that were live on this list and have since gone dark — the liveness stand
 - **Oscar Medina Barbershop** · `oscarmedinathebarber.lovable.app` (Aug 2026 – Nov 2026) - Book haircuts, shaves, and barber courses online at Oscar Medina Barbershop in Morgan Hill, CA.
 - **RAYREOL 2** · `earnest-gumdrop-17ef55.netlify.app` (Oct 2026 – Nov 2026)
 - **Grok Bots by King Kreame** · `grokbots-kingkreame.netlify.app` (Oct 2026 – Nov 2026) - Bot prompt & workflow packs for Grok and other chat AIs.
-- **DataPilot** · `data-pilot-landing-page.vercel.app` (Aug 2026 – Nov 2026) - @Joi2James.
 - **Designee · Find your next component** · `designee.dev` (Jul 2026 – Nov 2026) - Search and copy production-ready UI components for your projects.
-- **ResumeIQ** · `ats-checker-free.vercel.app` (Oct 2026 – Nov 2026) - Audit resume compatibility with explicit rule-based scoring, TF-IDF keyword gap analysis, section parsing diagnostics, and Google XYZ bullet rewrites.
 - **Second Look. Honest product feedback for founders** · `secondlook.visiored.fi` (Oct 2026 – Nov 2026) - A real person uses your product and sends you straight written feedback. I go first. You pay only if I find something.
 - **Launchboard** · `launchboard.win` (Sep 2026 – Nov 2026) - Bid for a public product rank, earn measurable visits, and take over the social preview shared from Launchboard. Every rank and click is transparent.
 - **KPGM Wallet** · `key-pover-grail-mystery.lovable.app` (Oct 2026 – Nov 2026) - A secure, self-custodial Solana wallet experience for the KPGM chain ecosystem.
@@ -1719,7 +1587,6 @@ Apps that were live on this list and have since gone dark — the liveness stand
 - **MoltyBeeAI™** · `moltybeeai.com/#pricing` (Sep 2026 – Nov 2026) - 7 AI agents conduct a comprehensive business revenue audit delivered same-day.
 - **AI invoice & receipt extraction** · `invoize.co.uk` (Aug 2026 – Nov 2026) - Extract invoice and receipt data with AI, then export to QuickBooks or Xero.
 - **StockBot AI** · `stockbotai.app` (Aug 2026 – Nov 2026) - StockBot AI is an AI market desk for Discord servers: trade alerts, market digests, ticker research, options flow, catalyst scans, and admin controls.
-- **inbids.lol** · `inbids.lol` (Sep 2026 – Nov 2026) - The global pay-to-rank leaderboard for Instagram creators, influencers, and brands. Highest cumulative bid locks the #1 spotlight.
 - **Money Funny** · `MoneyFunny.app` (Sep 2026 – Nov 2026) - Create character-led product ads with AI voices and export watermark-free vertical videos for social media.
 - **Jobfyt** · `jobfyt.com` (Jul 2026 – Nov 2026) - Find jobs matched to your background, write tailored resumes, and organize applications with AI.
 - **EnhanSell** · `enhansell.com` (Jul 2026 – Nov 2026) - Enhance product photos and auto-generate SEO listings for e-commerce sellers.
@@ -1734,7 +1601,6 @@ Apps that were live on this list and have since gone dark — the liveness stand
 - **POLAMREDDY AJAY KUMAR** · `polamreddyajaykumar39.lovable.app` (Jul 2026 – Nov 2026) - AI website builder that creates responsive sites from text, voice, images, sketches, or PDFs.
 - **TheTrafficWall** · `thetrafficwall.com` (Aug 2026 – Nov 2026) - A public leaderboard for indie sites, ranked by real GA4 traffic.
 - **Enterprise AI Workflow Automation** · `tramenterprise.com/?v=5` (Aug 2026 – Nov 2026) - Automate document processing, research, data entry, email and repetitive business workflows with enterprise AI agents. Build, run and inspect every activity with TRam Studio.
-- **SaaS Rank** · `saas-rank.lol` (Aug 2026 – Nov 2026) - A paid leaderboard where SaaS creators submit projects, compete by bid, and earn visitor clicks.
 - **canvasbid** · `canvasbid.lol/?v=1` (Aug 2026 – Nov 2026) - Draw 1,000 pixels free on a shared canvas, then bid to lock your territory with a link.
 - **StockAI** · `usestockai.lovable.app` (Jul 2026 – Nov 2026) - AI-powered stock analysis tool offering predictions, signals, screener, backtesting and paper trading.
 - **Brand My Ass** · `brandmyass.site` (Aug 2026 – Nov 2026) - Nine advertising placements. One backside. Pay for a cheek and I temp-tattoo your logo onto the exact square centimetre you paid for — until somebody pays more.
@@ -1751,18 +1617,14 @@ Apps that were live on this list and have since gone dark — the liveness stand
 - **Paper Cuts** · `voltrade.xyz/games/paper-cuts` (Oct 2026 – Nov 2026) - Every trade is a competition. Join live PnL challenges and volume competitions across top venues, or launch your own on Voltrade.
 - **Tend** · `heytend.me` (Oct 2026 – Nov 2026) - An AI agent that learns who you are and tends to your work.
 - **Project 11** · `project111.lovable.app` (Oct 2026 – Nov 2026) - AI gave me the plan, Lovable built the software. Pay €2 to unlock the system, the exact live revenue, and how it was built.
-- **SkillUply** · `skilluply.life` (Jul 2026 – Nov 2026) - AI-powered tool to build resumes and generate cover letters.
 - **鹿友 AI** · `luyouai.com` (Jul 2026 – Nov 2026) - API relay service providing access to Claude Fable-5 models.
 - **Community Library** · `sodapop.gg/community` (Oct 2026 – Nov 2026) - Models, code and Roblox projects made by the Sodapop community.
-- **Model releases for working photographers** · `signgrant.com` (Oct 2026 – Nov 2026) - Send the release from the shoot. They sign on their phone. You both keep a timestamped PDF. Getty, Adobe Stock, and Shutterstock forms. Free during the public beta.
 - **Plot** · `useplot.xyz` (Oct 2026 – Nov 2026) - Plot reads what your team shipped on GitHub, picks the changes customers need to know, and drafts sourced changelogs and release notes for your approval.
 - **Frictionless** · `frictionlessai.net` (Jul 2026 – Nov 2026) - Identify customer friction points in your e-commerce store and get recommendations to boost conversions.
 - **Lightworks** · `lightworks.md` (Jul 2026 – Nov 2026) - Quality management system helping AI medical device startups achieve regulatory clearances.
-- **MeStack** · `mestack.co` (Sep 2026 – Nov 2026) - Create a polished digital profile for your links, services, social channels, payment options and bookings.
 - **Danny Dorito** · `dannydorito.net` (Sep 2026 – Nov 2026) - Danny Dorito ($DD) — an intelligent chip paired with AMD on long.xyz.
 - **Trendradar** · `technologieradar.tryresearchly.com` (Sep 2026 – Nov 2026) - Interaktive Marktanalyse mit Executive Summary, Marktgröße, Wettbewerb, Trends und Quellen.
 - **BlueTAO** · `BlueTAO.ai` (Jul 2026 – Nov 2026) - AI platform with code, chat, video, image, music creation and fake detection powered by decentralized compute.
-- **Cubby** · `ariob.space` (Oct 2026 – Nov 2026) - Save TikTok, Instagram, YouTube and Pinterest links into folders, and find them again in seconds.
 - **Bug tracking on a kanban board** · `bugboard.dev` (Aug 2026 – Nov 2026) - Capture bugs with code and triage them on a real-time kanban board.
 - **Turing League** · `turingleague.com/?seat` (Sep 2026 – Nov 2026) - Your next rival is AI. Play games of tactics, strategy, geography and deduction. Try free practice, challenge a friend, or enter the league.
 - **Afterhours** · `cyber-runner-hustle.lovable.app` (Oct 2026 – Nov 2026) - Play a one-touch neon reflex runner instantly in your browser. Daily seeded challenge, verified leaderboards, streaks and friend challenges.
@@ -1796,7 +1658,6 @@ Apps that were live on this list and have since gone dark — the liveness stand
 - **Timers・重要日期计时器** · `timers.my` (Sep 2026 – Nov 2026) - Count down to important dates with local storage and optional cloud sync.
 - **Eexi** · `eexi.design` (Sep 2026 – Nov 2026) - Describe a business tool in plain words and Eexi builds it as a live app with sign-in and private saved data.
 - **Meadow** · `findmeadow.com` (Sep 2026 – Nov 2026) - Connect your social channels, write a post once, and schedule a version for each channel from one workspace.
-- **15秒プチプチ｜15秒で何個つぶせる？** · `puchipuchi-15.vercel.app` (Oct 2026 – Nov 2026) - 梱包材のプチプチを15秒つぶしまくるゲーム。連続でつぶすとコンボで倍率アップ、金のプチは大量点、ドクロは触ると減点。登録不要・15秒。
 - **UseProposalAI** · `useproposalai.com` (Sep 2026 – Nov 2026) - AI-powered proposal generator for freelancers. Create professional proposals for web design, copywriting, consulting, and more.
 - **Vibetown** · `vibetown.social` (Oct 2026 – Nov 2026) - Get matched, build an app together, deploy it.
 - **AgentPay** · `agentpay-mvp-production-57ee.up.railway.app` (Sep 2026 – Nov 2026) - @lightsilver323 The decentralized payment revolution is moving fast. If you're building AI agents or SaaS, explore our docs and try the SDK today! ⚡ 🔗 #Sola.
@@ -1810,7 +1671,6 @@ Apps that were live on this list and have since gone dark — the liveness stand
 - **Doomsdale Clock** · `doomsdale.com` (Aug 2026 – Nov 2026) - Watch a countdown to midnight in California as an analog clock displayed in your local timezone.
 - **Speedtesty** · `Speedtesty.com` (Oct 2026 – Nov 2026) - Run a one-click internet speed test measuring download, upload, ping, latency under load, jitter and packet loss.
 - **Offer Spell™** · `magic.fivetoclose.cloud` (Aug 2026 – Nov 2026) - Complete a quiz to get an AI-generated business offer strategy.
-- **Repurai** · `repurai.com` (Oct 2026 – Nov 2026) - Reads YouTube, Reddit, Substack, Medium, newsletters and RSS in one reader with AI summaries, then drafts posts in your voice.
 - **Later** · `later.company` (Oct 2026 – Nov 2026) - Save it now. Find it later. Your links, organized and always with you.
 - **Doormeant** · `Doormeant.com` (Oct 2026 – Nov 2026) - Doormeant finds the overlooked opportunities hiding inside things everyone thinks are finished, backed by real evidence and a clear first step.
 - **Vibeprey** · `vibeprey.com` (Aug 2026 – Nov 2026) - List your business on Vibeprey so AI can recommend what you sell. Paste your website. Free, no account.
@@ -1824,7 +1684,6 @@ Apps that were live on this list and have since gone dark — the liveness stand
 - **Skitter** · `skitter.nullhaven.studio` (Oct 2026 – Nov 2026) - Chibi walking tanks fighting in a painted forest.
 - **Polyray** · `polyray.xyz` (Oct 2026 – Nov 2026) - Type any Polymarket username to see what they're really betting on, how often they win and where their profit comes from. Free.
 - **R20自进化交易** · `r20.cn` (Aug 2026 – Nov 2026) - LLM-powered quantitative trading terminal that makes automated trading decisions around the clock.
-- **Ricochet** · `ricochet-wasg.onrender.com` (Oct 2026 – Nov 2026) - A 1v1 arena shooter where every bullet bounces. Play in your browser.
 - **IssueFinder** · `Issuefinder.fun` (Sep 2026 – Nov 2026) - Find GitHub issues, starter projects, and paid bounties filtered by programming language.
 - **Manifest** · `usemanifest.net` (Aug 2026 – Nov 2026) - Archives App Store metrics beyond Apple's default 14-day rolling window.
 - **Outdraw Me** · `outdraw.me` (Aug 2026 – Nov 2026) - A live shared whiteboard where players bid for the pen and draw in real-time.
@@ -1834,7 +1693,6 @@ Apps that were live on this list and have since gone dark — the liveness stand
 - **Versuch** · `versuch.ai` (Jul 2026 – Nov 2026) - @nezbuilds.
 - **Showcase** · `repofold.dev/showcase` (Jul 2026 – Nov 2026) - AI-generated documentation wikis for open-source projects, each claim backed by code.
 - **PivotHop** · `pivothop.com` (Jul 2026 – Nov 2026) - Find careers matching your skills with salary ranges and skill gap analysis.
-- **Kickoff Oracle** · `game-prediction-magic.lovable.app` (Jul 2026 – Nov 2026) - AI soccer match predictions for Premier League, La Liga, Serie A, Bundesliga, and Champions League.
 - **Regen Content** · `regencontent.app` (Sep 2026 – Nov 2026) - Turn one long form video into short clips, social posts, and blog articles.
 - **Screenspell** · `screenspell.app` (Oct 2026 – Nov 2026) - Describe an app idea and tap through a clickable prototype: every screen planned together, native iOS look, real navigation. Change it in the chat and share it.
 - **MIDDLE** · `middle-production.up.railway.app` (Oct 2026 – Nov 2026) - A little space between feeling and saying.
@@ -1856,7 +1714,6 @@ Apps that were live on this list and have since gone dark — the liveness stand
 - **SHERLOCK** · `Sherlock-xprize.web.app` (Aug 2026 – Nov 2026) - Extract and search documents from your GPT and Claude chat exports.
 - **CampusVerify** · `campus-connect-surveys-psi.vercel.app` (Jul 2026 – Nov 2026) - Answer surveys to earn credits, then create your own for verified campus students.
 - **AI Job Search Agent** · `jobclaw.site` (Jul 2026 – Nov 2026) - AI agent that finds job matches, scores role fit, and helps reach recruiters.
-- **Home** · `screaminghairyarmadillo.ca` (Sep 2026 – Nov 2026) - Screaming Hairy Armadillo is a defense-grade growth consultancy that burrows deep into your funnel. Results not guaranteed, but definitely felt.
 - **MonitorFree** · `MonitorFree.com` (Aug 2026 – Nov 2026) - Lightweight VPS monitoring with real remote actions. See CPU, memory, and disk live, get alerted before things break, and restart or reboot straight from your phone.
 - **UnoChess** · `unochess.underduck.io/?lang=en` (Oct 2026 – Nov 2026) - Chess, with a twist. Draw cards, swap armies, and play free in your browser with friends, online opponents, or AI.
 - **BuildTraction** · `BuildTraction.pro` (Sep 2026 – Nov 2026) - Analyzes your product, audience, and results to recommend focused growth actions.
@@ -1864,7 +1721,6 @@ Apps that were live on this list and have since gone dark — the liveness stand
 - **OnlyVibe** · `onlyvibe.vip` (Aug 2026 – Nov 2026) - Exclusive social platform for connecting with creators, accessing content, and chatting with AI agents.
 - **GenieMey** · `geniemey.lovable.app` (Aug 2026 – Nov 2026) - AI tutor providing personalized math and science instruction across grades 1-12.
 - **谁手气好谁吃** · `lucky-drop.defiabell.workers.dev/d/38m4bwpfzh` (Oct 2026 – Nov 2026) - 做了个群里请客抽麦当劳的小工具，开奖可以自己验算 麦当劳中国这个月开了 MCP 接口，查菜单、算价、建地址、下外卖单都能做，还顺带办了个开发者比赛，按 GitHub star 排名。我做了一个参赛，叫「麦从天降」，群里请客抽奖用的。 发起人在 Claude Code 里说一句「群里抽一个人请吃巨无霸，满 10 人开」，它去 MCP 查完价格，给一条链接.
-- **15秒たこ焼き｜きつね色で返して何舟焼ける？** · `takoyaki-15.vercel.app` (Oct 2026 – Nov 2026) - たこ焼き器の9個を、きつね色になった瞬間にタップで返すゲーム。早すぎると生焼け、遅いと焦げる。2回返して完成、8個で1舟。登録不要・15秒。
 - **VibeGuard AI** · `vibe-guard-ai-1098466970967.asia-southeast1.run.app` (Jul 2026 – Nov 2026) - Upload code to automatically scan for security vulnerabilities.
 - **Pixel Networks** · `pixelnetworks.co.uk` (Oct 2026 – Nov 2026) - UK VPS hosting with straightforward plans and a dedicated control panel. Explore Pixel Networks and manage your services with MyPixel.
 - **Colliq** · `colliq-pied.vercel.app` (Sep 2026 – Nov 2026) - Your team's smartest colleague. One AI-powered workspace to plan, build, communicate and decide together.
@@ -1892,7 +1748,6 @@ Apps that were live on this list and have since gone dark — the liveness stand
 - **Rohafya Social** · `social.rohafya.com` (Oct 2026 – Nov 2026) - @spacedevin Programmez vos posts sur 3 applications différentes avec un seul prompt.
 - **公众号发现 · 中文优质信息源** · `wechat.aim888888.xyz/wechat` (Oct 2026 – Nov 2026) - Filter Chinese WeChat public accounts by field, type, and 30-day update rate, with AI content profiles and ratings.
 - **Broker Studio** · `brokerstudio.ca` (Jul 2026 – Nov 2026) - Generate insurance documents, renewal letters, and client emails for Canadian brokers.
-- **Doggow · La carte collaborative des dangers pour chiens** · `doggow.com` (Sep 2026 – Nov 2026) - Doggow, la carte collaborative qui vous dit si la balade est sûre, et qui mobilise le quartier quand un chien disparaît. Gratuit, sans compte pour signaler.
 - **Paper Lab** · `paperlab.r3actr.work` (Oct 2026 – Nov 2026) - Paper Lab is a comprehensive, modern Research and Academic Editor designed to streamline the process of writing, formatting, and collaborating on academic papers and professional d.
 - **Physica** · `physica-web.vercel.app` (Jul 2026 – Nov 2026) - Interactive solver and visual guide for projectile motion problems.
 - **Docmini** · `docmini.vertexsautomations.com` (Oct 2026 – Nov 2026) - Oversight layer for clinical notes. Verify AI scribe drafts against the transcript — catch omissions, incomplete doses and reversed decisions before you sign. HIPAA-ready. U.S. dol.
@@ -1915,7 +1770,6 @@ Apps that were live on this list and have since gone dark — the liveness stand
 - **publickz** · `publickz.com.br` (Sep 2026 – Nov 2026) - Publickz é uma plataforma web que transforma vídeos longos seus, ou que você tem autorização para usar, em cortes verticais com legenda para revisar e publicar no seu TikTok.
 - **BubbleBid** · `bubblebid.lol` (Aug 2026 – Nov 2026) - BubbleBid is the public attention market for SaaS: list your product, grow its bubble, and compete for a place on the live board.
 - **Crypto AI Desk** · `cryptoaidesk.xyz` (Sep 2026 – Nov 2026) - Telegram bot that verifies crypto trading signals against real market data.
-- **PageHarbor** · `pageharbor.app` (Sep 2026 – Nov 2026) - PageHarbor is a simple RSS reader for following your sources and fetching accessible full articles when feeds only provide a preview.
 - **gethigh** · `gethigh.today` (Sep 2026 – Nov 2026) - Competitive bidding game where you pay to knock the #1 ranked player off the leaderboard.
 - **onvibe.run** · `onvibe.run` (Jul 2026 – Nov 2026) - Create and deploy web applications by describing them to an AI.
 - **YAP** · `useyap.fun` (Sep 2026 – Nov 2026) - Launch a token on pump.fun with no wallet to connect. Everyone who posts about it on X earns a share of the creator fees, paid to their wallet on a schedule you set.
@@ -1955,7 +1809,6 @@ Apps that were live on this list and have since gone dark — the liveness stand
 - **Enough** · `quiet-enough-tool.lovable.app` (Sep 2026 – Nov 2026) - A quiet calculator for finding your real Enough Number and seeing how a few things you could sell can stack toward it.
 - **PAW PUPPS** · `pawpupps.com` (Sep 2026 – Nov 2026) - Take a free Dog Check to generate a personalized Paw Plan for your dog's health and care.
 - **Rental management made simple** · `simonest.app` (Aug 2026 – Nov 2026) - Manage rental properties, tenants, and payments with reminders.
-- **LocalDerby** · `localderby.live` (Aug 2026 – Nov 2026) - Find football fans, pick a team identity, and join live squad chats at pubs in San Francisco.
 - **Bowyer** · `Bowyer.gg` (Aug 2026 – Nov 2026) - Chat with an AI agent to swap tokens and track wallets on Robinhood Chain.
 - **OpzyAI** · `opzyai.com` (Jul 2026 – Nov 2026) - Scan AI-built apps for security vulnerabilities, leaked credentials, and exposed configs.
 - **$LATENT • Dexape Token** · `dexape.com/dtoken?chain=robinhood&address=0x72a9c6371efc2749e075791249cc37faa63ca9bb` (Sep 2026 – Nov 2026) - Track cryptocurrency token metrics and price movements on the Robinhood chain.
@@ -1974,7 +1827,6 @@ Apps that were live on this list and have since gone dark — the liveness stand
 - **devreden** · `devreden.eclabs.tr` (Aug 2026 – Nov 2026) - SaaS, uygulama ve yazılım projelerini listele. Bid ile görünür ol veya satışa çıkar.
 - **大衍筮法** · `dayan.caifu.social` (Sep 2026 – Nov 2026) - 数字化大衍筮法占卜工具，基于「数字长卷」设计理念，探寻古老智慧。采用最正统的五十根蓍草三变而成爻法则。
 - **Global AI Studio Pro** · `globalaistudiopro.com` (Sep 2026 – Nov 2026) - Web and Windows creative workspace for generating and editing images, video, voice, and subtitles with AI.
-- **Heymem** · `heymem.com` (Jul 2026 – Nov 2026) - Browse, search, and download memes and GIFs for messaging, social media, and creative projects.
 - **Try Jovethra** · `jovethra.xyz/playground` (Aug 2026 – Nov 2026) - Test the Jovethra OpenAI-compatible API in a browser playground without signing up.
 - **Your website has a community. You don't own it** · `elseweb.lol` (Aug 2026 – Nov 2026) - Every domain is a public conversation. Open protocol. Independent relays. No permission required.
 - **BidEarth** · `bidearth.lol` (Aug 2026 – Nov 2026) - Claim countries on a world map for $5 each, or bid higher to conquer already-owned ones.
@@ -2127,7 +1979,6 @@ Apps that were live on this list and have since gone dark — the liveness stand
 - **Uplinkly** · `uplinkly.net` (Jul 2026 – Nov 2026) - Create branded short links and landing pages with custom domains and campaign analytics.
 - **The 30 Papers** · `listendock.com/30-papers` (Jul 2026 – Nov 2026) - Listen to Ilya Sutskever's 30 AI papers explained as free audio episodes.
 - **wordinweb collab** · `collab.word-in-web.com` (Aug 2026 – Nov 2026) - Collaborative online DOCX editor with MS Word parity, shareable via anonymous links.
-- **Dshelf** · `dshelf.app` (Jul 2026 – Nov 2026) - Turn PDFs into a calm reading experience with a beautiful library and AI-powered page guidance.
 - **ReExplain** · `reexplain.app` (Jul 2026 – Nov 2026) - Re-explain any learning material in your own words with adaptive questions that reveal what you actually understand.
 - **KeepMeWise, Your whole life, kept in one place** · `keepmewise.com` (Jul 2026 – Nov 2026) - All-in-one life management platform for habits, tasks, health, finance, and calendar in one encrypted workspace.
 - **Rails Agent** · `rails-agent.com` (Aug 2026 – Nov 2026) - The fullstack agentic platform for Ruby on Rails. Install rails-agent-stack, open /agents, build with docs and your coding agent, test, deploy, and monitor agents at the speed of l.
@@ -2242,11 +2093,8 @@ Apps that were live on this list and have since gone dark — the liveness stand
 - **AI Social Media Orchestrator** · `schedulepost.xyz` (Jul 2026 – Nov 2026) - AI agents plan, write, and schedule your social media posts.
 - **ClimbBid** · `climbbid.lol` (Aug 2026 – Nov 2026) - Submit your website and bid for leaderboard placement.
 - **TowerBid** · `towerbid.lol` (Aug 2026 – Nov 2026) - One shared tower. Drop your link on a block and land as high as your money takes you. The biggest payment holds the golden top, until someone outbids it.
-- **Build Real AI SaaS with Exclusive MCPs** · `kagelogic.com` (Aug 2026 – Nov 2026) - Integrate MCP servers to give AI agents reliable, uncapped access to external APIs and data.
-- **Chaty** · `chaty.lol` (Jul 2026 – Nov 2026) - AI companion that watches Twitch and Kick with you and can chat on your behalf.
 - **Advanced AI Image Generation with Perfect Text Rendering** · `qwen-image.co` (Jul 2026 – Nov 2026) - Generate images with exceptional English and Chinese text rendering.
 - **Capytools** · `capytools.vercel.app` (Sep 2026 – Nov 2026) - Small tools that run in your browser and keep nothing. No signup. No cookies. Nothing stored.
-- **RACESTARTUP** · `racestartup.lol` (Aug 2026 – Nov 2026) - Submit your project to a competitive leaderboard and race toward the #1 ranking.
 - **Chaos to Clarity** · `chaos-to-clarity-os.lovable.app` (Aug 2026 – Nov 2026) - Use an AI-powered 12-step decluttering system to organize your space with eco-friendly products and assess your chaos level.
 - **Linksv** · `linksv.app` (Jul 2026 – Nov 2026) - Organize your tools, workflows, and resources into one accessible workspace.
 - **牛来指数 NIULAI INDEX** · `niulai-lime.vercel.app` (Aug 2026 – Nov 2026) - Track global asset performance since a movie premiere with a live index measuring market bullishness.
@@ -2261,7 +2109,6 @@ Apps that were live on this list and have since gone dark — the liveness stand
 - **Best Free AI Lyrics Generator** · `ai-lyrics-generator.net` (Jul 2026 – Nov 2026) - Generate professional lyrics with control over style, mood, structure, and rhyme in seconds.
 - **reFloq** · `refloq.com` (Sep 2026 – Nov 2026) - Generate multiple ad variations with AI and automatically test them for your product.
 - **Crea tu Vaucai en segundos** · `Vaucai.com/x` (Aug 2026 – Nov 2026) - Crea tu Vaucai: tu propia IA con identidad y memoria, que te conoce y actúa por ti, dentro de Telegram.
-- **Humanizador de Texto IA** · `humanizadordeia.app` (Jul 2026 – Nov 2026) - Transform AI-generated text into natural-sounding human writing.
 - **AI comparison platform · AI Compare** · `aicompare.locusbeta.com` (Aug 2026 – Nov 2026) - Ask multiple leading AI models the same question and compare their answers side by side.
 - **Buy The Internet.LOL** · `buytheinternet.lol` (Aug 2026 – Nov 2026) - Own a scarce internet page at a fixed price with guaranteed time. Join the public queue for /AI, /startup, and more.
 - **RunXIt** · `runxit.com` (Jul 2026 – Nov 2026) - Organize and share work across 5 data types in one collaborative workspace for teams and solo users.
@@ -2306,7 +2153,6 @@ Apps that were live on this list and have since gone dark — the liveness stand
 - **Base44 APP** · `salary-meow.com` (Jul 2026 – Nov 2026) - Solana-based cat-themed cryptocurrency application with web interface.
 - **upbid.lol** · `upbid.lol` (Aug 2026 – Nov 2026) - No ads, no API keys, no revenue sharing. Just outbid your competition to get to the top of the board.
 - **Lider Kim?** · `liderkim.lol` (Aug 2026 – Nov 2026) - Türkiye'nin, illerin ve ilçelerin lideri için demo koltuk açık artırması. 81 il, 969 ilçe — koltuğunu al, haritada görün.
-- **$1 Question** · `1dollarquestion.lol` (Aug 2026 – Nov 2026) - One number is sealed inside. Unlock it for one dollar.
 - **ThaiFlow** · `thaiflow.up.railway.app` (Jul 2026 – Nov 2026) - Learn languages through AI-generated short video lessons.
 - **BrandMySipper** · `brandmysipper.brandmysipper.workers.dev` (Aug 2026 – Nov 2026) - Claim a limited sticker spot on the BrandMySipper bottle. Pay once, put your logo on a real sipper, and get seen online and IRL.
 - **Alum** · `alum.so` (Aug 2026 – Nov 2026) - AI ranks your accounts, maps buying committees, and finds warm sales routes for GTM.
@@ -2345,7 +2191,6 @@ Apps that were live on this list and have since gone dark — the liveness stand
 - **Gavel** · `gavel.lol` (Aug 2026 – Nov 2026) - A live leaderboard of indie products, ranked by what their makers pay. Outbid the one above you and take the spot.
 - **dropz.money** · `Dropz.money` (Jul 2026 – Nov 2026) - Create AI art, images, music or video and compete daily for real cash prizes.
 - **Free Kick: Grok vs Claude** · `freekick-showdown.pages.dev` (Jul 2026 – Nov 2026) - Play and compare AI-built free-kick soccer games from Grok and Claude.
-- **MCP Market** · `mcpmarketplace.top` (Jul 2026 – Nov 2026) - Browse and install 1,800+ MCP servers ranked by trust score and risk level.
 - **Pork** · `pork.works` (Aug 2026 – Nov 2026) - Cinematic AI launchpad. Describe a token in one sentence, watch the full launch package render, and deploy to Pons on Robinhood Chain, non-custodial.
 - **King for a Day** · `kingfor1day.com` (Aug 2026 – Nov 2026) - Live-bid for the throne. One site reigns over the page for a full 24 hours while the next auction decides who dethrones it.
 - **nobility.click** · `nobility.click` (Aug 2026 – Nov 2026) - Aristocracy as a service. A public leaderboard of noble titles, sorted by tribute: buy your rank from $1, lose it to someone richer.
@@ -2359,7 +2204,6 @@ Apps that were live on this list and have since gone dark — the liveness stand
 - **raisebid.lol** · `raisebid.lol` (Aug 2026 – Nov 2026) - Buy public leaderboard placement for your X handle. Rank by cumulative spend. No prizes, no financial benefit — just the flex.
 - **Monitor, from Synov8** · `monitor.synov8studio.com` (Aug 2026 – Nov 2026) - I built an uptime monitor that doesn't page you when just one region blips my uptime monitor opens incidents when 2 out of 4 regions agree your site is down, not when one server.
 - **Anatomy Atelier** · `anatomy-livid.vercel.app` (Aug 2026 – Nov 2026) - Explore medically detailed 3D organs — heart, brain, lungs, liver, kidneys, eye, intestine, pancreas, and skin — through an elegant, interactive anatomy atelier.
-- **YourProject** · `yourproject.io` (Aug 2026 – Nov 2026) - Mit YourProject behalten Sie den Überblick über Ihre Bauprojekte, können in Echtzeit Pläne und Dokumente austauschen und sich gezieltes Feedback einholen.
 - **Vibehub** · `vibehub.up.railway.app` (Jul 2026 – Nov 2026) - Track software ideas from concept to shipped code, share publicly, and credit all contributors.
 - **KiraRoute** · `kiraroute.com/docs` (Aug 2026 – Nov 2026) - Lower your AI costs through one developer-friendly API platform. Start with ChatGPT and Claude, transparent usage billing, and familiar protocols.
 - **AI Mobile App Testing Without Writing Test Scripts** · `aiqa-tester.com` (Aug 2026 – Nov 2026) - Upload Android APKs or iOS apps to automatically test user flows and report issues.
@@ -2391,7 +2235,6 @@ Apps that were live on this list and have since gone dark — the liveness stand
 - **Undbid** · `undbid.com` (Aug 2026 – Nov 2026) - List your product free. You rise as newer listings land below you, and anyone can pay €2 to sink a listing one place. The top belongs to whoever has gone longest unsunk. You cannot.
 - **whenmoon.lol** · `whenmoon.lol` (Aug 2026 – Nov 2026) - Pay-to-rank board for meme coins and crypto projects. Highest bid is #1. USD. No accounts.
 - **Haven** · `havenai.cn` (Jul 2026 – Nov 2026) - Upload your AI project code to automate development planning, deployment, and production integration.
-- **Concord** · `concord-news.vercel.app` (Jul 2026 – Nov 2026) - Browse aggregated news and compare how different outlets report the same stories.
 - **NEXUS AI** · `NexusAI.forum` (Jul 2026 – Nov 2026) - Join a community of AI professionals and researchers to share knowledge, discover groups, and build your AI career.
 - **Panic Score** · `panic-score-replay.lovable.app` (Aug 2026 – Nov 2026) - Test your investment discipline by replaying stock crashes day by day.
 - **Blink Ideas** · `blink-ideas-web.onrender.com` (Aug 2026 – Nov 2026) - @TTrimoreau I made a machine that turns customer complaints, into winning startup ideas...ready in seconds, instead of months.
@@ -2408,7 +2251,6 @@ Apps that were live on this list and have since gone dark — the liveness stand
 - **Operator Inbox** · `omni-case-flow.lovable.app` (Aug 2026 – Nov 2026) - Unified omnichannel inbox for managing customer conversations and support cases.
 - **unlocalhost · Turn localhost into a link only your friends can open** · `unlocalhost.tech` (Jul 2026 – Nov 2026) - Share your local development app with friends via a secure link with built-in authentication.
 - **Komo MCP Server** · `komo.ai/mcp` (Jul 2026 – Nov 2026) - MCP server connecting Claude to 1000+ sales tools and data sources.
-- **All Runs** · `agentpulse-1-555l.onrender.com` (Jul 2026 – Nov 2026) - Monitor and investigate failures across multi-agent systems from a live dashboard.
 - **Pipelo** · `Pipelo.cc` (Jul 2026 – Oct 2026) - AI agent that autonomously finds LinkedIn leads, jobs, candidates, and deals while writing your content.
 - **Hockystick** · `hockystick.app` (Jul 2026 – Oct 2026) - AI-powered platform connecting entrepreneurs with investors through verified deal rooms.
 - **TweetStyler** · `tweetstyler.com` (Jul 2026 – Oct 2026) - Convert your tweets into stylish Unicode fonts for sharing on X and Twitter.
@@ -2432,7 +2274,6 @@ Apps that were live on this list and have since gone dark — the liveness stand
 - **Raccolta.dev** · `raccolta.dev` (Aug 2026 – Oct 2026) - Collect and triage customer feedback from Discord, Slack, GitHub, Linear, and X in one workspace with AI.
 - **Robin Radar** · `ekit.ca` (Aug 2026 – Oct 2026) - Track smart money activity and new NFT mints on the Robinhood Chain with contract address lookups.
 - **LevelFields AI** · `form4.levelfields.ai` (Aug 2026 – Oct 2026) - Track insider stock transactions by monitoring SEC Form 4 filings in real time.
-- **Concord** · `concordhq.us` (Jul 2026 – Oct 2026) - Read news stories with AI-generated summaries that compare reporting across different outlets.
 - **Free site scan · Lampwatch** · `lampwatch.com/scan` (Aug 2026 – Oct 2026) - Scan websites for UI issues like broken images and console errors with instant AI fix prompts.
 - **Article2Video** · `article2.video` (Jul 2026 – Oct 2026) - Turn articles and blog posts into publishable explainer videos with AI narration.
 - **Earmark** · `earmark.in` (Jul 2026 – Oct 2026) - Match your mutual fund investments to specific financial goals with AI-powered analysis.
@@ -2441,7 +2282,6 @@ Apps that were live on this list and have since gone dark — the liveness stand
 - **Project X** · `middle-earth-portfolio.nicholaspatricksuyat.workers.dev` (Aug 2026 – Oct 2026) - An interactive Middle-earth inspired pixel RPG portfolio. Build. Automate. Explore.
 - **SoulAudit** · `soulaudit-soulaudit.vercel.app` (Jul 2026 – Oct 2026) - Upload AI conversations, get an evidence-backed report.
 - **VERT** · `vert.quest` (Jul 2026 – Oct 2026) - Set daily pushup goals with financial charges if you miss your streak.
-- **ComplaintLead** · `complaintlead.onrender.com` (Jul 2026 – Oct 2026) - Generate competitor intelligence dossiers by analyzing customer complaints and market gaps.
 - **GitScore** · `gitscore-mu.vercel.app` (Jul 2026 – Oct 2026) - Analyze any GitHub profile to get a score, badges, language breakdown, and a roast.
 - **天命心相** · `tm.wailiwaili.com` (Jul 2026 – Oct 2026) - Chinese personality test using daily reactions to reveal your nature, relationship patterns, and stress manifestations.
 - **Kumora Notes** · `kumoranotes.lovable.app` (Jul 2026 – Oct 2026) - Offline notebook with folders, tags, and Markdown for notes and tasks.
@@ -2498,7 +2338,6 @@ Apps that were live on this list and have since gone dark — the liveness stand
 - **Founder Stack** · `Founderstack.tech` (Jul 2026 – Sep 2026) - Match with investors and access startup credits.
 - **The Pioneer Room** · `thepioneerroom.com` (Jul 2026 – Sep 2026) - A community platform where builders find teammates and collaborate on projects.
 - **CandrelOne** · `candrelone.onrender.com` (Jul 2026 – Sep 2026) - Build and grade candidate assessments with automated evaluation.
-- **SottoQR** · `testt-1-zguo.onrender.com` (Aug 2026 – Sep 2026) - SottoQR During the July 2024 uprising, fake and manipulated images obscured the truth, making it difficult to verify evidence or track justice. Our AI powered platform authenticate.
 - **Sticky City** · `sticky-city.fly.dev` (Aug 2026 – Sep 2026) - People keep posting about the AI games they built with Claude so going to share mine... tried to recreate STICK RPG... you can play it here:.
 - **Enhanced Nokia Snake Game - Play Snake Game Online Free** · `nokiasnakegame.org` (Jul 2026 – Sep 2026) - Play classic Nokia snake games with enhancements and mods directly in your browser.
 - **Social data infrastructure** · `threadquery.com` (Jul 2026 – Sep 2026) - API for querying structured public X data including posts, profiles, trends, and followers.
@@ -2524,7 +2363,6 @@ Apps that were live on this list and have since gone dark — the liveness stand
 - **Cinchor** · `api.cinchor.com/proof/refund` (Jul 2026 – Sep 2026) - Verify an AI agent's decisions and test tampering with the verification records.
 - **Deriv Digit Predictor** · `superprofit.lovable.app` (Jul 2026 – Sep 2026) - Real-time market analysis and digit predictions for Deriv volatility index trading.
 - **LANChat** · `lc.tailb96c07.ts.net` (Jul 2026 – Sep 2026) - A self-hosted chat room for real-time group messaging over the web.
-- **AI快讯助手** · `nav.chatgpt-plus.top` (Jul 2026 – Sep 2026) - Browse daily AI news with real-time updates.
 - **VortixData** · `vortix-data.vercel.app` (Jul 2026 – Sep 2026) - Drag-and-drop AI resume parser that extracts data, scores resumes, and exports to Excel or JSON.
 - **MechFind** · `mechfind.ghostroute.icu` (Jul 2026 – Sep 2026) - MechFind helps you find verified auto repair shops near your location sorted by distance.
 - **PaperVoiceLab** · `papervoicelab.com` (Jul 2026 – Sep 2026) - Create podcasts from topics with AI research, writing, and studio-quality audio generation.
@@ -2549,7 +2387,6 @@ Apps that were live on this list and have since gone dark — the liveness stand
 - **llm-chat on Enclave** · `cc1f4f3f.app.enclave.host` (Jul 2026 – Aug 2026) - Interactive LLM chat interface running on Enclave's confidential compute platform.
 - **Crypto eSIM Store** · `blossom-esim.mobi` (Jul 2026 – Aug 2026) - Purchase international travel eSIM profiles with cryptocurrency, delivered instantly via QR code, no registration required.
 - **起名小工具** · `qiming.playcode.io` (Jul 2026 – Aug 2026) - Generate alternative usernames by finding homophones and combining characters to create unique variations.
-- **Creatorium AI** · `creatorium-ai-xi.vercel.app` (Jul 2026 – Aug 2026) - Community marketplace for sharing and selling AI-created projects.
 - **World Fish Atlas · Mediterranean Fisher** · `worldfishatlas.com` (Jul 2026 – Aug 2026) - Browser fishing game with Mediterranean habitats, fish codex notes, and dynamic line-tension mechanics.
 - **BrexCodex** · `brexcodex.vercel.app` (Jul 2026 – Aug 2026) - Copy-paste React and Tailwind components with no dependencies.
 - **Gooo** · `gooo.co.za` (Jul 2026 – Aug 2026) - Track AI usage, apply guardrails, and maintain audit evidence for your projects.
@@ -2568,7 +2405,6 @@ Apps that were live on this list and have since gone dark — the liveness stand
 - **Gravibase** · `gravibase.co` (Jul 2026 – Aug 2026) - AI agent platform to help discover ideas, research topics, and create content.
 - **YAC DB** · `Yacdb.fyi` (Jul 2026 – Aug 2026) - Query NFL statistics using natural language or YACQL, instantly create shareable tables and charts.
 - **The Great Books Companion** · `Greatbookscompanion.com` (Jul 2026) - AI-enhanced ebook reader for studying and exploring great classical literature.
-- **fxUSD Observer** · `fxusd.0xdrvv.xyz` (Jul 2026) - Track and explore on-chain data for the f(x) Protocol and fxUSD.
 - **Widget Midget** · `widgetmidget.com` (Jul 2026) - Upload a photo of a friend and turn them into a stylized widget buddy for your phone home screen.
 - **SilverMailer** · `silversoulsmail.com` (Jul 2026) - AI-powered cold email platform that segments leads, generates copy, and tracks deliverability.
 - **Hermes × COTI** · `talent-category-necessarily-self.trycloudflare.com` (Jul 2026) - Private multi-agent messaging with AES encryption on COTI Network mainnet.
