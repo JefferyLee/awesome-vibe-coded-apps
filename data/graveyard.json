@@ -1,35 +1,131 @@
 [
  {
-  "slug": "pcsthis",
-  "title": "PCSthis | Local Intel",
-  "short_description": "Look up crime rates, schools, and living costs for military bases to help plan your move.",
-  "live_url": "https://PCSthis.com",
-  "published_at": "2026-07-08T22:53:13.427+00:00",
-  "updated_at": "2026-12-25T23:45:45.997436+00:00"
+  "slug": "skeet-cc-cd",
+  "title": "Nœuds gratuits Falitata - Nœuds gratuits Falitata",
+  "short_description": "Falitata 公益免费 VPN，每月 100GB，覆盖 8 个地区。一个 IP / 一台设备只能注册一个账号。 需要抢！ https://t.co/yfFAP3Zgx8",
+  "live_url": "https://skeet.cc.cd",
+  "published_at": "2026-11-29T19:13:42.07+00:00",
+  "updated_at": "2026-12-26T16:01:26.997433+00:00"
  },
  {
-  "slug": "marketing-pack-vercel",
-  "title": "Marketing Pack | Website to campaign kit",
-  "short_description": "Turns a website's content into grounded copy, branded visuals, a short video, and a ZIP campaign kit.",
-  "live_url": "https://marketing-pack.vercel.app",
-  "published_at": "2026-08-20T01:29:49.005+00:00",
-  "updated_at": "2026-12-25T23:45:45.399493+00:00"
+  "slug": "fah-portal-interactive",
+  "title": "fah!",
+  "short_description": "Short games to play, one swipe away.",
+  "live_url": "https://fah.portal-interactive.com/?src=x",
+  "published_at": "2026-11-15T20:00:08.269+00:00",
+  "updated_at": "2026-12-26T16:01:26.873151+00:00"
  },
  {
-  "slug": "doodlejudge",
-  "title": "Doodle Judge — AI Judges Your Doodles",
-  "short_description": "Draw the secret prompt your friends also got, then let an AI roast your doodle.",
-  "live_url": "https://doodlejudge.com",
-  "published_at": "2026-07-14T20:22:10.222+00:00",
-  "updated_at": "2026-12-25T23:45:44.78768+00:00"
+  "slug": "cadarn",
+  "title": "Cadarn — Find your people",
+  "short_description": "Find your community, meet people who share your interests, and make room for good company. Join Cadarn’s free membership.",
+  "live_url": "https://cadarn.com",
+  "published_at": "2026-12-13T23:54:24.09+00:00",
+  "updated_at": "2026-12-26T16:01:26.747341+00:00"
  },
  {
-  "slug": "c8doc",
-  "title": "C8DOC | Cryptographic Writing Identity & Verification",
-  "short_description": "Prove your writing identity with cryptographic verification.",
-  "live_url": "https://c8doc.com",
-  "published_at": "2026-08-15T22:18:47.863+00:00",
-  "updated_at": "2026-12-25T23:45:44.204138+00:00"
+  "slug": "angelify-lol",
+  "title": "Angelify: a guardian angel for your Discord server",
+  "short_description": "Angelify protects Discord servers from raids, nukes and spam, verifies new members, runs tickets and keeps a full moderation log. Configure it from a black and white dashboard.",
+  "live_url": "https://angelify.lol",
+  "published_at": "2026-11-15T20:57:45.751+00:00",
+  "updated_at": "2026-12-26T16:01:26.484922+00:00"
+ },
+ {
+  "slug": "dynamic-tanuki-eaee40-netlify",
+  "title": "Zombie Survival",
+  "short_description": "Zombie Survival — Você é a presa. Jogo de sobrevivência por níveis: fuja, corra e atire nas hordas de zumbis, do Nível 1 ao Nível 10.",
+  "live_url": "https://dynamic-tanuki-eaee40.netlify.app/",
+  "published_at": "2026-12-07T03:54:21.209+00:00",
+  "updated_at": "2026-12-26T16:01:26.342729+00:00"
+ },
+ {
+  "slug": "followher",
+  "title": "FollowHer: X (Twitter) Spaces in your language, live",
+  "short_description": "Paste a Space’s link and read or hear everyone in your language as they talk. On a computer, speak into the Space in theirs. Free to start.",
+  "live_url": "https://followher.app/",
+  "published_at": "2026-12-07T04:05:17.302+00:00",
+  "updated_at": "2026-12-26T16:01:26.173766+00:00"
+ },
+ {
+  "slug": "crepako",
+  "title": "Crepako — Find co-founders and people who share your ambition",
+  "short_description": "Crepako is a topic-first networking platform for founders and builders worldwide. Publish what you want to talk about and meet people who want the same conversation.",
+  "live_url": "https://crepako.com",
+  "published_at": "2026-11-15T20:32:59.194+00:00",
+  "updated_at": "2026-12-26T16:01:26.051428+00:00"
+ },
+ {
+  "slug": "traderatedai",
+  "title": "TradeRatedAI",
+  "short_description": "TradeRatedAI tracks insider trading disclosures, alerts, and contract data for investing or trading research on political and corporate market activity.",
+  "live_url": "https://traderatedai.com",
+  "published_at": "2026-10-22T20:19:05.3+00:00",
+  "updated_at": "2026-12-26T16:01:25.890857+00:00"
+ },
+ {
+  "slug": "burningbridgesrap",
+  "title": "Burning Bridges AI Video Generator | 15-Second Videos",
+  "short_description": "Prepare one photo you own or have permission to use for your Burning Bridges video. Choose the 15-second, 720p format in 16:9 or 9:16. One-time packs from $9.99.",
+  "live_url": "https://www.burningbridgesrap.com",
+  "published_at": "2026-10-22T19:47:55.766+00:00",
+  "updated_at": "2026-12-26T16:01:25.738592+00:00"
+ },
+ {
+  "slug": "bwf-match-schedule-ai-studio",
+  "title": "BWF Match Schedule",
+  "short_description": "Fetch BWF tournament pages and re-render the times in your local timezone.",
+  "live_url": "https://bwf-match-schedule.ai.studio/",
+  "published_at": "2026-12-07T03:16:56.759+00:00",
+  "updated_at": "2026-12-26T16:01:25.605052+00:00"
+ },
+ {
+  "slug": "wavey",
+  "title": "Wavey: the world’s fastest media mesh",
+  "short_description": "Wavey is a horizontally scalable, self-healing multi-parent media mesh for sub-5 ms studio audio and 245 Mbit/s 4K60 video — powered by Needletail.",
+  "live_url": "https://wavey.io",
+  "published_at": "2026-12-07T02:56:40.925+00:00",
+  "updated_at": "2026-12-26T16:01:25.484159+00:00"
+ },
+ {
+  "slug": "digitup",
+  "title": "digitup: is your website working right now?",
+  "short_description": "Paste your website's address and get a plain-English report on whether it's working and safe. Built for founders who built their site with AI.",
+  "live_url": "https://digitup.dev",
+  "published_at": "2026-10-04T01:02:25.742+00:00",
+  "updated_at": "2026-12-26T16:01:25.357157+00:00"
+ },
+ {
+  "slug": "cadarn-com",
+  "title": "Cadarn — Find your people",
+  "short_description": "Find your community, meet people who share your interests, and make room for good company. Join Cadarn’s free membership.",
+  "live_url": "https://cadarn.com",
+  "published_at": "2026-12-14T02:04:38.213+00:00",
+  "updated_at": "2026-12-26T16:01:25.185124+00:00"
+ },
+ {
+  "slug": "studykernel",
+  "title": "StudyKernel · IT learning, one clear step at a time",
+  "short_description": "Study IT certification lessons, take topic checks, and focus review on weak areas.",
+  "live_url": "https://studykernel.com/",
+  "published_at": "2026-10-06T01:21:56.148+00:00",
+  "updated_at": "2026-12-26T16:01:25.054275+00:00"
+ },
+ {
+  "slug": "findaudiotwin-space",
+  "title": "Find Audio Twin: Match the Clues on Your Spotify Twin Card",
+  "short_description": "Type the clues from your Spotify Wrapped audio twin card to find who fits; contact details unlock on mutual match.",
+  "live_url": "https://findaudiotwin.space/?utm_source=onesvibeapp&utm_medium=backlink&utm_campaign=findaudiotwin-bl1206",
+  "published_at": "2026-12-07T03:26:47.409+00:00",
+  "updated_at": "2026-12-26T16:01:24.910922+00:00"
+ },
+ {
+  "slug": "wandertrail",
+  "title": "WanderTrail: Free AI Trip Planner for India | Itinerary & Budget in ₹",
+  "short_description": "Free AI trip planner for India that finds places matching your budget and dates, shows costs in rupees, and builds a day-by-day itinerary.",
+  "live_url": "https://www.wandertrail.org",
+  "published_at": "2026-10-17T20:43:50.361+00:00",
+  "updated_at": "2026-12-26T16:01:24.718116+00:00"
  },
  {
   "slug": "slopcop-adriankrebs-ch",
@@ -1944,14 +2040,6 @@
   "updated_at": "2026-12-13T16:01:39.881867+00:00"
  },
  {
-  "slug": "aftercharts",
-  "title": "Aftercharts — Journal every trade. Improve every day.",
-  "short_description": "Aftercharts is the crypto trading journal built to help you review your decisions, uncover patterns, and trade with more discipline.",
-  "live_url": "https://www.aftercharts.com/en",
-  "published_at": "2026-09-05T02:00:17.988+00:00",
-  "updated_at": "2026-12-13T16:01:39.295665+00:00"
- },
- {
   "slug": "oskivo",
   "title": "Practical Shopify apps | Oskivo",
   "short_description": "Browse a set of Shopify apps for catalogues, material stock, shipping, commissions and production.",
@@ -2606,14 +2694,6 @@
   "live_url": "https://roameli.com/?xcard=1",
   "published_at": "2026-10-22T19:49:21.934+00:00",
   "updated_at": "2026-12-12T16:01:26.018952+00:00"
- },
- {
-  "slug": "brandmyundies-lol",
-  "title": "BrandMyUndies",
-  "short_description": "BrandMyUndies is an always-on marketplace for seven digital advertising placements on one illustrated underwear campaign. No physical products are sold or shipped.",
-  "live_url": "https://brandmyundies.lol",
-  "published_at": "2026-08-29T02:01:12.493+00:00",
-  "updated_at": "2026-12-12T16:01:25.83766+00:00"
  },
  {
   "slug": "stackoverflo-lol",
@@ -3934,14 +4014,6 @@
   "live_url": "https://magnetic-shades-v2.vercel.app/",
   "published_at": "2026-11-13T19:22:05.796+00:00",
   "updated_at": "2026-12-01T16:02:09.132932+00:00"
- },
- {
-  "slug": "snaketron",
-  "title": "Snaketron",
-  "short_description": "Play the classic Snake game in competitive multiplayer mode against other players.",
-  "live_url": "https://snaketron.io",
-  "published_at": "2026-08-30T19:15:17.379+00:00",
-  "updated_at": "2026-11-30T16:02:05.198108+00:00"
  },
  {
   "slug": "launchvideo-lol",
@@ -6166,14 +6238,6 @@
   "live_url": "https://myparkoffice.com/",
   "published_at": "2026-07-08T21:18:03.321+00:00",
   "updated_at": "2026-11-28T16:02:25.702843+00:00"
- },
- {
-  "slug": "pingaling",
-  "title": "Build in public",
-  "short_description": "Show what you shipped. Get unstuck fast. Earn from what you know.",
-  "live_url": "https://pingaling.fun",
-  "published_at": "2026-09-13T02:03:20.788+00:00",
-  "updated_at": "2026-11-28T16:02:25.540418+00:00"
  },
  {
   "slug": "tododirectos",
