@@ -1,5 +1,437 @@
 [
  {
+  "slug": "wiseresume",
+  "title": "WiseResume AI — AI Resume Builder",
+  "short_description": "Build, tailor, and optimize job-winning resumes with AI.",
+  "live_url": "https://Wiseresume.app",
+  "published_at": "2026-08-05T01:10:29.919+00:00",
+  "updated_at": "2026-12-28T16:02:08.723274+00:00"
+ },
+ {
+  "slug": "watermark-pzdev",
+  "title": "在线图片水印工具_批量加水印_免费隐私保护 - PzdevWaterMark",
+  "short_description": "Add text and logo watermarks to images in bulk with client-side browser processing, no upload needed.",
+  "live_url": "https://watermark.pzdev.me",
+  "published_at": "2026-08-09T19:48:34.283+00:00",
+  "updated_at": "2026-12-28T16:02:08.403114+00:00"
+ },
+ {
+  "slug": "aworldawoken",
+  "title": "A World Awoken",
+  "short_description": "I’m building an MMORPG you can play in a single browser tab. A World Awoken is in early alpha. Explore a shared world with up to 64 players per instance. No downloads. Built with C",
+  "live_url": "https://aworldawoken.com/",
+  "published_at": "2026-11-11T19:38:07.967+00:00",
+  "updated_at": "2026-12-28T16:02:08.088507+00:00"
+ },
+ {
+  "slug": "mygenrank-in",
+  "title": "MyGenRank — See how AI sees your brand",
+  "short_description": "Measure whether ChatGPT, Claude, Gemini, Grok, Perplexity, and Google AI Overviews mention, rank, and cite your brand — then fix the gaps. Free scan, no signup.",
+  "live_url": "https://mygenrank.in",
+  "published_at": "2026-09-17T23:21:47.703+00:00",
+  "updated_at": "2026-12-28T16:02:07.751342+00:00"
+ },
+ {
+  "slug": "movie-app-nu-ruby-23-vercel",
+  "title": "Letterboxd for TV shows: rank series and movies in one list | Wochly",
+  "short_description": "Letterboxd doesn’t support returning TV series. Wochly lets you rank TV shows and movies together with quick head-to-head picks, then shows the best on Netflix, Max, Prime Video an",
+  "live_url": "https://movie-app-nu-ruby-23.vercel.app/letterboxd-for-tv-shows",
+  "published_at": "2026-10-27T21:08:46.861+00:00",
+  "updated_at": "2026-12-28T16:02:07.428783+00:00"
+ },
+ {
+  "slug": "vivekchauhan-itch",
+  "title": "ECHO: Free Version by VivekChauhan",
+  "short_description": "A small browser game where your jump comes back a second later to help you.",
+  "live_url": "https://vivekchauhan.itch.io/echo-free",
+  "published_at": "2026-09-17T02:38:51.806+00:00",
+  "updated_at": "2026-12-28T16:02:07.108309+00:00"
+ },
+ {
+  "slug": "dogrowthfile-floot",
+  "title": "D.O GROWTH FILE",
+  "short_description": "@Seanwvibedev https://t.co/4EwGgw1UBP",
+  "live_url": "https://dogrowthfile.floot.app",
+  "published_at": "2026-10-20T00:26:55.133+00:00",
+  "updated_at": "2026-12-28T16:02:06.792349+00:00"
+ },
+ {
+  "slug": "ecowallet-in",
+  "title": "Ecowallet – AI Sustainability Scores & Rewards for Sustainable Shopping",
+  "short_description": "Ecowallet is an AI-powered sustainable shopping platform. Discover sustainable products with transparent AI Sustainability Scores, find greener alternatives, and earn cashback and ",
+  "live_url": "https://ecowallet.in/",
+  "published_at": "2026-10-17T19:32:03.473+00:00",
+  "updated_at": "2026-12-28T16:02:06.474155+00:00"
+ },
+ {
+  "slug": "sharecard-app-vercel",
+  "title": "Sharecard — Automatic social cards for every Ghost post",
+  "short_description": "Sharecard adds an on-brand social card to every Ghost post the moment you publish, so links look good on X, LinkedIn, Facebook and Slack without making images by hand.",
+  "live_url": "https://sharecard-app.vercel.app",
+  "published_at": "2026-10-15T21:19:32.496+00:00",
+  "updated_at": "2026-12-28T16:02:06.147408+00:00"
+ },
+ {
+  "slug": "pagewatcher",
+  "title": "Page Watcher - Website Change Detection",
+  "short_description": "Watch the web pages you choose and get alerted when their content is updated.",
+  "live_url": "https://pagewatcher.app",
+  "published_at": "2026-09-25T23:43:33.207+00:00",
+  "updated_at": "2026-12-28T16:02:05.788435+00:00"
+ },
+ {
+  "slug": "humanvsbrain",
+  "title": "Human vs Brain — 166,700-Neuron Fruit Fly Connectome Game",
+  "short_description": "Play a 10-round reaction game against a computational model based on the mapped 166,700-neuron MaleCNS connectome of an adult male Drosophila central nervous system.",
+  "live_url": "https://Humanvsbrain.com",
+  "published_at": "2026-09-28T02:51:25.368+00:00",
+  "updated_at": "2026-12-28T16:02:05.29181+00:00"
+ },
+ {
+  "slug": "tradeforum",
+  "title": "Trade Forum — Webmaster ve dijital ticaret forumu",
+  "short_description": "Trade Forum (TradeForum.co), Türkiye'nin webmaster, yazılım ve dijital ticaret forumu. Konular, doğrulanmış üyeler ve güvenli alım satım.",
+  "live_url": "https://tradeforum.co",
+  "published_at": "2026-10-16T21:07:41.865+00:00",
+  "updated_at": "2026-12-28T16:02:04.958299+00:00"
+ },
+ {
+  "slug": "soundspurple",
+  "title": "Purple - AI music production",
+  "short_description": "Create editable music with AI-generated patterns in your browser.",
+  "live_url": "https://soundspurple.com",
+  "published_at": "2026-08-24T19:50:19.092+00:00",
+  "updated_at": "2026-12-28T16:02:04.642542+00:00"
+ },
+ {
+  "slug": "peerlyx",
+  "title": "Peerlyx: Buy and sell crypto peer to peer with escrow",
+  "short_description": "Buy and sell USDT, Bitcoin, Ethereum and more directly with people in 30+ countries. Pay by UPI, M-Pesa, GCash, PIX or bank transfer. Escrow on every trade, free to sign up.",
+  "live_url": "https://peerlyx.com",
+  "published_at": "2026-10-15T21:24:42.18+00:00",
+  "updated_at": "2026-12-28T16:02:04.288224+00:00"
+ },
+ {
+  "slug": "kaino70-vercel",
+  "title": "Threat Level: Beige NFT Collection - KAINO70",
+  "short_description": "Threat Level: Beige NFT Collection - A 12-Piece Concrete Geometry Collection by KAINO70. Mint on Manifold.",
+  "live_url": "https://kaino70.vercel.app/thread-level-the-beige-nft/",
+  "published_at": "2026-11-06T19:25:18.08+00:00",
+  "updated_at": "2026-12-28T16:02:03.935458+00:00"
+ },
+ {
+  "slug": "saasleaderboards",
+  "title": "saas leaderboards",
+  "short_description": "Monthly SaaS leaderboard of the best software tools. Discover top CRM, AI, marketing, and developer products — or pay to rank this month. Resets every month.",
+  "live_url": "https://saasleaderboards.com",
+  "published_at": "2026-08-24T01:43:55.032+00:00",
+  "updated_at": "2026-12-28T16:02:03.611386+00:00"
+ },
+ {
+  "slug": "advertising-wtf",
+  "title": "advertising.wtf",
+  "short_description": "Shows a leaderboard that ranks entries by how much money they pay.",
+  "live_url": "https://advertising.wtf",
+  "published_at": "2026-08-22T03:12:08.352+00:00",
+  "updated_at": "2026-12-28T16:02:03.297052+00:00"
+ },
+ {
+  "slug": "driftless-chat",
+  "title": "DriftLess — Professional websites for makers",
+  "short_description": "Answer a few questions to get a professional website you own, separate from Instagram, marketplaces, fairs, commissions, and referrals.",
+  "live_url": "https://driftless.chat/en",
+  "published_at": "2026-11-18T20:24:01.262+00:00",
+  "updated_at": "2026-12-28T16:02:02.978984+00:00"
+ },
+ {
+  "slug": "mindbolt",
+  "title": "MindBolt | AI-Powered Online Courses & Learning Platform - Better Than Udemy & C",
+  "short_description": "Generate personalized courses on programming, data science, AI, cloud computing & more. 24/7 AI tutors. Get started today!",
+  "live_url": "https://mindbolt.ai",
+  "published_at": "2026-09-17T01:18:40.481+00:00",
+  "updated_at": "2026-12-28T16:02:02.655243+00:00"
+ },
+ {
+  "slug": "testmorehooks",
+  "title": "Hookline | Test more SaaS ad hooks without remaking your ad",
+  "short_description": "Creates 3-second UGC-style hooks for an app or SaaS ad so you can test more openers without remaking the rest of the ad.",
+  "live_url": "https://testmorehooks.com",
+  "published_at": "2026-10-14T19:43:56.631+00:00",
+  "updated_at": "2026-12-28T16:02:02.325298+00:00"
+ },
+ {
+  "slug": "viralyticsapp",
+  "title": "Viralytics — AI video editor for TikTok by Ponuz",
+  "short_description": "Viralytics is an AI video editor for TikTok by Ponuz: it cuts retakes and pauses, adds captions and B-roll, and schedules your posts. 7-day free trial.",
+  "live_url": "https://www.viralyticsapp.com/",
+  "published_at": "2026-10-15T21:13:50.415+00:00",
+  "updated_at": "2026-12-28T16:02:01.993926+00:00"
+ },
+ {
+  "slug": "translatemore-lovable",
+  "title": "Lovable App",
+  "short_description": "Lovable Generated Project",
+  "live_url": "https://translatemore.lovable.app",
+  "published_at": "2026-08-09T01:20:35.338+00:00",
+  "updated_at": "2026-12-28T16:02:01.674447+00:00"
+ },
+ {
+  "slug": "robotheca",
+  "title": "Robotheca: the open-source robot library",
+  "short_description": "Discover open-source physical robots you can actually rebuild: photos, parts lists with prices, licenses, code and build guides, pinned to the source on GitHub.",
+  "live_url": "https://robotheca.org",
+  "published_at": "2026-11-09T21:21:33.422+00:00",
+  "updated_at": "2026-12-28T16:02:01.346437+00:00"
+ },
+ {
+  "slug": "pushpen",
+  "title": "Free GitHub README Generator — AI-Powered | Pushpen",
+  "short_description": "Generate professional GitHub READMEs instantly from repo URLs with AI, no signup needed.",
+  "live_url": "https://pushpen.dev/tools/readme-generator",
+  "published_at": "2026-07-17T06:50:36.633+00:00",
+  "updated_at": "2026-12-28T16:02:01.018914+00:00"
+ },
+ {
+  "slug": "glidedesign",
+  "title": "Design websites, app screens & pitch decks · GlideDesign",
+  "short_description": "Turn your idea into a website, app design, or pitch deck you’re proud to share. Explore directions, make it yours, and take it further. Start free.",
+  "live_url": "https://Glidedesign.ai",
+  "published_at": "2026-10-11T21:50:24.505+00:00",
+  "updated_at": "2026-12-28T16:02:00.67645+00:00"
+ },
+ {
+  "slug": "koi-investors-vercel",
+  "title": "Koi Investors · Investment office",
+  "short_description": "Koi Investors: an investment office run by agents, with live prices and news, visualized in 3D.",
+  "live_url": "https://koi-investors.vercel.app/#market",
+  "published_at": "2026-11-17T19:51:07.517+00:00",
+  "updated_at": "2026-12-28T16:02:00.319372+00:00"
+ },
+ {
+  "slug": "claudezombies",
+  "title": "Lumina Zombies — Play Free Online | Luminabench",
+  "short_description": "Survive zombie waves, upgrade weapons, and explore The Rig and Das Eishaus in a free browser game.",
+  "live_url": "https://claudezombies.com",
+  "published_at": "2026-11-09T19:10:32.117+00:00",
+  "updated_at": "2026-12-28T16:01:59.929403+00:00"
+ },
+ {
+  "slug": "signal-nowmine-site",
+  "title": "NowMine.site",
+  "short_description": "Browse a cyberpunk-styled developer feed of signals about shipping, learning, and building.",
+  "live_url": "https://signal.nowmine.site/",
+  "published_at": "2026-09-18T02:15:17.627+00:00",
+  "updated_at": "2026-12-28T16:01:59.597641+00:00"
+ },
+ {
+  "slug": "pushyouryt-lol",
+  "title": "PushYourYT — the YouTube leaderboard you can buy into",
+  "short_description": "A public leaderboard of YouTube channels where rank is paid for. Highest amount sits on top. No algorithm, no sub4sub.",
+  "live_url": "https://pushyouryt.lol/",
+  "published_at": "2026-08-22T03:04:43.546+00:00",
+  "updated_at": "2026-12-28T16:01:59.282676+00:00"
+ },
+ {
+  "slug": "freevideogamesweekenddeals",
+  "title": "Free Video Games Weekend Deals — Live Free Games Tracker",
+  "short_description": "Track free video games weekend deals across Steam, Epic Games, GOG, and Xbox. Claim verified Free-to-Keep games, weekend trials, and deep discounts live.",
+  "live_url": "https://freevideogamesweekenddeals.net/",
+  "published_at": "2026-12-10T01:04:15.547+00:00",
+  "updated_at": "2026-12-28T16:01:58.949344+00:00"
+ },
+ {
+  "slug": "disco-azure-vercel",
+  "title": "DISCO ONLINE · 下班来蹦迪",
+  "short_description": "把烦恼留在门外，和朋友一起在线蹦迪。",
+  "live_url": "https://disco-azure.vercel.app/",
+  "published_at": "2026-11-08T21:23:52.307+00:00",
+  "updated_at": "2026-12-28T16:01:58.622151+00:00"
+ },
+ {
+  "slug": "pastepile",
+  "title": "Pastepile - Memory for your AI. Privacy for your secrets.",
+  "short_description": "Shares encrypted code and text snippets with AI assistants while keeping them private.",
+  "live_url": "https://www.pastepile.com/",
+  "published_at": "2026-08-03T19:55:45.493+00:00",
+  "updated_at": "2026-12-28T16:01:58.286074+00:00"
+ },
+ {
+  "slug": "lumotutor",
+  "title": "LumoTutor · AI tutor for your lectures and homework",
+  "short_description": "Pause any lecture and ask. Lumo explains that exact moment and draws on the frame you're stuck on.",
+  "live_url": "https://lumotutor.com",
+  "published_at": "2026-09-18T05:29:21.668+00:00",
+  "updated_at": "2026-12-28T16:01:57.944992+00:00"
+ },
+ {
+  "slug": "sorionai",
+  "title": "SorionAI — Your customers message at midnight. Echo already answered.",
+  "short_description": "An AI employee that replies to customer messages and confirms COD orders; free signup, no credit card needed.",
+  "live_url": "https://sorionai.com",
+  "published_at": "2026-08-16T01:12:14.159+00:00",
+  "updated_at": "2026-12-28T16:01:57.607375+00:00"
+ },
+ {
+  "slug": "math-hjinlabs-com",
+  "title": "모두의수학 — 틀려도 괜찮아, 다시 풀면 되니까!",
+  "short_description": "Upload a math problem as a photo or text, read AI explanations from the step you got stuck on, and retry with twin problems.",
+  "live_url": "https://math.hjinlabs.com/?lang=en",
+  "published_at": "2026-11-25T14:50:11.469+00:00",
+  "updated_at": "2026-12-28T16:01:57.252389+00:00"
+ },
+ {
+  "slug": "birdify",
+  "title": "Birdify | Instant OTA updates for Flutter & React Native",
+  "short_description": "Ship instant over-the-air updates to Flutter and React Native apps. Push code and UI changes to installed devices without waiting on App Store review. Native iOS and native Android",
+  "live_url": "https://birdify.dev",
+  "published_at": "2026-09-16T02:20:30.473+00:00",
+  "updated_at": "2026-12-28T16:01:56.899387+00:00"
+ },
+ {
+  "slug": "seedance3ai-plus",
+  "title": "Seedance 3.0 Planned | PlusFrame Studio AI Video Generator",
+  "short_description": "Seedance 3.0 integration is planned for PlusFrame Studio. Turn text, images and reference media into AI videos with sound, ready to preview and download.",
+  "live_url": "https://seedance3ai.plus",
+  "published_at": "2026-10-16T01:09:38.85+00:00",
+  "updated_at": "2026-12-28T16:01:56.51879+00:00"
+ },
+ {
+  "slug": "relay-desk-mjq6-vercel",
+  "title": "RelayDesk — Use your devices from your AI",
+  "short_description": "Connects your devices once so you can use them from ChatGPT, Claude, and other supported AI apps.",
+  "live_url": "https://relay-desk-mjq6.vercel.app/",
+  "published_at": "2026-09-30T23:42:50.445+00:00",
+  "updated_at": "2026-12-28T16:01:56.160017+00:00"
+ },
+ {
+  "slug": "yougotoutbid",
+  "title": "YouGotOutbid — How Much Is Your Spot Worth?",
+  "short_description": "Enter the internet's most competitive leaderboard. Bid for your position, climb the rankings and dethrone whoever stands above you.",
+  "live_url": "https://yougotoutbid.com",
+  "published_at": "2026-08-24T03:15:43.287+00:00",
+  "updated_at": "2026-12-28T16:01:55.825395+00:00"
+ },
+ {
+  "slug": "hakkar",
+  "title": "Guild · Hakkar",
+  "short_description": "A guild roster website for World of Warcraft players.",
+  "live_url": "https://Hakkar.org/guild",
+  "published_at": "2026-10-02T01:48:08.173+00:00",
+  "updated_at": "2026-12-28T16:01:55.465044+00:00"
+ },
+ {
+  "slug": "arbitale",
+  "title": "Arbitale",
+  "short_description": "Play an interactive choose-your-own-adventure game where your choices shape the emergent narrative.",
+  "live_url": "https://www.arbitale.com",
+  "published_at": "2026-09-02T19:15:10.896+00:00",
+  "updated_at": "2026-12-28T16:01:55.076283+00:00"
+ },
+ {
+  "slug": "laundry-mate-usesucall",
+  "title": "Laundromat and Dry Cleaning Software | Agbafomate",
+  "short_description": "Practical business software for laundry and dry-cleaning operations, per its meta description; live features not verified.",
+  "live_url": "https://laundry-mate.usesucall.com/",
+  "published_at": "2026-10-14T21:39:36.75+00:00",
+  "updated_at": "2026-12-28T16:01:54.724056+00:00"
+ },
+ {
+  "slug": "cobrabien",
+  "title": "Calculá el precio de venta y el costo real · CobráBien",
+  "short_description": "Calculá el precio de venta de lo que hacés con el costo real: insumos, merma y tu hora. Y cuánto cobrar por canal. Gratis.",
+  "live_url": "https://cobrabien.com.ar",
+  "published_at": "2026-10-17T20:01:06.018+00:00",
+  "updated_at": "2026-12-28T16:01:54.333388+00:00"
+ },
+ {
+  "slug": "mirofish-work",
+  "title": "NFL Simulator for Playoff Scenarios & Matchups | MiroFish",
+  "short_description": "Use the NFL Simulator to find your team’s playoff path or compare a game matchup. Change one result, injury or late-game decision and see who has the edge.",
+  "live_url": "https://mirofish.work/nfl-simulator/",
+  "published_at": "2026-12-10T01:04:42.087+00:00",
+  "updated_at": "2026-12-28T16:01:53.982143+00:00"
+ },
+ {
+  "slug": "opulencealpha",
+  "title": "Opulence Alpha — Investment Intelligence Platform",
+  "short_description": "An investment intelligence platform that researches, predicts and tests every idea before it reaches a portfolio — and publishes the evidence every day.",
+  "live_url": "https://opulencealpha.ai/",
+  "published_at": "2026-10-03T01:16:46.951+00:00",
+  "updated_at": "2026-12-28T16:01:53.618951+00:00"
+ },
+ {
+  "slug": "train-seatwar5-replit",
+  "title": "空席ダッシュ｜ビリー･ザ･ポウ 327,695点・満員電車の覇者",
+  "short_description": "ビリー･ザ･ポウが327,695点を獲得。称号「満員電車の覇者」。16席確保、パーフェクト最高16連続。",
+  "live_url": "https://train-seatwar5.replit.app/api/share?score=327695&appearance=blond&seats=16&streak=16",
+  "published_at": "2026-10-18T19:05:19.504+00:00",
+  "updated_at": "2026-12-28T16:01:53.21682+00:00"
+ },
+ {
+  "slug": "shengena",
+  "title": "Shengena Cloud — Website Security, ERP and HRMS in Tanzania",
+  "short_description": "Company site offering security vulnerability fixing, ERP, HRMS and school systems for organisations in Tanzania.",
+  "live_url": "https://shengena.cloud/",
+  "published_at": "2026-11-10T21:02:57.298+00:00",
+  "updated_at": "2026-12-28T16:01:52.821306+00:00"
+ },
+ {
+  "slug": "smarthirework-vercel",
+  "title": "SmartHire | AI-Powered Resume & Job Matching",
+  "short_description": "Discover relevant jobs, optimize your resume with ATS-friendly suggestions, and prepare for interviews with SmartHire.",
+  "live_url": "https://smarthirework.vercel.app/?v=2",
+  "published_at": "2026-10-17T23:17:00.915+00:00",
+  "updated_at": "2026-12-28T16:01:52.451984+00:00"
+ },
+ {
+  "slug": "valta-si",
+  "title": "Notes and Memory Assistant for Claude and ChatGPT | Valta",
+  "short_description": "Meet Valta, your notes and memory assistant. She keeps one set of Markdown notes that Claude, ChatGPT and every AI with MCP can read and write. Free to start.",
+  "live_url": "https://valta.si",
+  "published_at": "2026-10-17T22:49:35.464+00:00",
+  "updated_at": "2026-12-28T16:01:52.069196+00:00"
+ },
+ {
+  "slug": "weirdstuff-shop",
+  "title": "Weird Stuff Shop",
+  "short_description": "The wonderfully odd corner of the internet. Discover three curious things at a time.",
+  "live_url": "https://www.weirdstuff.shop",
+  "published_at": "2026-10-17T22:19:31.01+00:00",
+  "updated_at": "2026-12-28T16:01:51.629251+00:00"
+ },
+ {
+  "slug": "curaize",
+  "title": "Curaize | know what to do next",
+  "short_description": "Curaize offers two focused products: Life for clear goal progress and Health for safer next-step guidance.",
+  "live_url": "https://curaize.com",
+  "published_at": "2026-10-17T20:53:13.81+00:00",
+  "updated_at": "2026-12-28T16:01:51.108116+00:00"
+ },
+ {
+  "slug": "liontrade-online",
+  "title": "LionTrade — Automated Trading",
+  "short_description": "Crypto trading bot with a $10 simulator, Solana memecoin trading, and DeepSeek market analysis; non-custodial.",
+  "live_url": "https://liontrade.online/",
+  "published_at": "2026-09-17T02:49:09.651+00:00",
+  "updated_at": "2026-12-28T16:01:50.694241+00:00"
+ },
+ {
+  "slug": "flipworth",
+  "title": "FlipWorth — Know the Value. Make Profit.",
+  "short_description": "Estimate the resale value of an item and compare eBay listings to spot profit opportunities.",
+  "live_url": "https://flipworth.app",
+  "published_at": "2026-08-25T03:10:44.643+00:00",
+  "updated_at": "2026-12-28T16:01:50.182044+00:00"
+ },
+ {
+  "slug": "cubeboost-lol",
+  "title": "Conquer the Cube: Claim a Spot, Plant Your Brand, Outbid Your Rivals — CubeBoost",
+  "short_description": "Buy one of 96 spots on a 3D cube across six faces, then outbid rivals to keep your brand on it.",
+  "live_url": "https://cubeboost.lol",
+  "published_at": "2026-08-25T02:37:26.841+00:00",
+  "updated_at": "2026-12-28T16:01:49.688955+00:00"
+ },
+ {
   "slug": "briefpot-vercel",
   "title": "BRIEFPOT — pull the lever, get a brief",
   "short_description": "A 90s pixel arcade slot machine that generates random creative design briefs. Pull the lever.",
