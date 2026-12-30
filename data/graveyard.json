@@ -1,5 +1,77 @@
 [
  {
+  "slug": "mcprobe",
+  "title": "MCProbe",
+  "short_description": "Paste a URL to audit an MCP server and get a conformance score with fix recommendations.",
+  "live_url": "https://mcprobe.org",
+  "published_at": "2026-07-01T14:55:03.674747+00:00",
+  "updated_at": "2026-12-29T16:01:45.044253+00:00"
+ },
+ {
+  "slug": "tickets12-netlify",
+  "title": "DeFunAddicts December Party 2.0",
+  "short_description": "DeFunAddicts December Party 2.0. 12th December 2026, 10:00 PM to 4:00 AM, Qnuts Hotel and Lounge, Ikeja, Lagos. Tickets ₦5,000 online, ₦7,000 at the gate.",
+  "live_url": "https://tickets12.netlify.app/",
+  "published_at": "2026-12-10T20:40:57.094+00:00",
+  "updated_at": "2026-12-29T16:01:40.575694+00:00"
+ },
+ {
+  "slug": "paddii",
+  "title": "Rent Properties, Hire Professionals & Sell Online | Paddii",
+  "short_description": "Discover and book properties for rent, purchase, or short-term events in Nigeria. Secure payments, verified listings, and seamless booking experience.",
+  "live_url": "https://www.paddii.com/",
+  "published_at": "2026-10-20T00:07:36.094+00:00",
+  "updated_at": "2026-12-29T16:01:40.303851+00:00"
+ },
+ {
+  "slug": "chumoku",
+  "title": "Chumoku - Steal viral Shorts ideas for your YouTube channel",
+  "short_description": "Find trending YouTube Shorts in your niche and turn each one into an idea, outline and script.",
+  "live_url": "https://chumoku.co",
+  "published_at": "2026-10-11T21:16:22.841+00:00",
+  "updated_at": "2026-12-29T16:01:40.023386+00:00"
+ },
+ {
+  "slug": "gmapscrawl",
+  "title": "Google Maps Scraper MCP Server | G Maps Crawl",
+  "short_description": "Setup guide for a remote MCP server that gives AI agents access to Google Maps business data.",
+  "live_url": "https://gmapscrawl.com/google-maps-scraper-mcp",
+  "published_at": "2026-10-03T19:15:30.48+00:00",
+  "updated_at": "2026-12-29T16:01:39.743928+00:00"
+ },
+ {
+  "slug": "stanfordbunny",
+  "title": "Stanford Bunny — A small shop for curious domain names",
+  "short_description": "A small domain shop with twelve interactive experiments. Turn the Stanford Bunny, decode Arecibo, and measure π with a handful of needles.",
+  "live_url": "https://stanfordbunny.com/",
+  "published_at": "2026-12-16T19:30:33.67+00:00",
+  "updated_at": "2026-12-29T16:01:39.453879+00:00"
+ },
+ {
+  "slug": "static-to-live-webcraft-lovable",
+  "title": "Vakil Karo — Find a verified advocate for ₹11 | वकील करो",
+  "short_description": "Search advocates by district and practice area, book a consultation for an ₹11 token, and read legal drafts free.",
+  "live_url": "https://static-to-live-webcraft.lovable.app",
+  "published_at": "2026-12-10T20:12:54.376+00:00",
+  "updated_at": "2026-12-29T16:01:39.172737+00:00"
+ },
+ {
+  "slug": "freshhirehub-vercel",
+  "title": "FreshHire — Junior Remote Jobs & Internships for Freshers",
+  "short_description": "FreshHire lists only fresher-friendly jobs: junior remote jobs and internships worldwide. No '5 years of experience required'. Find your first job.",
+  "live_url": "https://freshhirehub.vercel.app/",
+  "published_at": "2026-12-10T20:11:05.833+00:00",
+  "updated_at": "2026-12-29T16:01:38.889251+00:00"
+ },
+ {
+  "slug": "vibers-si",
+  "title": "Harvus paper, built with Cursor · Vibers",
+  "short_description": "Simulates paper-book order fills so you can test trades without sending any real orders.",
+  "live_url": "https://vibers.si/p/harvus-paper",
+  "published_at": "2026-10-07T19:09:28.206+00:00",
+  "updated_at": "2026-12-29T16:01:38.603961+00:00"
+ },
+ {
   "slug": "wiseresume",
   "title": "WiseResume AI — AI Resume Builder",
   "short_description": "Build, tailor, and optimize job-winning resumes with AI.",
@@ -1206,14 +1278,6 @@
   "live_url": "https://evex.sh",
   "published_at": "2026-07-03T06:54:59.766+00:00",
   "updated_at": "2026-12-25T16:01:45.854519+00:00"
- },
- {
-  "slug": "mcprobe",
-  "title": "MCProbe",
-  "short_description": "Paste a URL to audit an MCP server and get a conformance score with fix recommendations.",
-  "live_url": "https://mcprobe.org",
-  "published_at": "2026-07-01T14:55:03.674747+00:00",
-  "updated_at": "2026-12-25T16:01:42.773035+00:00"
  },
  {
   "slug": "lineofsites",
