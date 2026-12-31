@@ -1,5 +1,69 @@
 [
  {
+  "slug": "nametheroster",
+  "title": "Name the Roster",
+  "short_description": "Think you know your team? Name as many players as you can in 90 seconds and top this week's board. 14 leagues, from the NFL to Liga MX. Free.",
+  "live_url": "https://nametheroster.com/",
+  "published_at": "2026-11-03T20:13:37.447+00:00",
+  "updated_at": "2026-12-30T16:01:40.221839+00:00"
+ },
+ {
+  "slug": "pain-radar",
+  "title": "PainRadar — Find Real Problems, Build Real Products",
+  "short_description": "Analyzes online discussions to surface recurring pain points and product opportunities.",
+  "live_url": "https://pain-radar.com/",
+  "published_at": "2026-08-26T02:33:01.461+00:00",
+  "updated_at": "2026-12-30T16:01:39.91961+00:00"
+ },
+ {
+  "slug": "vibefootprint",
+  "title": "Vibe Coding Website Checker & Security Scan",
+  "short_description": "Analyze websites for vibe-coding patterns and security headers without signing in.",
+  "live_url": "https://vibefootprint.com",
+  "published_at": "2026-08-20T19:51:56.774+00:00",
+  "updated_at": "2026-12-30T16:01:39.62705+00:00"
+ },
+ {
+  "slug": "alicnc-pk",
+  "title": "Forge AI by Ali CNC | Real-Time Acoustic AI Tool Breakage Prevention for CNC Spi",
+  "short_description": "Sells a magnetic sensor pod that uses acoustic AI to detect CNC spindle chatter and tool breakage; hardware, not a browser tool.",
+  "live_url": "https://alicnc.pk/forge",
+  "published_at": "2026-10-04T01:23:11.912+00:00",
+  "updated_at": "2026-12-30T16:01:39.333123+00:00"
+ },
+ {
+  "slug": "signaldeal",
+  "title": "SignalDeal — El Radar de Invisibilidad y Posicionamiento AEO para IAs",
+  "short_description": "Audits how a local business appears in AI chatbot search results such as ChatGPT and Perplexity.",
+  "live_url": "https://signaldeal.io",
+  "published_at": "2026-07-06T22:15:48.078+00:00",
+  "updated_at": "2026-12-30T16:01:39.031239+00:00"
+ },
+ {
+  "slug": "wiztradex",
+  "title": "WizTradeX — Learn to Trade with $100,000 in Virtual Money",
+  "short_description": "Practice buying, selling, and managing trades risk-free with $100,000 in virtual money. Courses, certifications, and a gamified leaderboard — no real money required.",
+  "live_url": "https://www.wiztradex.com/",
+  "published_at": "2026-11-02T21:23:51.654+00:00",
+  "updated_at": "2026-12-30T16:01:38.734364+00:00"
+ },
+ {
+  "slug": "pixeal",
+  "title": "Pixeal · a daily picture puzzle",
+  "short_description": "One hidden picture a day, same for everyone. Draw as little as you can before you name it, lower is better.",
+  "live_url": "https://pixeal.gg",
+  "published_at": "2026-08-23T03:16:05.437+00:00",
+  "updated_at": "2026-12-30T16:01:38.440522+00:00"
+ },
+ {
+  "slug": "thermomites-production-up-railway",
+  "title": "ThermoScanner · Thermodynamic Market Intelligence",
+  "short_description": "Analyzes financial markets using thermodynamic principles to flag energy shifts and prediction gaps.",
+  "live_url": "https://thermomites-production.up.railway.app",
+  "published_at": "2026-07-12T20:11:56.233+00:00",
+  "updated_at": "2026-12-30T16:01:38.121219+00:00"
+ },
+ {
   "slug": "mcprobe",
   "title": "MCProbe",
   "short_description": "Paste a URL to audit an MCP server and get a conformance score with fix recommendations.",
