@@ -1,5 +1,133 @@
 [
  {
+  "slug": "citesite-tech",
+  "title": "CiteSite AI — AI Visibility Platform",
+  "short_description": "See how your brand performs across Google and AI search, discover why competitors are winning, and get the exact actions to improve your visibility.",
+  "live_url": "https://citesite.tech",
+  "published_at": "2026-09-06T02:47:53.868+00:00",
+  "updated_at": "2027-01-01T16:01:39.831391+00:00"
+ },
+ {
+  "slug": "ardix",
+  "title": "ARDIX — AI builder for websites, apps and AI assistants",
+  "short_description": "Describe what you need and ARDIX builds it: real websites, apps with login and a database, and AI chat assistants. Edit by chatting, publish in one click.",
+  "live_url": "https://ardix.app/welcome",
+  "published_at": "2026-11-21T19:42:38.208+00:00",
+  "updated_at": "2027-01-01T16:01:39.708594+00:00"
+ },
+ {
+  "slug": "kuruss-vercel",
+  "title": "Nûr Tasbih",
+  "short_description": "Chapelet numérique tactile et recueil d'invocations.",
+  "live_url": "https://kuruss.vercel.app",
+  "published_at": "2026-12-08T01:07:32.199+00:00",
+  "updated_at": "2027-01-01T16:01:39.574871+00:00"
+ },
+ {
+  "slug": "recovermrr",
+  "title": "RecoverMRR | Recover Subscription Revenue Automatically",
+  "short_description": "Recover subscription revenue lost to failed payments by connecting Stripe.",
+  "live_url": "https://recovermrr.pro/",
+  "published_at": "2026-07-14T21:18:12.846+00:00",
+  "updated_at": "2027-01-01T16:01:39.448161+00:00"
+ },
+ {
+  "slug": "community-za-vercel",
+  "title": "community. Where promises meet proof",
+  "short_description": "Report a problem in your street, follow it to the fix, and see who delivers: your councillor, your municipality and every party. Piloting in Tshwane and Johannesburg.",
+  "live_url": "https://community-za.vercel.app",
+  "published_at": "2026-12-10T19:34:44.097+00:00",
+  "updated_at": "2027-01-01T16:01:39.298405+00:00"
+ },
+ {
+  "slug": "getelucid",
+  "title": "GetElucid - Turn Ideas, Notes & Articles into Motion Explainer Videos",
+  "short_description": "Transform text, notes, and articles into studio-grade motion explainer videos. Automated kinetic typography, voiceover, and smart scene flow.",
+  "live_url": "https://getelucid.app/",
+  "published_at": "2026-09-06T03:23:13.946+00:00",
+  "updated_at": "2027-01-01T16:01:39.16321+00:00"
+ },
+ {
+  "slug": "techstacks",
+  "title": "TechStacks - Technology Stack Sharing",
+  "short_description": "Browse technology stacks from popular companies and share your own.",
+  "live_url": "https://techstacks.io",
+  "published_at": "2026-07-24T23:48:22.065+00:00",
+  "updated_at": "2027-01-01T16:01:39.028756+00:00"
+ },
+ {
+  "slug": "crowdstamped",
+  "title": "CrowdStamped — more punk, less junk",
+  "short_description": "Crowdstamped: Turning Group Chats into Physical Mailboxes Full of Postcards    3 weeks ago, I had zero lines of code for this. Today, real postcards are printing.   My family wante",
+  "live_url": "https://www.crowdstamped.com/",
+  "published_at": "2026-11-05T01:12:10.069+00:00",
+  "updated_at": "2027-01-01T16:01:38.890456+00:00"
+ },
+ {
+  "slug": "writerzroom",
+  "title": "WriterzRoom",
+  "short_description": "Generate branded enterprise content using multi-agent AI pipelines and templates.",
+  "live_url": "https://www.writerzroom.com",
+  "published_at": "2026-09-06T01:59:21.493+00:00",
+  "updated_at": "2027-01-01T16:01:38.736133+00:00"
+ },
+ {
+  "slug": "uptimegladiator",
+  "title": "Uptime Gladiator",
+  "short_description": "Your uptime, as a gladiator. Earn armor for every hour you stay up, lose it five times faster when you go down, and fight a drawn opponent every week.",
+  "live_url": "https://uptimegladiator.com",
+  "published_at": "2026-09-06T02:37:53.333+00:00",
+  "updated_at": "2027-01-01T16:01:38.596058+00:00"
+ },
+ {
+  "slug": "quant-scanner-g7r7-vercel",
+  "title": "Quant Scanner",
+  "short_description": "Multi-strategy market scanner — 48 strategies, 6 families",
+  "live_url": "https://quant-scanner-g7r7.vercel.app/",
+  "published_at": "2026-11-14T19:25:30.995+00:00",
+  "updated_at": "2027-01-01T16:01:38.457362+00:00"
+ },
+ {
+  "slug": "inkbound3-netlify",
+  "title": "Inked Games",
+  "short_description": "I have created games for the black and white e-ink kindle readers, check them out! They work on any device with a web browser. https://t.co/O8oRxTM2z2",
+  "live_url": "https://inkbound3.netlify.app/",
+  "published_at": "2026-12-19T08:13:49.667+00:00",
+  "updated_at": "2027-01-01T16:01:38.323672+00:00"
+ },
+ {
+  "slug": "lovorise",
+  "title": "Lovorise - Share your daily moments.",
+  "short_description": "Post daily moments, browse others' stories, and chat with people you discover in an ad-free space.",
+  "live_url": "https://lovorise.com",
+  "published_at": "2026-09-06T03:25:13.093+00:00",
+  "updated_at": "2027-01-01T16:01:38.188888+00:00"
+ },
+ {
+  "slug": "imgheal-vercel",
+  "title": "Free AI Photo Restoration & Archival Old Photo Repair Online — ImgHeal",
+  "short_description": "Restore old, damaged, and blurry photos with AI colorization, upscaling, and damage repair.",
+  "live_url": "https://imgheal.vercel.app",
+  "published_at": "2026-09-19T03:43:32.469+00:00",
+  "updated_at": "2027-01-01T16:01:38.050955+00:00"
+ },
+ {
+  "slug": "qfinstall",
+  "title": "QFInstall",
+  "short_description": "QFInstall — launch Aether Shunt 3 and more.",
+  "live_url": "https://QFinstall.com",
+  "published_at": "2026-11-14T20:12:14.506+00:00",
+  "updated_at": "2027-01-01T16:01:37.909189+00:00"
+ },
+ {
+  "slug": "heyopal",
+  "title": "Opal | Trading copilot for Solana markets",
+  "short_description": "Research Solana tokens, place trades, and automate Solana trading with plain English instructions or MCP integration.",
+  "live_url": "https://heyopal.ai",
+  "published_at": "2026-07-26T02:11:12.713+00:00",
+  "updated_at": "2027-01-01T16:01:37.749586+00:00"
+ },
+ {
   "slug": "geo-juma",
   "title": "Free DESIGN.md Generator | Juma.ai",
   "short_description": "Generate a DESIGN.md file for any website in under a minute. Free, no signup — a portable design system your AI coding agent can read.",
